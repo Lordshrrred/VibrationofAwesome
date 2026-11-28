@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-11-27T21:55:44.738Z",
+  "lastUpdated": "2026-11-28T20:52:08.033Z",
   "recentHooks": [
     {
       "slug": "the-setup-cost-you-dont-see-in-ai-tool-reviews",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "losing-interest-in-a-thing-you-used-to-love-fatigue-outgrowing-or-avoidance",
+      "format": "manifesto-conviction",
+      "cadenceProfile": "charged-decisive",
+      "density": "medium-dense",
+      "openerStyle": "strong-declarative",
+      "closerStyle": "worldview-shift",
+      "timestamp": "2026-11-28T20:51:57.122Z"
+    },
+    {
       "slug": "working-with-low-energy-matching-your-tasks-to-the-capacity-you-have-today",
       "format": "single-native-post",
       "cadenceProfile": "standalone",
@@ -1147,18 +1156,19 @@
       "openerStyle": "strong-declarative",
       "closerStyle": "worldview-shift",
       "timestamp": "2026-11-15T19:21:21.555Z"
-    },
-    {
-      "slug": "one-editorial-calendar-across-music-newsletter-and-social-without-the-chaos",
-      "format": "single-native-post",
-      "cadenceProfile": "standalone",
-      "density": "medium",
-      "openerStyle": "any",
-      "closerStyle": "complete",
-      "timestamp": "2026-11-15T19:21:13.621Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "losing-interest-in-a-thing-you-used-to-love-fatigue-outgrowing-or-avoidance",
+      "archetype": "cinematic-ideogram",
+      "archetypeLabel": "Cinematic Artwork",
+      "palette": "painterly-dark",
+      "emotionalTone": "liminal",
+      "emotionalCluster": "atmospheric",
+      "family": "art",
+      "timestamp": "2026-11-28T20:52:08.033Z"
+    },
     {
       "slug": "working-with-low-energy-matching-your-tasks-to-the-capacity-you-have-today",
       "archetype": "minimalist-philosophy",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "mystical",
       "family": "art",
       "timestamp": "2026-11-02T22:16:20.767Z"
-    },
-    {
-      "slug": "jealousy-as-information-reading-the-envy-that-shows-up-when-peers-succeed",
-      "archetype": "cinematic-ideogram",
-      "archetypeLabel": "Cinematic Artwork",
-      "palette": "painterly-dark",
-      "emotionalTone": "liminal",
-      "emotionalCluster": "atmospheric",
-      "family": "art",
-      "timestamp": "2026-11-02T01:20:24.472Z"
     }
   ]
 }
