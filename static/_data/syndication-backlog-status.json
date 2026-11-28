@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:07:57.531Z",
+  "generatedAt": "2026-11-28T23:55:10.350Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -14,12 +14,12 @@
     "windowDays": 14
   },
   "summary": {
-    "totalTrackedPosts": 425,
-    "totalLivePosts": 465,
+    "totalTrackedPosts": 426,
+    "totalLivePosts": 466,
     "untrackedLivePosts": 40,
-    "backlogPosts": 19,
-    "backlinkCapableMissingUnits": 57,
-    "backlinkVerificationGaps": 24,
+    "backlogPosts": 20,
+    "backlinkCapableMissingUnits": 60,
+    "backlinkVerificationGaps": 23,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
     "freshPostsAwaitingBacklinks": 1,
@@ -31,29 +31,29 @@
     "netBacklogChangePerDay": 12,
     "estimatedCatchUpDays": null,
     "largestDelayPlatform": "Blogger",
-    "largestDelayMissingUnits": 19
+    "largestDelayMissingUnits": 20
   },
   "platformTable": {
     "backlinkCapable": [
       {
         "key": "blogger",
         "platform": "Blogger",
-        "eligiblePosts": 425,
+        "eligiblePosts": 426,
         "complete": 406,
-        "missing": 19,
-        "successRate": 95.5,
+        "missing": 20,
+        "successRate": 95.3,
         "averagePerDay": 0,
-        "confirmed": 384,
-        "verificationGaps": 22,
+        "confirmed": 385,
+        "verificationGaps": 21,
         "mainBlocker": "backlink tier paused"
       },
       {
         "key": "wordpress_earthstar",
         "platform": "WordPress",
-        "eligiblePosts": 425,
+        "eligiblePosts": 426,
         "complete": 406,
-        "missing": 19,
-        "successRate": 95.5,
+        "missing": 20,
+        "successRate": 95.3,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -62,10 +62,10 @@
       {
         "key": "tumblr_voa",
         "platform": "Tumblr",
-        "eligiblePosts": 425,
+        "eligiblePosts": 426,
         "complete": 406,
-        "missing": 19,
-        "successRate": 95.5,
+        "missing": 20,
+        "successRate": 95.3,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -76,12 +76,12 @@
       {
         "key": "feeder",
         "platform": "VOA Feeder",
-        "eligiblePosts": 291,
-        "complete": 291,
+        "eligiblePosts": 292,
+        "complete": 292,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.8,
-        "confirmed": 291,
+        "confirmed": 292,
         "verificationGaps": 0,
         "mainBlocker": ""
       }
@@ -90,37 +90,37 @@
       {
         "key": "bluesky_voa",
         "platform": "Bluesky VOA",
-        "eligiblePosts": 327,
-        "complete": 327,
+        "eligiblePosts": 328,
+        "complete": 328,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 1.3,
+        "averagePerDay": 1.4,
         "confirmed": 142,
-        "verificationGaps": 185,
+        "verificationGaps": 186,
         "mainBlocker": ""
       },
       {
         "key": "mastodon_voa",
         "platform": "Mastodon VOA",
-        "eligiblePosts": 327,
-        "complete": 323,
+        "eligiblePosts": 328,
+        "complete": 324,
         "missing": 4,
         "successRate": 98.8,
-        "averagePerDay": 1.3,
+        "averagePerDay": 1.4,
         "confirmed": 142,
-        "verificationGaps": 181,
+        "verificationGaps": 182,
         "mainBlocker": "Unexpected token '<', \"\n      <!DOCTYPE \"... is not valid JSON"
       },
       {
         "key": "facebook_voa",
         "platform": "Facebook VOA",
-        "eligiblePosts": 200,
-        "complete": 187,
+        "eligiblePosts": 201,
+        "complete": 188,
         "missing": 13,
         "successRate": 93.5,
-        "averagePerDay": 0.7,
+        "averagePerDay": 0.8,
         "confirmed": 30,
-        "verificationGaps": 157,
+        "verificationGaps": 158,
         "mainBlocker": "(#200) If posting to a group, requires app being installed in the group, and \\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\n          and pages_manage_posts permission with page token; If posting to a page, \\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\n          sufficient administrative permission"
       },
       {
@@ -138,25 +138,25 @@
       {
         "key": "threads",
         "platform": "Threads",
-        "eligiblePosts": 199,
-        "complete": 199,
+        "eligiblePosts": 200,
+        "complete": 200,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.7,
+        "averagePerDay": 0.8,
         "confirmed": 72,
-        "verificationGaps": 127,
+        "verificationGaps": 128,
         "mainBlocker": ""
       },
       {
         "key": "instagram",
         "platform": "Instagram",
-        "eligiblePosts": 197,
-        "complete": 197,
+        "eligiblePosts": 198,
+        "complete": 198,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.7,
+        "averagePerDay": 0.8,
         "confirmed": 0,
-        "verificationGaps": 197,
+        "verificationGaps": 198,
         "mainBlocker": ""
       }
     ]
@@ -455,10 +455,10 @@
   ],
   "prioritizedBacklog": [
     {
-      "slug": "working-with-low-energy-matching-your-tasks-to-the-capacity-you-have-today",
+      "slug": "losing-interest-in-a-thing-you-used-to-love-fatigue-outgrowing-or-avoidance",
       "lane": "boom",
-      "title": "Working With Low Energy: Matching Your Tasks to the Capacity You Have Today",
-      "date": "2026-11-27",
+      "title": "Losing Interest in a Thing You Used to Love: Fatigue, Outgrowing, or Avoidance?",
+      "date": "2026-11-28",
       "missing": [
         "tumblr_voa",
         "blogger",
@@ -657,6 +657,17 @@
       "lane": "boom",
       "title": "The Editing Pass That Sands Off Your Edges",
       "date": "2026-11-26",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "working-with-low-energy-matching-your-tasks-to-the-capacity-you-have-today",
+      "lane": "boom",
+      "title": "Working With Low Energy: Matching Your Tasks to the Capacity You Have Today",
+      "date": "2026-11-27",
       "missing": [
         "tumblr_voa",
         "blogger",
