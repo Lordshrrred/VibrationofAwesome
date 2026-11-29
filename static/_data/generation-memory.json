@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-11-29T18:50:51.657Z",
+  "lastUpdated": "2026-11-29T21:16:00.014Z",
   "recentHooks": [
     {
       "slug": "changing-course-without-quitting-yourself-how-to-revise-a-direction-you-chose",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "calm-on-the-outside-is-not-the-test-how-to-tell-regulation-from-suppression",
+      "format": "short-native-insight",
+      "cadenceProfile": "compact",
+      "density": "light",
+      "openerStyle": "direct",
+      "closerStyle": "resonant",
+      "timestamp": "2026-11-29T21:15:47.687Z"
+    },
+    {
       "slug": "losing-interest-in-a-thing-you-used-to-love-fatigue-outgrowing-or-avoidance",
       "format": "manifesto-conviction",
       "cadenceProfile": "charged-decisive",
@@ -1147,18 +1156,19 @@
       "openerStyle": "contradiction",
       "closerStyle": "earned-realization",
       "timestamp": "2026-11-16T22:49:57.716Z"
-    },
-    {
-      "slug": "burnout-or-wrong-role-practical-ways-to-tell-the-difference-before-you-quit",
-      "format": "manifesto-conviction",
-      "cadenceProfile": "charged-decisive",
-      "density": "medium-dense",
-      "openerStyle": "strong-declarative",
-      "closerStyle": "worldview-shift",
-      "timestamp": "2026-11-15T19:21:21.555Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "calm-on-the-outside-is-not-the-test-how-to-tell-regulation-from-suppression",
+      "archetype": "abstract-creator-life",
+      "archetypeLabel": "Abstract Creator Life",
+      "palette": "studio-cyan",
+      "emotionalTone": "craft",
+      "emotionalCluster": "grounded",
+      "family": "art",
+      "timestamp": "2026-11-29T21:16:00.014Z"
+    },
     {
       "slug": "losing-interest-in-a-thing-you-used-to-love-fatigue-outgrowing-or-avoidance",
       "archetype": "cinematic-ideogram",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "grounded",
       "family": "art",
       "timestamp": "2026-11-03T03:20:47.056Z"
-    },
-    {
-      "slug": "a-boundary-map-for-ai-in-your-music-process",
-      "archetype": "sacred-tech",
-      "archetypeLabel": "Sacred Tech / Consciousness-Tech",
-      "palette": "circuit-teal",
-      "emotionalTone": "emergence",
-      "emotionalCluster": "mystical",
-      "family": "art",
-      "timestamp": "2026-11-02T22:16:20.767Z"
     }
   ]
 }
