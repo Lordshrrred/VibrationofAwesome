@@ -1,11 +1,11 @@
-# SEO Intelligence Report ~ 2026-11-25
+# SEO Intelligence Report ~ 2026-12-03
 
 Default source: Google Search Console + GA4. No Anthropic, OpenAI, paid web-search, or rank-check API calls are made by this report.
 
 ## Data Freshness and Connections
 
-- Period: 2026-10-26 to 2026-11-22
-- Comparison: 2026-09-28 to 2026-10-25
+- Period: 2026-11-03 to 2026-11-30
+- Comparison: 2026-10-06 to 2026-11-02
 - Search Console: connected
 - GA4: connected
 - API requests attempted this run: 8
@@ -15,9 +15,8 @@ Default source: Google Search Console + GA4. No Anthropic, OpenAI, paid web-sear
 
 | Page | Clicks | Impressions | CTR | Avg Pos |
 | --- | --- | --- | --- | --- |
+| /earthstar/ | 0 | 2 | 0.0% | 91.0 |
 | /blog/boom/posts/mastermindcom-vs-ai-advantage-are-tony-and-dean-selling-the-same-promise-twice | 0 | 2 | 0.0% | 96.0 |
-| /earthstar/ | 0 | 1 | 0.0% | 82.0 |
-| /blog/boom/posts/who-is-igor-pogany-the-ai-instructor-behind-the-ai-advantage-system | 0 | 1 | 0.0% | 7.0 |
 | /blog/boom/posts/dean-graziosi-and-tony-robbins-joint-programs-a-track-record-review | 0 | 1 | 0.0% | 88.0 |
 
 ## Top Real Search Queries
@@ -25,8 +24,8 @@ Default source: Google Search Console + GA4. No Anthropic, OpenAI, paid web-sear
 | Query | Clicks | Impressions | CTR | Avg Pos |
 | --- | --- | --- | --- | --- |
 | who is the ceo of mastermind.com | 0 | 2 | 0.0% | 96.0 |
+| earth star | 0 | 1 | 0.0% | 100.0 |
 | earth star academy | 0 | 1 | 0.0% | 82.0 |
-| igor pogany age | 0 | 1 | 0.0% | 7.0 |
 | tony robbins dean graziosi | 0 | 1 | 0.0% | 88.0 |
 
 ## Near-Page-One Opportunities
@@ -41,14 +40,12 @@ _None found in this run._
 
 | Page | Sessions | Engagement | Suggested action |
 | --- | --- | --- | --- |
-| /blog/boom/posts/tony-robbins-ai-training-2026-is-this-one-actually-worth-it | 8 | 62.5% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
-| /blog/boom/posts/tony-robbins-scam-accusations-in-2026-whats-actually-being-said | 4 | 100.0% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
+| /blog/boom/posts/tony-robbins-ai-training-2026-is-this-one-actually-worth-it | 8 | 87.5% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
+| /blog/boom/posts/tony-robbins-scam-accusations-in-2026-whats-actually-being-said | 5 | 100.0% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
 
 ## Traffic but Weak Engagement
 
-| Page | Sessions | Engagement | Suggested action |
-| --- | --- | --- | --- |
-| /blog/boom/posts/how-to-copy-ai-responses-without-losing-formatting | 13 | 30.8% | Check intent mismatch, improve the opening answer, and reduce filler before the useful answer. |
+_None found in this run._
 
 ## Hidden-Query Discoveries
 
@@ -65,13 +62,12 @@ _None found in this run._
 ## Top Five Prioritized Actions
 
 1. Send more internal links to /blog/boom/posts/tony-robbins-ai-training-2026-is-this-one-actually-worth-it; organic engagement is strong.
-2. Review /blog/boom/posts/how-to-copy-ai-responses-without-losing-formatting; organic sessions exist but engagement is weak.
 
 ## Existing Operational Context
 
-- Published posts indexed locally: 462
+- Published posts indexed locally: 469
 - Authority assets indexed locally: 16
-- Syndication result records available: 509
+- Syndication result records available: 514
 
 ## Data Limitations
 
@@ -83,8 +79,8 @@ _None found in this run._
 
 | Page | Views | Users |
 | --- | --- | --- |
+| /field-guide/ | 6 | 6 |
 | /ai-engine/ | 4 | 3 |
-| /field-guide/ | 4 | 4 |
 | /hubs/ai-advantage/ | 2 | 2 |
 | /hubs/ai-creator-workflows/ | 2 | 2 |
 | /hubs/voa-concepts/ | 2 | 2 |
