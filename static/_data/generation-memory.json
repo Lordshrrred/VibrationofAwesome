@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-02T11:42:17.158Z",
+  "lastUpdated": "2026-12-03T15:46:45.997Z",
   "recentHooks": [
     {
       "slug": "changing-course-without-quitting-yourself-how-to-revise-a-direction-you-chose",
@@ -888,6 +888,24 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "renegotiating-roles-at-home-when-you-are-becoming-a-different-person",
+      "format": "tension-revelation",
+      "cadenceProfile": "tension-then-release",
+      "density": "medium-dense",
+      "openerStyle": "contradiction",
+      "closerStyle": "earned-realization",
+      "timestamp": "2026-12-03T15:46:45.997Z"
+    },
+    {
+      "slug": "renegotiating-roles-at-home-when-you-are-becoming-a-different-person",
+      "format": "conversational-reflection",
+      "cadenceProfile": "casual-spoken",
+      "density": "light-medium",
+      "openerStyle": "mid-conversation",
+      "closerStyle": "natural-landing",
+      "timestamp": "2026-12-03T15:45:43.813Z"
+    },
+    {
       "slug": "a-trial-protocol-before-adding-any-new-ai-tool",
       "format": "reflective-essay",
       "cadenceProfile": "slow-layered",
@@ -1138,27 +1156,19 @@
       "openerStyle": "grounded-observation",
       "closerStyle": "quiet-wisdom",
       "timestamp": "2026-11-16T22:51:18.248Z"
-    },
-    {
-      "slug": "the-re-entry-problem-returning-to-serious-work-after-a-distracted-stretch",
-      "format": "philosophical-observation",
-      "cadenceProfile": "contemplative",
-      "density": "medium-dense",
-      "openerStyle": "conceptual-paradox",
-      "closerStyle": "open-question",
-      "timestamp": "2026-11-16T22:51:10.716Z"
-    },
-    {
-      "slug": "anxious-making-working-with-worry-instead-of-waiting-for-it-to-leave",
-      "format": "creative-identity-reflection",
-      "cadenceProfile": "lyrical",
-      "density": "medium",
-      "openerStyle": "identity-confession",
-      "closerStyle": "invitation",
-      "timestamp": "2026-11-16T22:51:02.955Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "renegotiating-roles-at-home-when-you-are-becoming-a-different-person",
+      "archetype": "field-guide-aesthetic",
+      "archetypeLabel": "Field Guide Aesthetic",
+      "palette": "warm-archive",
+      "emotionalTone": "quiet-discovery",
+      "emotionalCluster": "grounded",
+      "family": "art",
+      "timestamp": "2026-12-03T15:45:55.378Z"
+    },
     {
       "slug": "a-trial-protocol-before-adding-any-new-ai-tool",
       "archetype": "symbolic-consciousness",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "grounded",
       "family": "art",
       "timestamp": "2026-11-04T01:58:49.760Z"
-    },
-    {
-      "slug": "the-creative-blank-after-a-long-stimulation-streak",
-      "archetype": "premium-quote-card",
-      "archetypeLabel": "Premium Quote Card",
-      "palette": "teal-on-dark",
-      "emotionalTone": "clarity",
-      "emotionalCluster": "intellectual",
-      "family": "art",
-      "timestamp": "2026-11-03T20:17:59.211Z"
     }
   ]
 }
