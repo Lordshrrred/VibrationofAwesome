@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:57:26.555Z",
+  "generatedAt": "2026-12-03T21:44:29.260Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -14,12 +14,12 @@
     "windowDays": 14
   },
   "summary": {
-    "totalTrackedPosts": 428,
-    "totalLivePosts": 469,
+    "totalTrackedPosts": 429,
+    "totalLivePosts": 470,
     "untrackedLivePosts": 41,
-    "backlogPosts": 22,
-    "backlinkCapableMissingUnits": 66,
-    "backlinkVerificationGaps": 7,
+    "backlogPosts": 23,
+    "backlinkCapableMissingUnits": 69,
+    "backlinkVerificationGaps": 10,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
     "freshPostsAwaitingBacklinks": 1,
@@ -31,29 +31,29 @@
     "netBacklogChangePerDay": 12,
     "estimatedCatchUpDays": null,
     "largestDelayPlatform": "Blogger",
-    "largestDelayMissingUnits": 22
+    "largestDelayMissingUnits": 23
   },
   "platformTable": {
     "backlinkCapable": [
       {
         "key": "blogger",
         "platform": "Blogger",
-        "eligiblePosts": 428,
+        "eligiblePosts": 429,
         "complete": 406,
-        "missing": 22,
-        "successRate": 94.9,
+        "missing": 23,
+        "successRate": 94.6,
         "averagePerDay": 0,
-        "confirmed": 401,
-        "verificationGaps": 5,
+        "confirmed": 398,
+        "verificationGaps": 8,
         "mainBlocker": "backlink tier paused"
       },
       {
         "key": "wordpress_earthstar",
         "platform": "WordPress",
-        "eligiblePosts": 428,
+        "eligiblePosts": 429,
         "complete": 406,
-        "missing": 22,
-        "successRate": 94.9,
+        "missing": 23,
+        "successRate": 94.6,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -62,10 +62,10 @@
       {
         "key": "tumblr_voa",
         "platform": "Tumblr",
-        "eligiblePosts": 428,
+        "eligiblePosts": 429,
         "complete": 406,
-        "missing": 22,
-        "successRate": 94.9,
+        "missing": 23,
+        "successRate": 94.6,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -76,12 +76,12 @@
       {
         "key": "feeder",
         "platform": "VOA Feeder",
-        "eligiblePosts": 294,
-        "complete": 294,
+        "eligiblePosts": 295,
+        "complete": 295,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.6,
-        "confirmed": 294,
+        "averagePerDay": 0.7,
+        "confirmed": 295,
         "verificationGaps": 0,
         "mainBlocker": ""
       }
@@ -90,73 +90,73 @@
       {
         "key": "bluesky_voa",
         "platform": "Bluesky VOA",
-        "eligiblePosts": 330,
-        "complete": 330,
+        "eligiblePosts": 331,
+        "complete": 331,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.9,
+        "averagePerDay": 0.6,
         "confirmed": 142,
-        "verificationGaps": 188,
+        "verificationGaps": 189,
         "mainBlocker": ""
       },
       {
         "key": "mastodon_voa",
         "platform": "Mastodon VOA",
-        "eligiblePosts": 330,
-        "complete": 326,
+        "eligiblePosts": 331,
+        "complete": 327,
         "missing": 4,
         "successRate": 98.8,
-        "averagePerDay": 0.9,
+        "averagePerDay": 0.6,
         "confirmed": 142,
-        "verificationGaps": 184,
+        "verificationGaps": 185,
         "mainBlocker": "Unexpected token '<', \"\n      <!DOCTYPE \"... is not valid JSON"
       },
       {
         "key": "facebook_voa",
         "platform": "Facebook VOA",
-        "eligiblePosts": 203,
-        "complete": 190,
+        "eligiblePosts": 204,
+        "complete": 191,
         "missing": 13,
         "successRate": 93.6,
         "averagePerDay": 0.6,
         "confirmed": 30,
-        "verificationGaps": 160,
+        "verificationGaps": 161,
         "mainBlocker": "(#200) If posting to a group, requires app being installed in the group, and \\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\n          and pages_manage_posts permission with page token; If posting to a page, \\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\n          sufficient administrative permission"
       },
       {
         "key": "pinterest",
         "platform": "Pinterest",
-        "eligiblePosts": 200,
-        "complete": 200,
+        "eligiblePosts": 201,
+        "complete": 201,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.4,
         "confirmed": 0,
-        "verificationGaps": 200,
+        "verificationGaps": 201,
         "mainBlocker": ""
       },
       {
         "key": "threads",
         "platform": "Threads",
-        "eligiblePosts": 202,
-        "complete": 202,
+        "eligiblePosts": 203,
+        "complete": 203,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.6,
         "confirmed": 72,
-        "verificationGaps": 130,
+        "verificationGaps": 131,
         "mainBlocker": ""
       },
       {
         "key": "instagram",
         "platform": "Instagram",
-        "eligiblePosts": 200,
-        "complete": 200,
+        "eligiblePosts": 201,
+        "complete": 201,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.6,
         "confirmed": 0,
-        "verificationGaps": 200,
+        "verificationGaps": 201,
         "mainBlocker": ""
       }
     ]
@@ -462,10 +462,10 @@
   ],
   "prioritizedBacklog": [
     {
-      "slug": "a-trial-protocol-before-adding-any-new-ai-tool",
+      "slug": "renegotiating-roles-at-home-when-you-are-becoming-a-different-person",
       "lane": "boom",
-      "title": "A Trial Protocol Before Adding Any New AI Tool",
-      "date": "2026-12-02",
+      "title": "Renegotiating Roles at Home When You Are Becoming a Different Person",
+      "date": "2026-12-03",
       "missing": [
         "tumblr_voa",
         "blogger",
@@ -697,6 +697,17 @@
       "lane": "boom",
       "title": "Calm on the Outside Is Not the Test: How to Tell Regulation From Suppression",
       "date": "2026-11-29",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "a-trial-protocol-before-adding-any-new-ai-tool",
+      "lane": "boom",
+      "title": "A Trial Protocol Before Adding Any New AI Tool",
+      "date": "2026-12-02",
       "missing": [
         "tumblr_voa",
         "blogger",
