@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:12:46.624Z",
+  "generatedAt": "2026-12-04T21:07:32.791Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -19,11 +19,11 @@
     "untrackedLivePosts": 41,
     "backlogPosts": 23,
     "backlinkCapableMissingUnits": 69,
-    "backlinkVerificationGaps": 7,
+    "backlinkVerificationGaps": 10,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
-    "freshPostsAwaitingBacklinks": 1,
-    "freshMissingBacklinkUnits": 3,
+    "freshPostsAwaitingBacklinks": 0,
+    "freshMissingBacklinkUnits": 0,
     "completedBacklinkUnitsInWindow": 0,
     "completedBacklinkUnitsPerDay": 0,
     "newPostsPerDay": 4,
@@ -43,8 +43,8 @@
         "missing": 23,
         "successRate": 94.6,
         "averagePerDay": 0,
-        "confirmed": 401,
-        "verificationGaps": 5,
+        "confirmed": 398,
+        "verificationGaps": 8,
         "mainBlocker": "backlink tier paused"
       },
       {
@@ -80,7 +80,7 @@
         "complete": 295,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.7,
+        "averagePerDay": 0.6,
         "confirmed": 295,
         "verificationGaps": 0,
         "mainBlocker": ""
@@ -130,7 +130,7 @@
         "complete": 201,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.4,
+        "averagePerDay": 0.3,
         "confirmed": 0,
         "verificationGaps": 201,
         "mainBlocker": ""
@@ -462,17 +462,6 @@
   ],
   "prioritizedBacklog": [
     {
-      "slug": "renegotiating-roles-at-home-when-you-are-becoming-a-different-person",
-      "lane": "boom",
-      "title": "Renegotiating Roles at Home When You Are Becoming a Different Person",
-      "date": "2026-12-03",
-      "missing": [
-        "tumblr_voa",
-        "blogger",
-        "wordpress_earthstar"
-      ]
-    },
-    {
       "slug": "name-it-to-tame-it-testing-the-labeling-habit-on-a-real-decision",
       "lane": "boom",
       "title": "Name It to Tame It? Testing the Labeling Habit on a Real Decision",
@@ -708,6 +697,17 @@
       "lane": "boom",
       "title": "A Trial Protocol Before Adding Any New AI Tool",
       "date": "2026-12-02",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "renegotiating-roles-at-home-when-you-are-becoming-a-different-person",
+      "lane": "boom",
+      "title": "Renegotiating Roles at Home When You Are Becoming a Different Person",
+      "date": "2026-12-03",
       "missing": [
         "tumblr_voa",
         "blogger",
