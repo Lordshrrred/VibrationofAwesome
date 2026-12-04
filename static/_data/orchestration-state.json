@@ -1,14 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T15:46:46.349Z",
+  "generated_at": "2026-12-04T21:26:45.450Z",
   "source": "vibrationofawesome.com",
   "publishing": {
     "queue": {
       "lane": "boom",
-      "draft_count": 18,
+      "draft_count": 17,
       "draft_slugs": [
         "a-one-week-energy-audit-for-finding-where-your-life-drains-and-restores-you",
-        "a-voice-audit-for-solo-creators-catching-drift-before-your-audience-does",
         "busy-is-not-aligned-a-diagnostic-for-productivity-that-is-really-avoidance",
         "changing-course-without-quitting-yourself-how-to-revise-a-direction-you-chose",
         "check-the-state-before-the-task-a-three-signal-guide-to-creating-from-a-stressed-body",
@@ -38,6 +37,18 @@
       ]
     },
     "recent_publishes": [
+      {
+        "slug": "a-voice-audit-for-solo-creators-catching-drift-before-your-audience-does",
+        "title": "A Voice Audit for Solo Creators: Catching Drift Before Your Audience Does",
+        "lane": "boom",
+        "date": "2026-12-04T21:26:45.425Z",
+        "url": "/blog/boom/posts/a-voice-audit-for-solo-creators-catching-drift-before-your-audience-does",
+        "tags": [
+          "ai-creator-tools"
+        ],
+        "cluster": "creator-automation",
+        "content_type": null
+      },
       {
         "slug": "renegotiating-roles-at-home-when-you-are-becoming-a-different-person",
         "title": "Renegotiating Roles at Home When You Are Becoming a Different Person",
@@ -265,21 +276,10 @@
         ],
         "cluster": "nervous-system-creativity",
         "content_type": null
-      },
-      {
-        "slug": "the-re-entry-problem-returning-to-serious-work-after-a-distracted-stretch",
-        "title": "The Re-Entry Problem: Returning to Serious Work After a Distracted Stretch",
-        "lane": "boom",
-        "date": "2026-11-13T20:26:21.679Z",
-        "url": "/blog/boom/posts/the-re-entry-problem-returning-to-serious-work-after-a-distracted-stretch",
-        "tags": [
-          "dopamine-addiction-numbing"
-        ],
-        "cluster": "dopamine-attention",
-        "content_type": null
       }
     ],
     "occupied_dates": [
+      "2026-12-04",
       "2026-12-03",
       "2026-12-02",
       "2026-12-01",
@@ -469,11 +469,11 @@
       "2015-04-08",
       "2015-03-27"
     ],
-    "next_estimated_window": "2026-12-04",
+    "next_estimated_window": "2026-12-05",
     "published_counts": {
-      "boom": 452,
+      "boom": 453,
       "matt": 18,
-      "total": 470
+      "total": 471
     }
   },
   "syndication": {
@@ -498,57 +498,57 @@
         "publish_status": "complete",
         "platform_statuses": {
           "feeder": {
+            "status": "success",
+            "timestamp": "2026-12-03T15:46:11.883Z",
+            "url": "https://lordshrrred.github.io/VOA_Feeder/blog/renegotiating-roles-at-home-when-you-are-becoming-a-different-person-insight.html"
+          },
+          "bluesky_voa": {
             "status": "not_attempted",
             "timestamp": null,
             "url": null
           },
-          "bluesky_voa": {
-            "status": "success",
-            "timestamp": "2026-12-03T15:46:46.300Z",
-            "url": "https://bsky.app/profile/vibrationofawesome.bsky.social/post/3n3rmpfm5gm2z"
-          },
           "mastodon_voa": {
-            "status": "success",
-            "timestamp": "2026-12-03T15:46:33.711Z",
-            "url": "https://mastodon.social/@Vibrationofawesome/117723152968194566"
+            "status": "not_attempted",
+            "timestamp": null,
+            "url": null
           },
           "facebook_voa": {
-            "status": "success",
-            "timestamp": "2026-12-03T15:46:33.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           },
           "pinterest": {
-            "status": "skipped",
-            "timestamp": "2026-12-03T15:46:33.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           },
           "threads": {
-            "status": "success",
-            "timestamp": "2026-12-03T15:46:33.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           },
           "instagram": {
-            "status": "success",
-            "timestamp": "2026-12-03T15:46:33.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           },
           "tumblr_voa": {
-            "status": "skipped",
-            "timestamp": "2026-12-03T15:46:33.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           },
           "blogger": {
-            "status": "skipped",
-            "timestamp": "2026-12-03T15:46:33.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           },
           "wordpress_earthstar": {
-            "status": "skipped",
-            "timestamp": "2026-12-03T15:46:33.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           }
         },
-        "success_count": 5,
+        "success_count": 1,
         "failed_count": 0
       },
       {
@@ -32000,22 +32000,22 @@
     ],
     "platform_coverage": {
       "feeder": {
-        "successes": 343,
+        "successes": 344,
         "failures": 0,
         "total": 515
       },
       "bluesky_voa": {
-        "successes": 378,
+        "successes": 377,
         "failures": 0,
         "total": 515
       },
       "mastodon_voa": {
-        "successes": 373,
+        "successes": 372,
         "failures": 5,
         "total": 515
       },
       "facebook_voa": {
-        "successes": 205,
+        "successes": 204,
         "failures": 13,
         "total": 515
       },
@@ -32025,12 +32025,12 @@
         "total": 515
       },
       "threads": {
-        "successes": 217,
+        "successes": 216,
         "failures": 0,
         "total": 515
       },
       "instagram": {
-        "successes": 215,
+        "successes": 214,
         "failures": 0,
         "total": 515
       },
@@ -39461,6 +39461,7 @@
       }
     },
     "post_to_cluster": {
+      "a-voice-audit-for-solo-creators-catching-drift-before-your-audience-does": "creator-automation",
       "renegotiating-roles-at-home-when-you-are-becoming-a-different-person": "building-life-that-fits",
       "a-trial-protocol-before-adding-any-new-ai-tool": "ai-creator-tools",
       "process-questions-that-reveal-whether-you-are-buying-from-a-maker-or-a-middleman": "art-buying-online",
@@ -39925,7 +39926,7 @@
       "nervous-system-creativity": 46,
       "dopamine-attention": 30,
       "authentic-self-expression": 48,
-      "creator-automation": 16,
+      "creator-automation": 17,
       "spiritual-productivity": 28,
       "purpose-direction": 21,
       "building-life-that-fits": 18,
@@ -41395,11 +41396,12 @@
     "window_size": 30
   },
   "timeline": {
-    "as_of": "2026-12-03T15:46:46.349Z",
-    "next_estimated_window": "2026-12-04",
+    "as_of": "2026-12-04T21:26:45.450Z",
+    "next_estimated_window": "2026-12-05",
     "queue_runway_days": 4,
     "queue_runway_status": "healthy",
     "occupied_dates": [
+      "2026-12-04",
       "2026-12-03",
       "2026-12-02",
       "2026-12-01",
@@ -41592,10 +41594,15 @@
     "retry_backlog_count": 18,
     "cadence_density": {
       "posts_last_7_days": 7,
-      "posts_last_14_days": 14,
+      "posts_last_14_days": 13,
       "posts_last_30_days": 20
     },
     "recent_publish_history": [
+      {
+        "slug": "a-voice-audit-for-solo-creators-catching-drift-before-your-audience-does",
+        "lane": "boom",
+        "date": "2026-12-04T21:26:45.425Z"
+      },
       {
         "slug": "renegotiating-roles-at-home-when-you-are-becoming-a-different-person",
         "lane": "boom",
@@ -41640,18 +41647,13 @@
         "slug": "the-relief-that-turns-into-regret-why-scrolling-feels-good-then-drains-you",
         "lane": "boom",
         "date": "2026-11-24T22:58:07.247Z"
-      },
-      {
-        "slug": "keeping-the-thought-that-belongs-to-you-a-working-rule-for-ai-assisted-thinking",
-        "lane": "boom",
-        "date": "2026-11-24T00:40:46.350Z"
       }
     ]
   },
   "_freshness": {
-    "last_export_at": "2026-12-03T15:46:46.337Z",
-    "source_event": "retry",
-    "export_duration_ms": 12,
+    "last_export_at": "2026-12-04T21:26:45.437Z",
+    "source_event": "drip_publish",
+    "export_duration_ms": 13,
     "schema_version": "1.0",
     "stale_after_minutes": 60
   }
