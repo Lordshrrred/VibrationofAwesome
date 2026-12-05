@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-04T21:27:49.752Z",
+  "lastUpdated": "2026-12-05T21:15:07.815Z",
   "recentHooks": [
     {
       "slug": "changing-course-without-quitting-yourself-how-to-revise-a-direction-you-chose",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "conscious-use-is-a-practice-of-small-decisions-not-a-lifestyle-brand",
+      "format": "creative-identity-reflection",
+      "cadenceProfile": "lyrical",
+      "density": "medium",
+      "openerStyle": "identity-confession",
+      "closerStyle": "invitation",
+      "timestamp": "2026-12-05T21:14:52.768Z"
+    },
+    {
       "slug": "a-voice-audit-for-solo-creators-catching-drift-before-your-audience-does",
       "format": "philosophical-observation",
       "cadenceProfile": "contemplative",
@@ -1147,18 +1156,19 @@
       "openerStyle": "direct",
       "closerStyle": "resonant",
       "timestamp": "2026-11-16T22:51:35.950Z"
-    },
-    {
-      "slug": "one-editorial-calendar-across-music-newsletter-and-social-without-the-chaos",
-      "format": "single-native-post",
-      "cadenceProfile": "standalone",
-      "density": "medium",
-      "openerStyle": "any",
-      "closerStyle": "complete",
-      "timestamp": "2026-11-16T22:51:25.928Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "conscious-use-is-a-practice-of-small-decisions-not-a-lifestyle-brand",
+      "archetype": "nervous-system-atmospheric",
+      "archetypeLabel": "Nervous System Atmospheric",
+      "palette": "soft-teal-mist",
+      "emotionalTone": "regulation",
+      "emotionalCluster": "somatic",
+      "family": "art",
+      "timestamp": "2026-12-05T21:15:07.815Z"
+    },
     {
       "slug": "a-voice-audit-for-solo-creators-catching-drift-before-your-audience-does",
       "archetype": "sacred-tech",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "atmospheric",
       "family": "art",
       "timestamp": "2026-11-05T02:02:32.623Z"
-    },
-    {
-      "slug": "the-weekend-test-trying-a-direction-before-betting-your-income-on-it",
-      "archetype": "minimalist-philosophy",
-      "archetypeLabel": "Minimalist Philosophy",
-      "palette": "near-black-accent",
-      "emotionalTone": "stillness",
-      "emotionalCluster": "intellectual",
-      "family": "art",
-      "timestamp": "2026-11-04T20:22:56.701Z"
     }
   ]
 }
