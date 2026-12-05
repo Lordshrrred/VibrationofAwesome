@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:39:57.728Z",
+  "generatedAt": "2026-12-05T21:58:50.611Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -14,12 +14,12 @@
     "windowDays": 14
   },
   "summary": {
-    "totalTrackedPosts": 430,
-    "totalLivePosts": 471,
+    "totalTrackedPosts": 431,
+    "totalLivePosts": 472,
     "untrackedLivePosts": 41,
-    "backlogPosts": 24,
-    "backlinkCapableMissingUnits": 72,
-    "backlinkVerificationGaps": 9,
+    "backlogPosts": 25,
+    "backlinkCapableMissingUnits": 75,
+    "backlinkVerificationGaps": 6,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
     "freshPostsAwaitingBacklinks": 1,
@@ -31,29 +31,29 @@
     "netBacklogChangePerDay": 12,
     "estimatedCatchUpDays": null,
     "largestDelayPlatform": "Blogger",
-    "largestDelayMissingUnits": 24
+    "largestDelayMissingUnits": 25
   },
   "platformTable": {
     "backlinkCapable": [
       {
         "key": "blogger",
         "platform": "Blogger",
-        "eligiblePosts": 430,
+        "eligiblePosts": 431,
         "complete": 406,
-        "missing": 24,
-        "successRate": 94.4,
+        "missing": 25,
+        "successRate": 94.2,
         "averagePerDay": 0,
-        "confirmed": 399,
-        "verificationGaps": 7,
+        "confirmed": 402,
+        "verificationGaps": 4,
         "mainBlocker": "backlink tier paused"
       },
       {
         "key": "wordpress_earthstar",
         "platform": "WordPress",
-        "eligiblePosts": 430,
+        "eligiblePosts": 431,
         "complete": 406,
-        "missing": 24,
-        "successRate": 94.4,
+        "missing": 25,
+        "successRate": 94.2,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -62,10 +62,10 @@
       {
         "key": "tumblr_voa",
         "platform": "Tumblr",
-        "eligiblePosts": 430,
+        "eligiblePosts": 431,
         "complete": 406,
-        "missing": 24,
-        "successRate": 94.4,
+        "missing": 25,
+        "successRate": 94.2,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -76,12 +76,12 @@
       {
         "key": "feeder",
         "platform": "VOA Feeder",
-        "eligiblePosts": 296,
-        "complete": 296,
+        "eligiblePosts": 297,
+        "complete": 297,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.7,
-        "confirmed": 296,
+        "confirmed": 297,
         "verificationGaps": 0,
         "mainBlocker": ""
       }
@@ -90,73 +90,73 @@
       {
         "key": "bluesky_voa",
         "platform": "Bluesky VOA",
-        "eligiblePosts": 331,
-        "complete": 331,
+        "eligiblePosts": 332,
+        "complete": 332,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.6,
         "confirmed": 142,
-        "verificationGaps": 189,
+        "verificationGaps": 190,
         "mainBlocker": ""
       },
       {
         "key": "mastodon_voa",
         "platform": "Mastodon VOA",
-        "eligiblePosts": 331,
-        "complete": 327,
+        "eligiblePosts": 332,
+        "complete": 328,
         "missing": 4,
         "successRate": 98.8,
         "averagePerDay": 0.6,
         "confirmed": 142,
-        "verificationGaps": 185,
+        "verificationGaps": 186,
         "mainBlocker": "Unexpected token '<', \"\n      <!DOCTYPE \"... is not valid JSON"
       },
       {
         "key": "facebook_voa",
         "platform": "Facebook VOA",
-        "eligiblePosts": 204,
-        "complete": 191,
+        "eligiblePosts": 205,
+        "complete": 192,
         "missing": 13,
-        "successRate": 93.6,
+        "successRate": 93.7,
         "averagePerDay": 0.6,
         "confirmed": 30,
-        "verificationGaps": 161,
+        "verificationGaps": 162,
         "mainBlocker": "(#200) If posting to a group, requires app being installed in the group, and \\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\n          and pages_manage_posts permission with page token; If posting to a page, \\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\n          sufficient administrative permission"
       },
       {
         "key": "pinterest",
         "platform": "Pinterest",
-        "eligiblePosts": 201,
-        "complete": 201,
+        "eligiblePosts": 202,
+        "complete": 202,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.3,
+        "averagePerDay": 0.4,
         "confirmed": 0,
-        "verificationGaps": 201,
+        "verificationGaps": 202,
         "mainBlocker": ""
       },
       {
         "key": "threads",
         "platform": "Threads",
-        "eligiblePosts": 203,
-        "complete": 203,
+        "eligiblePosts": 204,
+        "complete": 204,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.6,
         "confirmed": 72,
-        "verificationGaps": 131,
+        "verificationGaps": 132,
         "mainBlocker": ""
       },
       {
         "key": "instagram",
         "platform": "Instagram",
-        "eligiblePosts": 201,
-        "complete": 201,
+        "eligiblePosts": 202,
+        "complete": 202,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.6,
         "confirmed": 0,
-        "verificationGaps": 201,
+        "verificationGaps": 202,
         "mainBlocker": ""
       }
     ]
@@ -462,10 +462,10 @@
   ],
   "prioritizedBacklog": [
     {
-      "slug": "a-voice-audit-for-solo-creators-catching-drift-before-your-audience-does",
+      "slug": "conscious-use-is-a-practice-of-small-decisions-not-a-lifestyle-brand",
       "lane": "boom",
-      "title": "A Voice Audit for Solo Creators: Catching Drift Before Your Audience Does",
-      "date": "2026-12-04",
+      "title": "Conscious Use Is a Practice of Small Decisions, Not a Lifestyle Brand",
+      "date": "2026-12-05",
       "missing": [
         "tumblr_voa",
         "blogger",
@@ -719,6 +719,17 @@
       "lane": "boom",
       "title": "Renegotiating Roles at Home When You Are Becoming a Different Person",
       "date": "2026-12-03",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "a-voice-audit-for-solo-creators-catching-drift-before-your-audience-does",
+      "lane": "boom",
+      "title": "A Voice Audit for Solo Creators: Catching Drift Before Your Audience Does",
+      "date": "2026-12-04",
       "missing": [
         "tumblr_voa",
         "blogger",
