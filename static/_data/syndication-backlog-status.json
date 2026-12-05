@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:07:32.791Z",
+  "generatedAt": "2026-12-05T03:46:45.984Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -14,16 +14,16 @@
     "windowDays": 14
   },
   "summary": {
-    "totalTrackedPosts": 429,
-    "totalLivePosts": 470,
+    "totalTrackedPosts": 430,
+    "totalLivePosts": 471,
     "untrackedLivePosts": 41,
-    "backlogPosts": 23,
-    "backlinkCapableMissingUnits": 69,
-    "backlinkVerificationGaps": 10,
+    "backlogPosts": 24,
+    "backlinkCapableMissingUnits": 72,
+    "backlinkVerificationGaps": 7,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
-    "freshPostsAwaitingBacklinks": 0,
-    "freshMissingBacklinkUnits": 0,
+    "freshPostsAwaitingBacklinks": 1,
+    "freshMissingBacklinkUnits": 3,
     "completedBacklinkUnitsInWindow": 0,
     "completedBacklinkUnitsPerDay": 0,
     "newPostsPerDay": 4,
@@ -31,29 +31,29 @@
     "netBacklogChangePerDay": 12,
     "estimatedCatchUpDays": null,
     "largestDelayPlatform": "Blogger",
-    "largestDelayMissingUnits": 23
+    "largestDelayMissingUnits": 24
   },
   "platformTable": {
     "backlinkCapable": [
       {
         "key": "blogger",
         "platform": "Blogger",
-        "eligiblePosts": 429,
+        "eligiblePosts": 430,
         "complete": 406,
-        "missing": 23,
-        "successRate": 94.6,
+        "missing": 24,
+        "successRate": 94.4,
         "averagePerDay": 0,
-        "confirmed": 398,
-        "verificationGaps": 8,
+        "confirmed": 401,
+        "verificationGaps": 5,
         "mainBlocker": "backlink tier paused"
       },
       {
         "key": "wordpress_earthstar",
         "platform": "WordPress",
-        "eligiblePosts": 429,
+        "eligiblePosts": 430,
         "complete": 406,
-        "missing": 23,
-        "successRate": 94.6,
+        "missing": 24,
+        "successRate": 94.4,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -62,10 +62,10 @@
       {
         "key": "tumblr_voa",
         "platform": "Tumblr",
-        "eligiblePosts": 429,
+        "eligiblePosts": 430,
         "complete": 406,
-        "missing": 23,
-        "successRate": 94.6,
+        "missing": 24,
+        "successRate": 94.4,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -76,12 +76,12 @@
       {
         "key": "feeder",
         "platform": "VOA Feeder",
-        "eligiblePosts": 295,
-        "complete": 295,
+        "eligiblePosts": 296,
+        "complete": 296,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.6,
-        "confirmed": 295,
+        "averagePerDay": 0.7,
+        "confirmed": 296,
         "verificationGaps": 0,
         "mainBlocker": ""
       }
@@ -461,6 +461,17 @@
     }
   ],
   "prioritizedBacklog": [
+    {
+      "slug": "a-voice-audit-for-solo-creators-catching-drift-before-your-audience-does",
+      "lane": "boom",
+      "title": "A Voice Audit for Solo Creators: Catching Drift Before Your Audience Does",
+      "date": "2026-12-04",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
     {
       "slug": "name-it-to-tame-it-testing-the-labeling-habit-on-a-real-decision",
       "lane": "boom",
