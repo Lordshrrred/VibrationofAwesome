@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:03:31.693Z",
+  "generatedAt": "2026-12-08T05:21:53.092Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -15,15 +15,15 @@
   },
   "summary": {
     "totalTrackedPosts": 432,
-    "totalLivePosts": 473,
-    "untrackedLivePosts": 41,
+    "totalLivePosts": 474,
+    "untrackedLivePosts": 42,
     "backlogPosts": 26,
     "backlinkCapableMissingUnits": 78,
-    "backlinkVerificationGaps": 31,
+    "backlinkVerificationGaps": 18,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
-    "freshPostsAwaitingBacklinks": 1,
-    "freshMissingBacklinkUnits": 3,
+    "freshPostsAwaitingBacklinks": 0,
+    "freshMissingBacklinkUnits": 0,
     "completedBacklinkUnitsInWindow": 0,
     "completedBacklinkUnitsPerDay": 0,
     "newPostsPerDay": 4,
@@ -43,8 +43,8 @@
         "missing": 26,
         "successRate": 94,
         "averagePerDay": 0,
-        "confirmed": 377,
-        "verificationGaps": 29,
+        "confirmed": 390,
+        "verificationGaps": 16,
         "mainBlocker": "backlink tier paused"
       },
       {
@@ -80,7 +80,7 @@
         "complete": 298,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.7,
+        "averagePerDay": 0.6,
         "confirmed": 298,
         "verificationGaps": 0,
         "mainBlocker": ""
@@ -94,7 +94,7 @@
         "complete": 333,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.6,
+        "averagePerDay": 0.5,
         "confirmed": 142,
         "verificationGaps": 191,
         "mainBlocker": ""
@@ -106,7 +106,7 @@
         "complete": 329,
         "missing": 4,
         "successRate": 98.8,
-        "averagePerDay": 0.6,
+        "averagePerDay": 0.5,
         "confirmed": 142,
         "verificationGaps": 187,
         "mainBlocker": "Unexpected token '<', \"\n      <!DOCTYPE \"... is not valid JSON"
@@ -118,7 +118,7 @@
         "complete": 193,
         "missing": 13,
         "successRate": 93.7,
-        "averagePerDay": 0.6,
+        "averagePerDay": 0.5,
         "confirmed": 30,
         "verificationGaps": 163,
         "mainBlocker": "(#200) If posting to a group, requires app being installed in the group, and \\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\n          and pages_manage_posts permission with page token; If posting to a page, \\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\n          sufficient administrative permission"
@@ -130,7 +130,7 @@
         "complete": 203,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.4,
+        "averagePerDay": 0.3,
         "confirmed": 0,
         "verificationGaps": 203,
         "mainBlocker": ""
@@ -142,7 +142,7 @@
         "complete": 205,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.6,
+        "averagePerDay": 0.5,
         "confirmed": 72,
         "verificationGaps": 133,
         "mainBlocker": ""
@@ -154,7 +154,7 @@
         "complete": 203,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.6,
+        "averagePerDay": 0.5,
         "confirmed": 0,
         "verificationGaps": 203,
         "mainBlocker": ""
@@ -172,6 +172,13 @@
     }
   ],
   "untrackedPosts": [
+    {
+      "slug": "check-the-state-before-the-task-a-three-signal-guide-to-creating-from-a-stressed-body",
+      "title": "Check the State Before the Task: A Three-Signal Guide to Creating From a Stressed Body",
+      "lane": "boom",
+      "date": "2026-12-08T02:52:50.568Z",
+      "reason": "no_distribution_record"
+    },
     {
       "slug": "process-questions-that-reveal-whether-you-are-buying-from-a-maker-or-a-middleman",
       "title": "Process Questions That Reveal Whether You Are Buying From a Maker or a Middleman",
@@ -462,17 +469,6 @@
   ],
   "prioritizedBacklog": [
     {
-      "slug": "the-itch-before-the-tap-mapping-the-urge-to-reach-for-your-phone",
-      "lane": "boom",
-      "title": "The Itch Before the Tap: Mapping the Urge to Reach for Your Phone",
-      "date": "2026-12-06",
-      "missing": [
-        "tumblr_voa",
-        "blogger",
-        "wordpress_earthstar"
-      ]
-    },
-    {
       "slug": "name-it-to-tame-it-testing-the-labeling-habit-on-a-real-decision",
       "lane": "boom",
       "title": "Name It to Tame It? Testing the Labeling Habit on a Real Decision",
@@ -741,6 +737,17 @@
       "lane": "boom",
       "title": "Conscious Use Is a Practice of Small Decisions, Not a Lifestyle Brand",
       "date": "2026-12-05",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "the-itch-before-the-tap-mapping-the-urge-to-reach-for-your-phone",
+      "lane": "boom",
+      "title": "The Itch Before the Tap: Mapping the Urge to Reach for Your Phone",
+      "date": "2026-12-06",
       "missing": [
         "tumblr_voa",
         "blogger",
