@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:58:05.081Z",
+  "generatedAt": "2026-12-09T04:59:26.010Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -14,16 +14,16 @@
     "windowDays": 14
   },
   "summary": {
-    "totalTrackedPosts": 432,
-    "totalLivePosts": 474,
+    "totalTrackedPosts": 433,
+    "totalLivePosts": 475,
     "untrackedLivePosts": 42,
-    "backlogPosts": 26,
-    "backlinkCapableMissingUnits": 78,
+    "backlogPosts": 27,
+    "backlinkCapableMissingUnits": 81,
     "backlinkVerificationGaps": 21,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
-    "freshPostsAwaitingBacklinks": 0,
-    "freshMissingBacklinkUnits": 0,
+    "freshPostsAwaitingBacklinks": 1,
+    "freshMissingBacklinkUnits": 3,
     "completedBacklinkUnitsInWindow": 0,
     "completedBacklinkUnitsPerDay": 0,
     "newPostsPerDay": 4,
@@ -31,17 +31,17 @@
     "netBacklogChangePerDay": 12,
     "estimatedCatchUpDays": null,
     "largestDelayPlatform": "Blogger",
-    "largestDelayMissingUnits": 26
+    "largestDelayMissingUnits": 27
   },
   "platformTable": {
     "backlinkCapable": [
       {
         "key": "blogger",
         "platform": "Blogger",
-        "eligiblePosts": 432,
+        "eligiblePosts": 433,
         "complete": 406,
-        "missing": 26,
-        "successRate": 94,
+        "missing": 27,
+        "successRate": 93.8,
         "averagePerDay": 0,
         "confirmed": 387,
         "verificationGaps": 19,
@@ -50,10 +50,10 @@
       {
         "key": "wordpress_earthstar",
         "platform": "WordPress",
-        "eligiblePosts": 432,
+        "eligiblePosts": 433,
         "complete": 406,
-        "missing": 26,
-        "successRate": 94,
+        "missing": 27,
+        "successRate": 93.8,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -62,10 +62,10 @@
       {
         "key": "tumblr_voa",
         "platform": "Tumblr",
-        "eligiblePosts": 432,
+        "eligiblePosts": 433,
         "complete": 406,
-        "missing": 26,
-        "successRate": 94,
+        "missing": 27,
+        "successRate": 93.8,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -76,12 +76,12 @@
       {
         "key": "feeder",
         "platform": "VOA Feeder",
-        "eligiblePosts": 298,
-        "complete": 298,
+        "eligiblePosts": 299,
+        "complete": 299,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.6,
-        "confirmed": 298,
+        "averagePerDay": 0.7,
+        "confirmed": 299,
         "verificationGaps": 0,
         "mainBlocker": ""
       }
@@ -90,73 +90,73 @@
       {
         "key": "bluesky_voa",
         "platform": "Bluesky VOA",
-        "eligiblePosts": 333,
-        "complete": 333,
+        "eligiblePosts": 334,
+        "complete": 334,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.5,
+        "averagePerDay": 0.6,
         "confirmed": 142,
-        "verificationGaps": 191,
+        "verificationGaps": 192,
         "mainBlocker": ""
       },
       {
         "key": "mastodon_voa",
         "platform": "Mastodon VOA",
-        "eligiblePosts": 333,
-        "complete": 329,
+        "eligiblePosts": 334,
+        "complete": 330,
         "missing": 4,
         "successRate": 98.8,
-        "averagePerDay": 0.5,
+        "averagePerDay": 0.6,
         "confirmed": 142,
-        "verificationGaps": 187,
+        "verificationGaps": 188,
         "mainBlocker": "Unexpected token '<', \"\n      <!DOCTYPE \"... is not valid JSON"
       },
       {
         "key": "facebook_voa",
         "platform": "Facebook VOA",
-        "eligiblePosts": 206,
-        "complete": 193,
+        "eligiblePosts": 207,
+        "complete": 194,
         "missing": 13,
         "successRate": 93.7,
-        "averagePerDay": 0.5,
+        "averagePerDay": 0.6,
         "confirmed": 30,
-        "verificationGaps": 163,
+        "verificationGaps": 164,
         "mainBlocker": "(#200) If posting to a group, requires app being installed in the group, and \\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\n          and pages_manage_posts permission with page token; If posting to a page, \\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\n          sufficient administrative permission"
       },
       {
         "key": "pinterest",
         "platform": "Pinterest",
-        "eligiblePosts": 203,
-        "complete": 203,
+        "eligiblePosts": 204,
+        "complete": 204,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.3,
+        "averagePerDay": 0.4,
         "confirmed": 0,
-        "verificationGaps": 203,
+        "verificationGaps": 204,
         "mainBlocker": ""
       },
       {
         "key": "threads",
         "platform": "Threads",
-        "eligiblePosts": 205,
-        "complete": 205,
+        "eligiblePosts": 206,
+        "complete": 206,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.5,
+        "averagePerDay": 0.6,
         "confirmed": 72,
-        "verificationGaps": 133,
+        "verificationGaps": 134,
         "mainBlocker": ""
       },
       {
         "key": "instagram",
         "platform": "Instagram",
-        "eligiblePosts": 203,
-        "complete": 203,
+        "eligiblePosts": 204,
+        "complete": 204,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.5,
+        "averagePerDay": 0.6,
         "confirmed": 0,
-        "verificationGaps": 203,
+        "verificationGaps": 204,
         "mainBlocker": ""
       }
     ]
@@ -468,6 +468,17 @@
     }
   ],
   "prioritizedBacklog": [
+    {
+      "slug": "separating-inherited-standards-from-your-own-creative-values",
+      "lane": "boom",
+      "title": "Separating Inherited Standards from Your Own Creative Values",
+      "date": "2026-12-09",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
     {
       "slug": "name-it-to-tame-it-testing-the-labeling-habit-on-a-real-decision",
       "lane": "boom",
