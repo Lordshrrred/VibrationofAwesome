@@ -1,11 +1,11 @@
-# SEO Intelligence Report ~ 2026-12-03
+# SEO Intelligence Report ~ 2026-12-09
 
 Default source: Google Search Console + GA4. No Anthropic, OpenAI, paid web-search, or rank-check API calls are made by this report.
 
 ## Data Freshness and Connections
 
-- Period: 2026-11-03 to 2026-11-30
-- Comparison: 2026-10-06 to 2026-11-02
+- Period: 2026-11-09 to 2026-12-06
+- Comparison: 2026-10-12 to 2026-11-08
 - Search Console: connected
 - GA4: connected
 - API requests attempted this run: 8
@@ -40,12 +40,14 @@ _None found in this run._
 
 | Page | Sessions | Engagement | Suggested action |
 | --- | --- | --- | --- |
-| /blog/boom/posts/tony-robbins-ai-training-2026-is-this-one-actually-worth-it | 8 | 87.5% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
+| /blog/boom/posts/tony-robbins-ai-training-2026-is-this-one-actually-worth-it | 8 | 62.5% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
 | /blog/boom/posts/tony-robbins-scam-accusations-in-2026-whats-actually-being-said | 5 | 100.0% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
 
 ## Traffic but Weak Engagement
 
-_None found in this run._
+| Page | Sessions | Engagement | Suggested action |
+| --- | --- | --- | --- |
+| /blog/boom/posts/how-to-set-up-chatgpt-projects-workspace-for-creators | 3 | 33.3% | Check intent mismatch, improve the opening answer, and reduce filler before the useful answer. |
 
 ## Hidden-Query Discoveries
 
@@ -62,12 +64,13 @@ _None found in this run._
 ## Top Five Prioritized Actions
 
 1. Send more internal links to /blog/boom/posts/tony-robbins-ai-training-2026-is-this-one-actually-worth-it; organic engagement is strong.
+2. Review /blog/boom/posts/how-to-set-up-chatgpt-projects-workspace-for-creators; organic sessions exist but engagement is weak.
 
 ## Existing Operational Context
 
-- Published posts indexed locally: 469
+- Published posts indexed locally: 475
 - Authority assets indexed locally: 16
-- Syndication result records available: 514
+- Syndication result records available: 519
 
 ## Data Limitations
 
@@ -79,35 +82,26 @@ _None found in this run._
 
 | Page | Views | Users |
 | --- | --- | --- |
-| /field-guide/ | 6 | 6 |
-| /ai-engine/ | 4 | 3 |
-| /hubs/ai-advantage/ | 2 | 2 |
-| /hubs/ai-creator-workflows/ | 2 | 2 |
-| /hubs/voa-concepts/ | 2 | 2 |
-| /tools/creative-signal-finder/ | 2 | 2 |
-| /ai-engine | 1 | 1 |
-| /field-guide | 1 | 1 |
+| /field-guide/ | 4 | 4 |
+| /ai-engine/ | 3 | 3 |
+| /ai-engine | 2 | 2 |
+| /field-guide | 2 | 2 |
+| /hubs/meditation | 2 | 2 |
 | /hubs | 1 | 1 |
 | /hubs/adhd-focus | 1 | 1 |
-| /hubs/adhd-focus/ | 1 | 1 |
 | /hubs/ai-advantage | 1 | 1 |
 | /hubs/ai-creator-workflows | 1 | 1 |
 | /hubs/creativity | 1 | 1 |
 | /hubs/dopamine-attention | 1 | 1 |
-| /hubs/dopamine-attention/ | 1 | 1 |
-| /hubs/meditation | 1 | 1 |
 | /hubs/nervous-system-regulation | 1 | 1 |
-| /hubs/nervous-system-regulation/ | 1 | 1 |
 | /hubs/personal-growth | 1 | 1 |
 | /hubs/purpose | 1 | 1 |
-| /hubs/purpose/ | 1 | 1 |
 | /hubs/self-trust | 1 | 1 |
 | /hubs/voa-concepts | 1 | 1 |
 | /tools | 1 | 1 |
-| /tools/digital-attention-audit/ | 1 | 1 |
-| /tools/nervous-system-reset/ | 1 | 1 |
-| /tools/the-compass-point/ | 1 | 1 |
-| /tools/the-honest-mirror/ | 1 | 1 |
+| /tools/digital-attention-audit | 1 | 1 |
+| /tools/the-honest-mirror | 1 | 1 |
+| /tools/the-inner-yes | 1 | 1 |
 
 
 Pages absent from GA4 have no recorded views in this period; blockers, consent and tagging limit coverage. Conversion events are observed only after correct event delivery.
