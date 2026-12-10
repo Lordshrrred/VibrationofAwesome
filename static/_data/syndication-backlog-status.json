@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T21:34:49.599Z",
+  "generatedAt": "2026-12-10T10:42:29.039Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -15,15 +15,15 @@
   },
   "summary": {
     "totalTrackedPosts": 433,
-    "totalLivePosts": 475,
-    "untrackedLivePosts": 42,
+    "totalLivePosts": 476,
+    "untrackedLivePosts": 43,
     "backlogPosts": 27,
     "backlinkCapableMissingUnits": 81,
-    "backlinkVerificationGaps": 13,
+    "backlinkVerificationGaps": 15,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
-    "freshPostsAwaitingBacklinks": 1,
-    "freshMissingBacklinkUnits": 3,
+    "freshPostsAwaitingBacklinks": 0,
+    "freshMissingBacklinkUnits": 0,
     "completedBacklinkUnitsInWindow": 0,
     "completedBacklinkUnitsPerDay": 0,
     "newPostsPerDay": 4,
@@ -43,8 +43,8 @@
         "missing": 27,
         "successRate": 93.8,
         "averagePerDay": 0,
-        "confirmed": 395,
-        "verificationGaps": 11,
+        "confirmed": 393,
+        "verificationGaps": 13,
         "mainBlocker": "backlink tier paused"
       },
       {
@@ -172,6 +172,13 @@
     }
   ],
   "untrackedPosts": [
+    {
+      "slug": "busy-is-not-aligned-a-diagnostic-for-productivity-that-is-really-avoidance",
+      "title": "Busy Is Not Aligned: A Diagnostic for Productivity That Is Really Avoidance",
+      "lane": "boom",
+      "date": "2026-12-10T04:00:21.737Z",
+      "reason": "no_distribution_record"
+    },
     {
       "slug": "check-the-state-before-the-task-a-three-signal-guide-to-creating-from-a-stressed-body",
       "title": "Check the State Before the Task: A Three-Signal Guide to Creating From a Stressed Body",
@@ -469,17 +476,6 @@
   ],
   "prioritizedBacklog": [
     {
-      "slug": "separating-inherited-standards-from-your-own-creative-values",
-      "lane": "boom",
-      "title": "Separating Inherited Standards from Your Own Creative Values",
-      "date": "2026-12-09",
-      "missing": [
-        "tumblr_voa",
-        "blogger",
-        "wordpress_earthstar"
-      ]
-    },
-    {
       "slug": "name-it-to-tame-it-testing-the-labeling-habit-on-a-real-decision",
       "lane": "boom",
       "title": "Name It to Tame It? Testing the Labeling Habit on a Real Decision",
@@ -759,6 +755,17 @@
       "lane": "boom",
       "title": "The Itch Before the Tap: Mapping the Urge to Reach for Your Phone",
       "date": "2026-12-06",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "separating-inherited-standards-from-your-own-creative-values",
+      "lane": "boom",
+      "title": "Separating Inherited Standards from Your Own Creative Values",
+      "date": "2026-12-09",
       "missing": [
         "tumblr_voa",
         "blogger",
