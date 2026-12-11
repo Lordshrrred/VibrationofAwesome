@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-08T23:59:58.138Z",
+  "lastUpdated": "2026-12-11T06:30:44.969Z",
   "recentHooks": [
     {
       "slug": "designing-the-room-your-nervous-system-can-work-in",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "choosing-with-partial-information-a-decision-method-for-real-life-directions",
+      "format": "reflective-essay",
+      "cadenceProfile": "slow-layered",
+      "density": "dense",
+      "openerStyle": "grounded-observation",
+      "closerStyle": "quiet-wisdom",
+      "timestamp": "2026-12-11T06:30:21.440Z"
+    },
+    {
       "slug": "separating-inherited-standards-from-your-own-creative-values",
       "format": "single-native-post",
       "cadenceProfile": "standalone",
@@ -1147,18 +1156,19 @@
       "openerStyle": "contradiction",
       "closerStyle": "earned-realization",
       "timestamp": "2026-11-17T21:40:24.403Z"
-    },
-    {
-      "slug": "anxious-making-working-with-worry-instead-of-waiting-for-it-to-leave",
-      "format": "conversational-reflection",
-      "cadenceProfile": "casual-spoken",
-      "density": "light-medium",
-      "openerStyle": "mid-conversation",
-      "closerStyle": "natural-landing",
-      "timestamp": "2026-11-17T21:40:07.192Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "choosing-with-partial-information-a-decision-method-for-real-life-directions",
+      "archetype": "premium-quote-card",
+      "archetypeLabel": "Premium Quote Card",
+      "palette": "teal-on-dark",
+      "emotionalTone": "clarity",
+      "emotionalCluster": "intellectual",
+      "family": "art",
+      "timestamp": "2026-12-11T06:30:44.969Z"
+    },
     {
       "slug": "separating-inherited-standards-from-your-own-creative-values",
       "archetype": "cinematic-ideogram",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "somatic",
       "family": "art",
       "timestamp": "2026-11-06T19:55:45.270Z"
-    },
-    {
-      "slug": "human-meaning-in-a-world-of-capable-machines-a-working-answer",
-      "archetype": "abstract-creator-life",
-      "archetypeLabel": "Abstract Creator Life",
-      "palette": "studio-cyan",
-      "emotionalTone": "craft",
-      "emotionalCluster": "grounded",
-      "family": "art",
-      "timestamp": "2026-11-06T02:02:02.946Z"
     }
   ]
 }
