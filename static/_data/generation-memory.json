@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-11T06:30:44.969Z",
+  "lastUpdated": "2026-12-12T06:31:44.556Z",
   "recentHooks": [
     {
       "slug": "designing-the-room-your-nervous-system-can-work-in",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "the-decision-window-why-upset-brains-choose-badly-and-what-to-do-in-the-gap",
+      "format": "manifesto-conviction",
+      "cadenceProfile": "charged-decisive",
+      "density": "medium-dense",
+      "openerStyle": "strong-declarative",
+      "closerStyle": "worldview-shift",
+      "timestamp": "2026-12-12T06:31:39.953Z"
+    },
+    {
       "slug": "choosing-with-partial-information-a-decision-method-for-real-life-directions",
       "format": "reflective-essay",
       "cadenceProfile": "slow-layered",
@@ -1147,18 +1156,19 @@
       "openerStyle": "conceptual-paradox",
       "closerStyle": "open-question",
       "timestamp": "2026-11-17T21:40:35.960Z"
-    },
-    {
-      "slug": "the-re-entry-problem-returning-to-serious-work-after-a-distracted-stretch",
-      "format": "tension-revelation",
-      "cadenceProfile": "tension-then-release",
-      "density": "medium-dense",
-      "openerStyle": "contradiction",
-      "closerStyle": "earned-realization",
-      "timestamp": "2026-11-17T21:40:24.403Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "the-decision-window-why-upset-brains-choose-badly-and-what-to-do-in-the-gap",
+      "archetype": "list-resource-card",
+      "archetypeLabel": "List / Resource Card",
+      "palette": "teal-on-dark",
+      "emotionalTone": "practical",
+      "emotionalCluster": "useful",
+      "family": "utility",
+      "timestamp": "2026-12-12T06:31:44.556Z"
+    },
     {
       "slug": "choosing-with-partial-information-a-decision-method-for-real-life-directions",
       "archetype": "premium-quote-card",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "intellectual",
       "family": "art",
       "timestamp": "2026-11-07T01:42:18.822Z"
-    },
-    {
-      "slug": "engineering-idle-time-designing-low-demand-moments-that-feed-your-ideas",
-      "archetype": "nervous-system-atmospheric",
-      "archetypeLabel": "Nervous System Atmospheric",
-      "palette": "soft-teal-mist",
-      "emotionalTone": "regulation",
-      "emotionalCluster": "somatic",
-      "family": "art",
-      "timestamp": "2026-11-06T19:55:45.270Z"
     }
   ]
 }
