@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:51:57.597Z",
+  "generatedAt": "2026-12-12T15:01:17.148Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -14,11 +14,11 @@
     "windowDays": 14
   },
   "summary": {
-    "totalTrackedPosts": 434,
-    "totalLivePosts": 477,
+    "totalTrackedPosts": 435,
+    "totalLivePosts": 478,
     "untrackedLivePosts": 43,
-    "backlogPosts": 28,
-    "backlinkCapableMissingUnits": 84,
+    "backlogPosts": 29,
+    "backlinkCapableMissingUnits": 87,
     "backlinkVerificationGaps": 4,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
@@ -31,17 +31,17 @@
     "netBacklogChangePerDay": 12,
     "estimatedCatchUpDays": null,
     "largestDelayPlatform": "Blogger",
-    "largestDelayMissingUnits": 28
+    "largestDelayMissingUnits": 29
   },
   "platformTable": {
     "backlinkCapable": [
       {
         "key": "blogger",
         "platform": "Blogger",
-        "eligiblePosts": 434,
+        "eligiblePosts": 435,
         "complete": 406,
-        "missing": 28,
-        "successRate": 93.5,
+        "missing": 29,
+        "successRate": 93.3,
         "averagePerDay": 0,
         "confirmed": 404,
         "verificationGaps": 2,
@@ -50,10 +50,10 @@
       {
         "key": "wordpress_earthstar",
         "platform": "WordPress",
-        "eligiblePosts": 434,
+        "eligiblePosts": 435,
         "complete": 406,
-        "missing": 28,
-        "successRate": 93.5,
+        "missing": 29,
+        "successRate": 93.3,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -62,10 +62,10 @@
       {
         "key": "tumblr_voa",
         "platform": "Tumblr",
-        "eligiblePosts": 434,
+        "eligiblePosts": 435,
         "complete": 406,
-        "missing": 28,
-        "successRate": 93.5,
+        "missing": 29,
+        "successRate": 93.3,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -76,12 +76,12 @@
       {
         "key": "feeder",
         "platform": "VOA Feeder",
-        "eligiblePosts": 300,
-        "complete": 300,
+        "eligiblePosts": 301,
+        "complete": 301,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.6,
-        "confirmed": 300,
+        "averagePerDay": 0.7,
+        "confirmed": 301,
         "verificationGaps": 0,
         "mainBlocker": ""
       }
@@ -90,37 +90,37 @@
       {
         "key": "bluesky_voa",
         "platform": "Bluesky VOA",
-        "eligiblePosts": 335,
-        "complete": 335,
+        "eligiblePosts": 336,
+        "complete": 336,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.5,
+        "averagePerDay": 0.6,
         "confirmed": 142,
-        "verificationGaps": 193,
+        "verificationGaps": 194,
         "mainBlocker": ""
       },
       {
         "key": "mastodon_voa",
         "platform": "Mastodon VOA",
-        "eligiblePosts": 335,
-        "complete": 331,
+        "eligiblePosts": 336,
+        "complete": 332,
         "missing": 4,
         "successRate": 98.8,
-        "averagePerDay": 0.5,
+        "averagePerDay": 0.6,
         "confirmed": 142,
-        "verificationGaps": 189,
+        "verificationGaps": 190,
         "mainBlocker": "Unexpected token '<', \"\n      <!DOCTYPE \"... is not valid JSON"
       },
       {
         "key": "facebook_voa",
         "platform": "Facebook VOA",
-        "eligiblePosts": 208,
-        "complete": 195,
+        "eligiblePosts": 209,
+        "complete": 196,
         "missing": 13,
         "successRate": 93.8,
-        "averagePerDay": 0.5,
+        "averagePerDay": 0.6,
         "confirmed": 30,
-        "verificationGaps": 165,
+        "verificationGaps": 166,
         "mainBlocker": "(#200) If posting to a group, requires app being installed in the group, and \\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\n          and pages_manage_posts permission with page token; If posting to a page, \\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\n          sufficient administrative permission"
       },
       {
@@ -138,25 +138,25 @@
       {
         "key": "threads",
         "platform": "Threads",
-        "eligiblePosts": 207,
-        "complete": 207,
+        "eligiblePosts": 208,
+        "complete": 208,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.5,
+        "averagePerDay": 0.6,
         "confirmed": 72,
-        "verificationGaps": 135,
+        "verificationGaps": 136,
         "mainBlocker": ""
       },
       {
         "key": "instagram",
         "platform": "Instagram",
-        "eligiblePosts": 205,
-        "complete": 205,
+        "eligiblePosts": 206,
+        "complete": 206,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.5,
+        "averagePerDay": 0.6,
         "confirmed": 0,
-        "verificationGaps": 205,
+        "verificationGaps": 206,
         "mainBlocker": ""
       }
     ]
@@ -476,10 +476,10 @@
   ],
   "prioritizedBacklog": [
     {
-      "slug": "choosing-with-partial-information-a-decision-method-for-real-life-directions",
+      "slug": "the-decision-window-why-upset-brains-choose-badly-and-what-to-do-in-the-gap",
       "lane": "boom",
-      "title": "Choosing With Partial Information: A Decision Method for Real Life Directions",
-      "date": "2026-12-11",
+      "title": "The Decision Window: Why Upset Brains Choose Badly and What to Do in the Gap",
+      "date": "2026-12-12",
       "missing": [
         "tumblr_voa",
         "blogger",
@@ -777,6 +777,17 @@
       "lane": "boom",
       "title": "Separating Inherited Standards from Your Own Creative Values",
       "date": "2026-12-09",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "choosing-with-partial-information-a-decision-method-for-real-life-directions",
+      "lane": "boom",
+      "title": "Choosing With Partial Information: A Decision Method for Real Life Directions",
+      "date": "2026-12-11",
       "missing": [
         "tumblr_voa",
         "blogger",
