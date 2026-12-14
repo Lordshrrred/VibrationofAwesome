@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-12T06:31:44.556Z",
+  "lastUpdated": "2026-12-14T04:19:03.786Z",
   "recentHooks": [
     {
       "slug": "designing-the-room-your-nervous-system-can-work-in",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "the-setup-cost-you-dont-see-in-ai-tool-reviews",
+      "format": "conversational-reflection",
+      "cadenceProfile": "casual-spoken",
+      "density": "light-medium",
+      "openerStyle": "mid-conversation",
+      "closerStyle": "natural-landing",
+      "timestamp": "2026-12-14T04:18:51.411Z"
+    },
+    {
       "slug": "the-decision-window-why-upset-brains-choose-badly-and-what-to-do-in-the-gap",
       "format": "manifesto-conviction",
       "cadenceProfile": "charged-decisive",
@@ -1147,18 +1156,19 @@
       "openerStyle": "any",
       "closerStyle": "complete",
       "timestamp": "2026-11-17T21:40:44.400Z"
-    },
-    {
-      "slug": "attention-as-a-resource-you-can-allocate-on-purpose",
-      "format": "philosophical-observation",
-      "cadenceProfile": "contemplative",
-      "density": "medium-dense",
-      "openerStyle": "conceptual-paradox",
-      "closerStyle": "open-question",
-      "timestamp": "2026-11-17T21:40:35.960Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "the-setup-cost-you-dont-see-in-ai-tool-reviews",
+      "archetype": "symbolic-consciousness",
+      "archetypeLabel": "Symbolic Consciousness",
+      "palette": "cosmic-teal",
+      "emotionalTone": "cosmic",
+      "emotionalCluster": "mystical",
+      "family": "art",
+      "timestamp": "2026-12-14T04:19:03.786Z"
+    },
     {
       "slug": "the-decision-window-why-upset-brains-choose-badly-and-what-to-do-in-the-gap",
       "archetype": "list-resource-card",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "mystical",
       "family": "art",
       "timestamp": "2026-11-07T18:00:01.584Z"
-    },
-    {
-      "slug": "a-morning-check-in-that-shapes-the-day-without-a-rigid-routine",
-      "archetype": "premium-quote-card",
-      "archetypeLabel": "Premium Quote Card",
-      "palette": "teal-on-dark",
-      "emotionalTone": "clarity",
-      "emotionalCluster": "intellectual",
-      "family": "art",
-      "timestamp": "2026-11-07T01:42:18.822Z"
     }
   ]
 }
