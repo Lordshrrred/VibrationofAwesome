@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:09:42.870Z",
+  "generatedAt": "2026-12-14T10:09:33.319Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -14,16 +14,16 @@
     "windowDays": 14
   },
   "summary": {
-    "totalTrackedPosts": 435,
-    "totalLivePosts": 479,
+    "totalTrackedPosts": 436,
+    "totalLivePosts": 480,
     "untrackedLivePosts": 44,
-    "backlogPosts": 29,
-    "backlinkCapableMissingUnits": 87,
-    "backlinkVerificationGaps": 10,
+    "backlogPosts": 30,
+    "backlinkCapableMissingUnits": 90,
+    "backlinkVerificationGaps": 9,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
-    "freshPostsAwaitingBacklinks": 0,
-    "freshMissingBacklinkUnits": 0,
+    "freshPostsAwaitingBacklinks": 1,
+    "freshMissingBacklinkUnits": 3,
     "completedBacklinkUnitsInWindow": 0,
     "completedBacklinkUnitsPerDay": 0,
     "newPostsPerDay": 4,
@@ -31,29 +31,29 @@
     "netBacklogChangePerDay": 12,
     "estimatedCatchUpDays": null,
     "largestDelayPlatform": "Blogger",
-    "largestDelayMissingUnits": 29
+    "largestDelayMissingUnits": 30
   },
   "platformTable": {
     "backlinkCapable": [
       {
         "key": "blogger",
         "platform": "Blogger",
-        "eligiblePosts": 435,
+        "eligiblePosts": 436,
         "complete": 406,
-        "missing": 29,
-        "successRate": 93.3,
+        "missing": 30,
+        "successRate": 93.1,
         "averagePerDay": 0,
-        "confirmed": 398,
-        "verificationGaps": 8,
+        "confirmed": 399,
+        "verificationGaps": 7,
         "mainBlocker": "backlink tier paused"
       },
       {
         "key": "wordpress_earthstar",
         "platform": "WordPress",
-        "eligiblePosts": 435,
+        "eligiblePosts": 436,
         "complete": 406,
-        "missing": 29,
-        "successRate": 93.3,
+        "missing": 30,
+        "successRate": 93.1,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -62,10 +62,10 @@
       {
         "key": "tumblr_voa",
         "platform": "Tumblr",
-        "eligiblePosts": 435,
+        "eligiblePosts": 436,
         "complete": 406,
-        "missing": 29,
-        "successRate": 93.3,
+        "missing": 30,
+        "successRate": 93.1,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -76,12 +76,12 @@
       {
         "key": "feeder",
         "platform": "VOA Feeder",
-        "eligiblePosts": 301,
-        "complete": 301,
+        "eligiblePosts": 302,
+        "complete": 302,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.6,
-        "confirmed": 301,
+        "confirmed": 302,
         "verificationGaps": 0,
         "mainBlocker": ""
       }
@@ -90,73 +90,73 @@
       {
         "key": "bluesky_voa",
         "platform": "Bluesky VOA",
-        "eligiblePosts": 336,
-        "complete": 336,
+        "eligiblePosts": 337,
+        "complete": 337,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.4,
+        "averagePerDay": 0.5,
         "confirmed": 142,
-        "verificationGaps": 194,
+        "verificationGaps": 195,
         "mainBlocker": ""
       },
       {
         "key": "mastodon_voa",
         "platform": "Mastodon VOA",
-        "eligiblePosts": 336,
-        "complete": 332,
+        "eligiblePosts": 337,
+        "complete": 333,
         "missing": 4,
         "successRate": 98.8,
-        "averagePerDay": 0.4,
+        "averagePerDay": 0.5,
         "confirmed": 142,
-        "verificationGaps": 190,
+        "verificationGaps": 191,
         "mainBlocker": "Unexpected token '<', \"\n      <!DOCTYPE \"... is not valid JSON"
       },
       {
         "key": "facebook_voa",
         "platform": "Facebook VOA",
-        "eligiblePosts": 209,
-        "complete": 196,
+        "eligiblePosts": 210,
+        "complete": 197,
         "missing": 13,
         "successRate": 93.8,
-        "averagePerDay": 0.4,
+        "averagePerDay": 0.5,
         "confirmed": 30,
-        "verificationGaps": 166,
+        "verificationGaps": 167,
         "mainBlocker": "(#200) If posting to a group, requires app being installed in the group, and \\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\n          and pages_manage_posts permission with page token; If posting to a page, \\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\n          sufficient administrative permission"
       },
       {
         "key": "pinterest",
         "platform": "Pinterest",
-        "eligiblePosts": 204,
-        "complete": 204,
+        "eligiblePosts": 205,
+        "complete": 205,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.3,
+        "averagePerDay": 0.4,
         "confirmed": 0,
-        "verificationGaps": 204,
+        "verificationGaps": 205,
         "mainBlocker": ""
       },
       {
         "key": "threads",
         "platform": "Threads",
-        "eligiblePosts": 208,
-        "complete": 208,
+        "eligiblePosts": 209,
+        "complete": 209,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.4,
+        "averagePerDay": 0.5,
         "confirmed": 72,
-        "verificationGaps": 136,
+        "verificationGaps": 137,
         "mainBlocker": ""
       },
       {
         "key": "instagram",
         "platform": "Instagram",
-        "eligiblePosts": 206,
-        "complete": 206,
+        "eligiblePosts": 207,
+        "complete": 207,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.4,
+        "averagePerDay": 0.5,
         "confirmed": 0,
-        "verificationGaps": 206,
+        "verificationGaps": 207,
         "mainBlocker": ""
       }
     ]
@@ -482,6 +482,17 @@
     }
   ],
   "prioritizedBacklog": [
+    {
+      "slug": "the-setup-cost-you-dont-see-in-ai-tool-reviews",
+      "lane": "boom",
+      "title": "The Setup Cost You Don't See in AI Tool Reviews",
+      "date": "2026-12-14",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
     {
       "slug": "name-it-to-tame-it-testing-the-labeling-habit-on-a-real-decision",
       "lane": "boom",
