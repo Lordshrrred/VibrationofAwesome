@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:09:33.319Z",
+  "generatedAt": "2026-12-15T07:54:00.574Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -19,11 +19,11 @@
     "untrackedLivePosts": 44,
     "backlogPosts": 30,
     "backlinkCapableMissingUnits": 90,
-    "backlinkVerificationGaps": 9,
+    "backlinkVerificationGaps": 12,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
-    "freshPostsAwaitingBacklinks": 1,
-    "freshMissingBacklinkUnits": 3,
+    "freshPostsAwaitingBacklinks": 0,
+    "freshMissingBacklinkUnits": 0,
     "completedBacklinkUnitsInWindow": 0,
     "completedBacklinkUnitsPerDay": 0,
     "newPostsPerDay": 4,
@@ -43,8 +43,8 @@
         "missing": 30,
         "successRate": 93.1,
         "averagePerDay": 0,
-        "confirmed": 399,
-        "verificationGaps": 7,
+        "confirmed": 396,
+        "verificationGaps": 10,
         "mainBlocker": "backlink tier paused"
       },
       {
@@ -483,17 +483,6 @@
   ],
   "prioritizedBacklog": [
     {
-      "slug": "the-setup-cost-you-dont-see-in-ai-tool-reviews",
-      "lane": "boom",
-      "title": "The Setup Cost You Don't See in AI Tool Reviews",
-      "date": "2026-12-14",
-      "missing": [
-        "tumblr_voa",
-        "blogger",
-        "wordpress_earthstar"
-      ]
-    },
-    {
       "slug": "name-it-to-tame-it-testing-the-labeling-habit-on-a-real-decision",
       "lane": "boom",
       "title": "Name It to Tame It? Testing the Labeling Habit on a Real Decision",
@@ -806,6 +795,17 @@
       "lane": "boom",
       "title": "The Decision Window: Why Upset Brains Choose Badly and What to Do in the Gap",
       "date": "2026-12-12",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "the-setup-cost-you-dont-see-in-ai-tool-reviews",
+      "lane": "boom",
+      "title": "The Setup Cost You Don't See in AI Tool Reviews",
+      "date": "2026-12-14",
       "missing": [
         "tumblr_voa",
         "blogger",
