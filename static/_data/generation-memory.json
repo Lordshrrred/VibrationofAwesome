@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-15T10:42:56.571Z",
+  "lastUpdated": "2026-12-16T06:26:35.163Z",
   "recentHooks": [
     {
       "slug": "designing-the-room-your-nervous-system-can-work-in",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "the-keep-by-hand-list-sorting-your-weekly-creator-tasks-into-voice-work-and-logistics",
+      "format": "philosophical-observation",
+      "cadenceProfile": "contemplative",
+      "density": "medium-dense",
+      "openerStyle": "conceptual-paradox",
+      "closerStyle": "open-question",
+      "timestamp": "2026-12-16T06:26:12.835Z"
+    },
+    {
       "slug": "a-one-week-energy-audit-for-finding-where-your-life-drains-and-restores-you",
       "format": "tension-revelation",
       "cadenceProfile": "tension-then-release",
@@ -1147,18 +1156,19 @@
       "openerStyle": "grounded-observation",
       "closerStyle": "quiet-wisdom",
       "timestamp": "2026-11-18T21:17:27.135Z"
-    },
-    {
-      "slug": "burnout-or-wrong-role-practical-ways-to-tell-the-difference-before-you-quit",
-      "format": "creative-identity-reflection",
-      "cadenceProfile": "lyrical",
-      "density": "medium",
-      "openerStyle": "identity-confession",
-      "closerStyle": "invitation",
-      "timestamp": "2026-11-17T21:40:55.191Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "the-keep-by-hand-list-sorting-your-weekly-creator-tasks-into-voice-work-and-logistics",
+      "archetype": "sacred-tech",
+      "archetypeLabel": "Sacred Tech / Consciousness-Tech",
+      "palette": "circuit-teal",
+      "emotionalTone": "emergence",
+      "emotionalCluster": "mystical",
+      "family": "art",
+      "timestamp": "2026-12-16T06:26:35.163Z"
+    },
     {
       "slug": "a-one-week-energy-audit-for-finding-where-your-life-drains-and-restores-you",
       "archetype": "field-guide-aesthetic",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "grounded",
       "family": "art",
       "timestamp": "2026-11-09T22:57:26.478Z"
-    },
-    {
-      "slug": "framing-a-digital-print-so-it-reads-as-deliberate-art-rather-than-a-poster",
-      "archetype": "cinematic-ideogram",
-      "archetypeLabel": "Cinematic Artwork",
-      "palette": "painterly-dark",
-      "emotionalTone": "liminal",
-      "emotionalCluster": "atmospheric",
-      "family": "art",
-      "timestamp": "2026-11-08T18:18:15.612Z"
     }
   ]
 }
