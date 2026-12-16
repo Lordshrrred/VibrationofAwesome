@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:53:34.910Z",
+  "generatedAt": "2026-12-16T15:35:19.339Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -14,11 +14,11 @@
     "windowDays": 14
   },
   "summary": {
-    "totalTrackedPosts": 437,
-    "totalLivePosts": 481,
+    "totalTrackedPosts": 438,
+    "totalLivePosts": 482,
     "untrackedLivePosts": 44,
-    "backlogPosts": 31,
-    "backlinkCapableMissingUnits": 93,
+    "backlogPosts": 32,
+    "backlinkCapableMissingUnits": 96,
     "backlinkVerificationGaps": 7,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
@@ -31,17 +31,17 @@
     "netBacklogChangePerDay": 12,
     "estimatedCatchUpDays": null,
     "largestDelayPlatform": "Blogger",
-    "largestDelayMissingUnits": 31
+    "largestDelayMissingUnits": 32
   },
   "platformTable": {
     "backlinkCapable": [
       {
         "key": "blogger",
         "platform": "Blogger",
-        "eligiblePosts": 437,
+        "eligiblePosts": 438,
         "complete": 406,
-        "missing": 31,
-        "successRate": 92.9,
+        "missing": 32,
+        "successRate": 92.7,
         "averagePerDay": 0,
         "confirmed": 401,
         "verificationGaps": 5,
@@ -50,10 +50,10 @@
       {
         "key": "wordpress_earthstar",
         "platform": "WordPress",
-        "eligiblePosts": 437,
+        "eligiblePosts": 438,
         "complete": 406,
-        "missing": 31,
-        "successRate": 92.9,
+        "missing": 32,
+        "successRate": 92.7,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -62,10 +62,10 @@
       {
         "key": "tumblr_voa",
         "platform": "Tumblr",
-        "eligiblePosts": 437,
+        "eligiblePosts": 438,
         "complete": 406,
-        "missing": 31,
-        "successRate": 92.9,
+        "missing": 32,
+        "successRate": 92.7,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -76,12 +76,12 @@
       {
         "key": "feeder",
         "platform": "VOA Feeder",
-        "eligiblePosts": 303,
-        "complete": 303,
+        "eligiblePosts": 304,
+        "complete": 304,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.7,
-        "confirmed": 303,
+        "confirmed": 304,
         "verificationGaps": 0,
         "mainBlocker": ""
       }
@@ -90,37 +90,37 @@
       {
         "key": "bluesky_voa",
         "platform": "Bluesky VOA",
-        "eligiblePosts": 338,
-        "complete": 338,
+        "eligiblePosts": 339,
+        "complete": 339,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.6,
         "confirmed": 142,
-        "verificationGaps": 196,
+        "verificationGaps": 197,
         "mainBlocker": ""
       },
       {
         "key": "mastodon_voa",
         "platform": "Mastodon VOA",
-        "eligiblePosts": 338,
-        "complete": 334,
+        "eligiblePosts": 339,
+        "complete": 335,
         "missing": 4,
         "successRate": 98.8,
         "averagePerDay": 0.6,
         "confirmed": 142,
-        "verificationGaps": 192,
+        "verificationGaps": 193,
         "mainBlocker": "Unexpected token '<', \"\n      <!DOCTYPE \"... is not valid JSON"
       },
       {
         "key": "facebook_voa",
         "platform": "Facebook VOA",
-        "eligiblePosts": 211,
-        "complete": 198,
+        "eligiblePosts": 212,
+        "complete": 199,
         "missing": 13,
-        "successRate": 93.8,
+        "successRate": 93.9,
         "averagePerDay": 0.6,
         "confirmed": 30,
-        "verificationGaps": 168,
+        "verificationGaps": 169,
         "mainBlocker": "(#200) If posting to a group, requires app being installed in the group, and \\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\n          and pages_manage_posts permission with page token; If posting to a page, \\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\n          sufficient administrative permission"
       },
       {
@@ -138,25 +138,25 @@
       {
         "key": "threads",
         "platform": "Threads",
-        "eligiblePosts": 210,
-        "complete": 210,
+        "eligiblePosts": 211,
+        "complete": 211,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.6,
         "confirmed": 72,
-        "verificationGaps": 138,
+        "verificationGaps": 139,
         "mainBlocker": ""
       },
       {
         "key": "instagram",
         "platform": "Instagram",
-        "eligiblePosts": 208,
-        "complete": 208,
+        "eligiblePosts": 209,
+        "complete": 209,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.6,
         "confirmed": 0,
-        "verificationGaps": 208,
+        "verificationGaps": 209,
         "mainBlocker": ""
       }
     ]
@@ -483,10 +483,10 @@
   ],
   "prioritizedBacklog": [
     {
-      "slug": "a-one-week-energy-audit-for-finding-where-your-life-drains-and-restores-you",
+      "slug": "the-keep-by-hand-list-sorting-your-weekly-creator-tasks-into-voice-work-and-logistics",
       "lane": "boom",
-      "title": "A One-Week Energy Audit for Finding Where Your Life Drains and Restores You",
-      "date": "2026-12-15",
+      "title": "The Keep-by-Hand List: Sorting Your Weekly Creator Tasks Into Voice Work and Logistics",
+      "date": "2026-12-16",
       "missing": [
         "tumblr_voa",
         "blogger",
@@ -817,6 +817,17 @@
       "lane": "boom",
       "title": "The Setup Cost You Don't See in AI Tool Reviews",
       "date": "2026-12-14",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "a-one-week-energy-audit-for-finding-where-your-life-drains-and-restores-you",
+      "lane": "boom",
+      "title": "A One-Week Energy Audit for Finding Where Your Life Drains and Restores You",
+      "date": "2026-12-15",
       "missing": [
         "tumblr_voa",
         "blogger",
