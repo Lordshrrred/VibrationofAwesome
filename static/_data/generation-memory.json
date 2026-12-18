@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-17T18:21:00.779Z",
+  "lastUpdated": "2026-12-18T18:02:23.131Z",
   "recentHooks": [
     {
       "slug": "batching-without-blandness-keeping-variety-inside-a-production-block",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "rest-or-push-a-decision-rule-for-creative-days-when-energy-is-low",
+      "format": "creative-identity-reflection",
+      "cadenceProfile": "lyrical",
+      "density": "medium",
+      "openerStyle": "identity-confession",
+      "closerStyle": "invitation",
+      "timestamp": "2026-12-18T18:02:12.137Z"
+    },
+    {
       "slug": "evening-options-that-feed-you-instead-of-draining-you",
       "format": "short-native-insight",
       "cadenceProfile": "compact",
@@ -1147,18 +1156,19 @@
       "openerStyle": "contradiction",
       "closerStyle": "earned-realization",
       "timestamp": "2026-11-18T21:19:15.587Z"
-    },
-    {
-      "slug": "attention-as-a-resource-you-can-allocate-on-purpose",
-      "format": "conversational-reflection",
-      "cadenceProfile": "casual-spoken",
-      "density": "light-medium",
-      "openerStyle": "mid-conversation",
-      "closerStyle": "natural-landing",
-      "timestamp": "2026-11-18T21:19:05.103Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "rest-or-push-a-decision-rule-for-creative-days-when-energy-is-low",
+      "archetype": "minimalist-philosophy",
+      "archetypeLabel": "Minimalist Philosophy",
+      "palette": "near-black-accent",
+      "emotionalTone": "stillness",
+      "emotionalCluster": "intellectual",
+      "family": "art",
+      "timestamp": "2026-12-18T18:02:23.131Z"
+    },
     {
       "slug": "evening-options-that-feed-you-instead-of-draining-you",
       "archetype": "nervous-system-atmospheric",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "mystical",
       "family": "art",
       "timestamp": "2026-11-12T20:45:11.288Z"
-    },
-    {
-      "slug": "one-editorial-calendar-across-music-newsletter-and-social-without-the-chaos",
-      "archetype": "abstract-creator-life",
-      "archetypeLabel": "Abstract Creator Life",
-      "palette": "studio-cyan",
-      "emotionalTone": "craft",
-      "emotionalCluster": "grounded",
-      "family": "art",
-      "timestamp": "2026-11-11T20:07:10.385Z"
     }
   ]
 }
