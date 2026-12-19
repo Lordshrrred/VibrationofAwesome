@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:41:28.357Z",
+  "generatedAt": "2026-12-19T18:43:13.077Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -14,12 +14,12 @@
     "windowDays": 14
   },
   "summary": {
-    "totalTrackedPosts": 441,
-    "totalLivePosts": 485,
+    "totalTrackedPosts": 442,
+    "totalLivePosts": 486,
     "untrackedLivePosts": 44,
-    "backlogPosts": 35,
-    "backlinkCapableMissingUnits": 105,
-    "backlinkVerificationGaps": 15,
+    "backlogPosts": 36,
+    "backlinkCapableMissingUnits": 108,
+    "backlinkVerificationGaps": 13,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
     "freshPostsAwaitingBacklinks": 1,
@@ -31,29 +31,29 @@
     "netBacklogChangePerDay": 12,
     "estimatedCatchUpDays": null,
     "largestDelayPlatform": "Blogger",
-    "largestDelayMissingUnits": 35
+    "largestDelayMissingUnits": 36
   },
   "platformTable": {
     "backlinkCapable": [
       {
         "key": "blogger",
         "platform": "Blogger",
-        "eligiblePosts": 441,
+        "eligiblePosts": 442,
         "complete": 406,
-        "missing": 35,
-        "successRate": 92.1,
+        "missing": 36,
+        "successRate": 91.9,
         "averagePerDay": 0,
-        "confirmed": 393,
-        "verificationGaps": 13,
+        "confirmed": 395,
+        "verificationGaps": 11,
         "mainBlocker": "backlink tier paused"
       },
       {
         "key": "wordpress_earthstar",
         "platform": "WordPress",
-        "eligiblePosts": 441,
+        "eligiblePosts": 442,
         "complete": 406,
-        "missing": 35,
-        "successRate": 92.1,
+        "missing": 36,
+        "successRate": 91.9,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -62,10 +62,10 @@
       {
         "key": "tumblr_voa",
         "platform": "Tumblr",
-        "eligiblePosts": 441,
+        "eligiblePosts": 442,
         "complete": 406,
-        "missing": 35,
-        "successRate": 92.1,
+        "missing": 36,
+        "successRate": 91.9,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -76,12 +76,12 @@
       {
         "key": "feeder",
         "platform": "VOA Feeder",
-        "eligiblePosts": 307,
-        "complete": 307,
+        "eligiblePosts": 308,
+        "complete": 308,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.8,
-        "confirmed": 307,
+        "averagePerDay": 0.9,
+        "confirmed": 308,
         "verificationGaps": 0,
         "mainBlocker": ""
       }
@@ -483,10 +483,10 @@
   ],
   "prioritizedBacklog": [
     {
-      "slug": "rest-or-push-a-decision-rule-for-creative-days-when-energy-is-low",
+      "slug": "comparison-as-research-not-verdict",
       "lane": "boom",
-      "title": "Rest or Push? A Decision Rule for Creative Days When Energy Is Low",
-      "date": "2026-12-18",
+      "title": "Comparison as Research, Not Verdict",
+      "date": "2026-12-19",
       "missing": [
         "tumblr_voa",
         "blogger",
@@ -861,6 +861,17 @@
       "lane": "boom",
       "title": "Evening Options That Feed You Instead of Draining You",
       "date": "2026-12-17",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "rest-or-push-a-decision-rule-for-creative-days-when-energy-is-low",
+      "lane": "boom",
+      "title": "Rest or Push? A Decision Rule for Creative Days When Energy Is Low",
+      "date": "2026-12-18",
       "missing": [
         "tumblr_voa",
         "blogger",
