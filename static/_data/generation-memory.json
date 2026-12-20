@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-19T17:31:35.862Z",
+  "lastUpdated": "2026-12-20T17:40:40.236Z",
   "recentHooks": [
     {
       "slug": "batching-without-blandness-keeping-variety-inside-a-production-block",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "work-you-need-but-cant-love-finding-small-pockets-of-meaning-without-pretending",
+      "format": "conversational-reflection",
+      "cadenceProfile": "casual-spoken",
+      "density": "light-medium",
+      "openerStyle": "mid-conversation",
+      "closerStyle": "natural-landing",
+      "timestamp": "2026-12-20T17:40:28.788Z"
+    },
+    {
       "slug": "comparison-as-research-not-verdict",
       "format": "manifesto-conviction",
       "cadenceProfile": "charged-decisive",
@@ -1147,18 +1156,19 @@
       "openerStyle": "identity-confession",
       "closerStyle": "invitation",
       "timestamp": "2026-11-19T21:18:54.482Z"
-    },
-    {
-      "slug": "burnout-or-wrong-role-practical-ways-to-tell-the-difference-before-you-quit",
-      "format": "philosophical-observation",
-      "cadenceProfile": "contemplative",
-      "density": "medium-dense",
-      "openerStyle": "conceptual-paradox",
-      "closerStyle": "open-question",
-      "timestamp": "2026-11-18T21:19:24.054Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "work-you-need-but-cant-love-finding-small-pockets-of-meaning-without-pretending",
+      "archetype": "premium-quote-card",
+      "archetypeLabel": "Premium Quote Card",
+      "palette": "teal-on-dark",
+      "emotionalTone": "clarity",
+      "emotionalCluster": "intellectual",
+      "family": "art",
+      "timestamp": "2026-12-20T17:40:40.236Z"
+    },
     {
       "slug": "comparison-as-research-not-verdict",
       "archetype": "cinematic-ideogram",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "mystical",
       "family": "art",
       "timestamp": "2026-11-14T18:43:16.192Z"
-    },
-    {
-      "slug": "the-re-entry-problem-returning-to-serious-work-after-a-distracted-stretch",
-      "archetype": "nervous-system-atmospheric",
-      "archetypeLabel": "Nervous System Atmospheric",
-      "palette": "soft-teal-mist",
-      "emotionalTone": "regulation",
-      "emotionalCluster": "somatic",
-      "family": "art",
-      "timestamp": "2026-11-13T20:27:50.719Z"
     }
   ]
 }
