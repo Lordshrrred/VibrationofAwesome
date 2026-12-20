@@ -1,11 +1,11 @@
-# SEO Intelligence Report ~ 2026-12-16
+# SEO Intelligence Report ~ 2026-12-20
 
 Default source: Google Search Console + GA4. No Anthropic, OpenAI, paid web-search, or rank-check API calls are made by this report.
 
 ## Data Freshness and Connections
 
-- Period: 2026-11-16 to 2026-12-13
-- Comparison: 2026-10-19 to 2026-11-15
+- Period: 2026-11-20 to 2026-12-17
+- Comparison: 2026-10-23 to 2026-11-19
 - Search Console: connected
 - GA4: connected
 - API requests attempted this run: 8
@@ -15,19 +15,21 @@ Default source: Google Search Console + GA4. No Anthropic, OpenAI, paid web-sear
 
 | Page | Clicks | Impressions | CTR | Avg Pos |
 | --- | --- | --- | --- | --- |
-| /blog/boom/posts/mastermindcom-vs-ai-advantage-are-tony-and-dean-selling-the-same-promise-twice | 0 | 3 | 0.0% | 85.3 |
 | /art-store/ | 0 | 2 | 0.0% | 88.5 |
+| /blog/boom/posts/mastermindcom-vs-ai-advantage-are-tony-and-dean-selling-the-same-promise-twice | 0 | 2 | 0.0% | 80.5 |
 | /earthstar/ | 0 | 2 | 0.0% | 91.0 |
+| /blog/boom/posts/dean-graziosi-and-tony-robbins-joint-programs-a-track-record-review | 0 | 2 | 0.0% | 63.0 |
 
 ## Top Real Search Queries
 
 | Query | Clicks | Impressions | CTR | Avg Pos |
 | --- | --- | --- | --- | --- |
 | 3eyezmug | 0 | 2 | 0.0% | 88.5 |
-| who is the ceo of mastermind.com | 0 | 2 | 0.0% | 96.0 |
+| tony robbins dean graziosi | 0 | 2 | 0.0% | 63.0 |
 | dean and tony | 0 | 1 | 0.0% | 64.0 |
 | earth star | 0 | 1 | 0.0% | 100.0 |
 | earth star academy | 0 | 1 | 0.0% | 82.0 |
+| who is the ceo of mastermind.com | 0 | 1 | 0.0% | 97.0 |
 
 ## Near-Page-One Opportunities
 
@@ -41,9 +43,10 @@ _None found in this run._
 
 | Page | Sessions | Engagement | Suggested action |
 | --- | --- | --- | --- |
-| /blog/boom/posts/tony-robbins-ai-training-2026-is-this-one-actually-worth-it | 16 | 68.8% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
-| /blog/boom/posts/tony-robbins-scam-accusations-in-2026-whats-actually-being-said | 8 | 75.0% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
-| /blog/boom/posts/how-to-copy-ai-responses-without-losing-formatting | 4 | 75.0% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
+| /blog/boom/posts/tony-robbins-ai-training-2026-is-this-one-actually-worth-it | 17 | 70.6% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
+| /blog/boom/posts/tony-robbins-scam-accusations-in-2026-whats-actually-being-said | 7 | 71.4% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
+| /blog/boom/posts/how-to-copy-ai-responses-without-losing-formatting | 5 | 80.0% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
+| /blog/boom/posts/ai-advantage-bootcamp-review-what-nobody-is-actually-saying-about-it | 4 | 75.0% | Strengthen internal linking toward this page and expand the surrounding topic cluster. |
 
 ## Traffic but Weak Engagement
 
@@ -70,9 +73,9 @@ _None found in this run._
 
 ## Existing Operational Context
 
-- Published posts indexed locally: 482
+- Published posts indexed locally: 487
 - Authority assets indexed locally: 16
-- Syndication result records available: 524
+- Syndication result records available: 529
 
 ## Data Limitations
 
@@ -84,11 +87,11 @@ _None found in this run._
 
 | Page | Views | Users |
 | --- | --- | --- |
-| /field-guide/ | 15 | 11 |
-| /ai-engine/ | 14 | 10 |
+| /ai-engine/ | 17 | 11 |
+| /field-guide/ | 17 | 12 |
+| /ai-engine | 3 | 3 |
+| /field-guide | 3 | 3 |
 | /tools | 3 | 3 |
-| /ai-engine | 2 | 2 |
-| /field-guide | 2 | 2 |
 | /hubs/ai-creator-workflows | 2 | 2 |
 | /hubs/creativity | 2 | 2 |
 | /hubs | 1 | 1 |
@@ -100,10 +103,16 @@ _None found in this run._
 | /hubs/personal-growth | 1 | 1 |
 | /hubs/purpose | 1 | 1 |
 | /hubs/self-trust | 1 | 1 |
+| /hubs/voa-concepts | 1 | 1 |
 | /tools/ | 1 | 1 |
+| /tools/adhd-focus-session-planner | 1 | 1 |
+| /tools/creative-signal-finder | 1 | 1 |
 | /tools/digital-attention-audit | 1 | 1 |
+| /tools/nervous-system-reset | 1 | 1 |
+| /tools/the-compass-point | 1 | 1 |
 | /tools/the-honest-mirror | 1 | 1 |
 | /tools/the-inner-yes | 1 | 1 |
+| /tools/the-presence-key | 1 | 1 |
 
 
 Pages absent from GA4 have no recorded views in this period; blockers, consent and tagging limit coverage. Conversion events are observed only after correct event delivery.

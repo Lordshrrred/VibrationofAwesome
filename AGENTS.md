@@ -77,4 +77,5 @@ Vibration of Awesome helps people cultivate a more alive, creative, connected, p
 
 - **Wire it up; don't ask Matt to do it by hand** when it can be done programmatically: Vercel env via `npm run push:vercel-env` or the Vercel API, GitHub secrets via `gh secret set`, Stripe via `node scripts/setup-stripe.js`, health via `node scripts/check-syndication-config.js --write`, retries via `node scripts/retry-failed-syndication.js`, deploys by pushing to `main`. If the current environment can't (cloud sessions have no `.env`, no `gh`), say exactly what needs running and where.
 - Nav order everywhere: Field Guide ✦ · Art Store · AURA ✦ · EarthStar ✦ · Blog.
+- Dev.to remains permanently retired across the ecosystem (Matt, 2026-12-20). Never reconnect, retry, audit, or auto-heal either account; historical records are not active backlog targets.
 - Old log errors are historical evidence; check `static/_data/syndication-health.json` and fresh runs before escalating.

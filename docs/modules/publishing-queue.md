@@ -16,13 +16,18 @@ candidate cannot consume the first paid attempts on every daily rerun.
 
 Pre-generated Boom posts live in `static/blog/boom/drafts/`, listed in `static/_data/drip-queue.json`. `drip-publish.js` moves selected drafts → `static/blog/boom/posts/`, runs the deterministic internal linker, updates `boom-posts.json`, regenerates the sitemap, writes `drip-last-published.json`, and lets `post-live-syndicate.js` syndicate only after the canonical VOA URL is verified live.
 
-Schedule (`.github/workflows/drip-posts.yml`, balanced cluster rotation, approved by Matt 2026-09-16):
+Schedule (`.github/workflows/drip-posts.yml`, reduced by Matt 2026-11-07):
 
-- Four posts/day at 13:00, 16:00, 22:00, and 01:00 UTC. Every slot draws from all 11 canonical clusters. With healthy inventory each cluster gets a post about every 2.75 days. Matt approved four/day, not eleven/day.
-- The least-recently-published eligible cluster wins. Ties favor thinner historical clusters. Explicit `cluster` metadata beats niche inference; several clusters share one niche.
-- 13:00 and 22:00 UTC: normal social + backlinks + feeder.
-- 16:00 and 01:00 UTC: `--syndication-profile backlinks-only` → Blogger + WordPress + Tumblr. No social, no Pinterest, no feeder.
-- The old daily AI-only and art-only reserved slots are retired. Historical campaign/art profiles (`art-devto2-only`, a legacy name from the retired Dev.to account 2) remain readable for old inventory and route like `backlinks-only`.
+- One post/day at 13:00 UTC. The former four slots are retired. Do not infer a
+  Google penalty from cadence alone; measure useful discovery and conversion.
+- Balanced rotation still draws from all 11 clusters. The least-recently-served
+  eligible cluster wins; ties favor thinner history. Explicit cluster metadata
+  wins over niche inference.
+- The companion-article backlink tier stays paused by default through
+  `BACKLINK_TIER_PAUSED`; social syndication continues. The original 30-day
+  trial date is not authorization to resume it automatically.
+- Historical campaign/art profiles remain readable. Dev.to is permanently
+  retired across the ecosystem; do not reconnect or repair old account keys.
 
 **Drafts are deleted on publish.** Both the normal path and the collision-guard path (file already in `posts/`) delete the source draft. `static/blog/boom/drafts/` is also blocked in `robots.txt`. Do not reintroduce a copy-without-delete (see `docs/decisions.md`, 2026-07-19).
 
