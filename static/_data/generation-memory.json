@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-20T17:40:40.236Z",
+  "lastUpdated": "2026-12-21T21:37:08.340Z",
   "recentHooks": [
     {
       "slug": "batching-without-blandness-keeping-variety-inside-a-production-block",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "changing-course-without-quitting-yourself-how-to-revise-a-direction-you-chose",
+      "format": "single-native-post",
+      "cadenceProfile": "standalone",
+      "density": "medium",
+      "openerStyle": "any",
+      "closerStyle": "complete",
+      "timestamp": "2026-12-21T21:36:56.698Z"
+    },
+    {
       "slug": "work-you-need-but-cant-love-finding-small-pockets-of-meaning-without-pretending",
       "format": "conversational-reflection",
       "cadenceProfile": "casual-spoken",
@@ -1147,18 +1156,19 @@
       "openerStyle": "any",
       "closerStyle": "complete",
       "timestamp": "2026-11-19T21:20:06.843Z"
-    },
-    {
-      "slug": "buying-art-you-will-still-love-in-five-years-a-plain-test-for-keepers",
-      "format": "creative-identity-reflection",
-      "cadenceProfile": "lyrical",
-      "density": "medium",
-      "openerStyle": "identity-confession",
-      "closerStyle": "invitation",
-      "timestamp": "2026-11-19T21:18:54.482Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "changing-course-without-quitting-yourself-how-to-revise-a-direction-you-chose",
+      "archetype": "symbolic-consciousness",
+      "archetypeLabel": "Symbolic Consciousness",
+      "palette": "cosmic-teal",
+      "emotionalTone": "cosmic",
+      "emotionalCluster": "mystical",
+      "family": "art",
+      "timestamp": "2026-12-21T21:37:08.340Z"
+    },
     {
       "slug": "work-you-need-but-cant-love-finding-small-pockets-of-meaning-without-pretending",
       "archetype": "premium-quote-card",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "intellectual",
       "family": "art",
       "timestamp": "2026-11-15T19:19:50.348Z"
-    },
-    {
-      "slug": "anxious-making-working-with-worry-instead-of-waiting-for-it-to-leave",
-      "archetype": "sacred-tech",
-      "archetypeLabel": "Sacred Tech / Consciousness-Tech",
-      "palette": "circuit-teal",
-      "emotionalTone": "emergence",
-      "emotionalCluster": "mystical",
-      "family": "art",
-      "timestamp": "2026-11-14T18:43:16.192Z"
     }
   ]
 }
