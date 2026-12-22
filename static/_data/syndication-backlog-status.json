@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:05:48.721Z",
+  "generatedAt": "2026-12-22T21:38:40.562Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -14,12 +14,12 @@
     "windowDays": 14
   },
   "summary": {
-    "totalTrackedPosts": 444,
-    "totalLivePosts": 488,
+    "totalTrackedPosts": 445,
+    "totalLivePosts": 489,
     "untrackedLivePosts": 44,
-    "backlogPosts": 38,
-    "backlinkCapableMissingUnits": 114,
-    "backlinkVerificationGaps": 31,
+    "backlogPosts": 39,
+    "backlinkCapableMissingUnits": 117,
+    "backlinkVerificationGaps": 36,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
     "freshPostsAwaitingBacklinks": 1,
@@ -31,29 +31,29 @@
     "netBacklogChangePerDay": 12,
     "estimatedCatchUpDays": null,
     "largestDelayPlatform": "Blogger",
-    "largestDelayMissingUnits": 38
+    "largestDelayMissingUnits": 39
   },
   "platformTable": {
     "backlinkCapable": [
       {
         "key": "blogger",
         "platform": "Blogger",
-        "eligiblePosts": 444,
+        "eligiblePosts": 445,
         "complete": 406,
-        "missing": 38,
-        "successRate": 91.4,
+        "missing": 39,
+        "successRate": 91.2,
         "averagePerDay": 0,
-        "confirmed": 377,
-        "verificationGaps": 29,
+        "confirmed": 372,
+        "verificationGaps": 34,
         "mainBlocker": "backlink tier paused"
       },
       {
         "key": "wordpress_earthstar",
         "platform": "WordPress",
-        "eligiblePosts": 444,
+        "eligiblePosts": 445,
         "complete": 406,
-        "missing": 38,
-        "successRate": 91.4,
+        "missing": 39,
+        "successRate": 91.2,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -62,10 +62,10 @@
       {
         "key": "tumblr_voa",
         "platform": "Tumblr",
-        "eligiblePosts": 444,
+        "eligiblePosts": 445,
         "complete": 406,
-        "missing": 38,
-        "successRate": 91.4,
+        "missing": 39,
+        "successRate": 91.2,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -76,12 +76,12 @@
       {
         "key": "feeder",
         "platform": "VOA Feeder",
-        "eligiblePosts": 310,
-        "complete": 310,
+        "eligiblePosts": 311,
+        "complete": 311,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.9,
-        "confirmed": 310,
+        "confirmed": 311,
         "verificationGaps": 0,
         "mainBlocker": ""
       }
@@ -483,10 +483,10 @@
   ],
   "prioritizedBacklog": [
     {
-      "slug": "changing-course-without-quitting-yourself-how-to-revise-a-direction-you-chose",
+      "slug": "anger-before-the-argument-a-two-minute-sequence-for-saying-whats-true-without-escalating",
       "lane": "boom",
-      "title": "Changing Course Without Quitting Yourself: How to Revise a Direction You Chose",
-      "date": "2026-12-21",
+      "title": "Anger Before the Argument: A Two-Minute Sequence for Saying What's True Without Escalating",
+      "date": "2026-12-22",
       "missing": [
         "tumblr_voa",
         "blogger",
@@ -894,6 +894,17 @@
       "lane": "boom",
       "title": "Work You Need but Can't Love: Finding Small Pockets of Meaning Without Pretending",
       "date": "2026-12-20",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "changing-course-without-quitting-yourself-how-to-revise-a-direction-you-chose",
+      "lane": "boom",
+      "title": "Changing Course Without Quitting Yourself: How to Revise a Direction You Chose",
+      "date": "2026-12-21",
       "missing": [
         "tumblr_voa",
         "blogger",
