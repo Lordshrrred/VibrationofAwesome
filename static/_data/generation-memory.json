@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-22T19:52:59.089Z",
+  "lastUpdated": "2026-12-23T19:31:53.228Z",
   "recentHooks": [
     {
       "slug": "batching-without-blandness-keeping-variety-inside-a-production-block",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "reading-an-online-listing-telling-originals-from-reproductions-before-you-pay",
+      "format": "tension-revelation",
+      "cadenceProfile": "tension-then-release",
+      "density": "medium-dense",
+      "openerStyle": "contradiction",
+      "closerStyle": "earned-realization",
+      "timestamp": "2026-12-23T19:31:41.941Z"
+    },
+    {
       "slug": "anger-before-the-argument-a-two-minute-sequence-for-saying-whats-true-without-escalating",
       "format": "reflective-essay",
       "cadenceProfile": "slow-layered",
@@ -1147,18 +1156,19 @@
       "openerStyle": "direct",
       "closerStyle": "resonant",
       "timestamp": "2026-11-19T21:20:30.740Z"
-    },
-    {
-      "slug": "framing-a-digital-print-so-it-reads-as-deliberate-art-rather-than-a-poster",
-      "format": "reflective-essay",
-      "cadenceProfile": "slow-layered",
-      "density": "dense",
-      "openerStyle": "grounded-observation",
-      "closerStyle": "quiet-wisdom",
-      "timestamp": "2026-11-19T21:20:20.247Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "reading-an-online-listing-telling-originals-from-reproductions-before-you-pay",
+      "archetype": "sacred-tech",
+      "archetypeLabel": "Sacred Tech / Consciousness-Tech",
+      "palette": "circuit-teal",
+      "emotionalTone": "emergence",
+      "emotionalCluster": "mystical",
+      "family": "art",
+      "timestamp": "2026-12-23T19:31:53.228Z"
+    },
     {
       "slug": "anger-before-the-argument-a-two-minute-sequence-for-saying-whats-true-without-escalating",
       "archetype": "nervous-system-atmospheric",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "intellectual",
       "family": "art",
       "timestamp": "2026-11-17T21:39:31.258Z"
-    },
-    {
-      "slug": "breaks-that-restore-rather-than-punish-planning-pauses-with-intention",
-      "archetype": "cinematic-ideogram",
-      "archetypeLabel": "Cinematic Artwork",
-      "palette": "painterly-dark",
-      "emotionalTone": "liminal",
-      "emotionalCluster": "atmospheric",
-      "family": "art",
-      "timestamp": "2026-11-16T22:50:08.209Z"
     }
   ]
 }
