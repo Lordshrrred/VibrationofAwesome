@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:38:40.562Z",
+  "generatedAt": "2026-12-23T02:50:09.885Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -19,7 +19,7 @@
     "untrackedLivePosts": 44,
     "backlogPosts": 39,
     "backlinkCapableMissingUnits": 117,
-    "backlinkVerificationGaps": 36,
+    "backlinkVerificationGaps": 46,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
     "freshPostsAwaitingBacklinks": 1,
@@ -43,8 +43,8 @@
         "missing": 39,
         "successRate": 91.2,
         "averagePerDay": 0,
-        "confirmed": 372,
-        "verificationGaps": 34,
+        "confirmed": 362,
+        "verificationGaps": 44,
         "mainBlocker": "backlink tier paused"
       },
       {
@@ -94,7 +94,7 @@
         "complete": 345,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.8,
+        "averagePerDay": 0.7,
         "confirmed": 142,
         "verificationGaps": 203,
         "mainBlocker": ""
@@ -106,7 +106,7 @@
         "complete": 341,
         "missing": 4,
         "successRate": 98.8,
-        "averagePerDay": 0.8,
+        "averagePerDay": 0.7,
         "confirmed": 142,
         "verificationGaps": 199,
         "mainBlocker": "Unexpected token '<', \"\n      <!DOCTYPE \"... is not valid JSON"
@@ -118,7 +118,7 @@
         "complete": 205,
         "missing": 13,
         "successRate": 94,
-        "averagePerDay": 0.8,
+        "averagePerDay": 0.7,
         "confirmed": 30,
         "verificationGaps": 175,
         "mainBlocker": "(#200) If posting to a group, requires app being installed in the group, and \\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\n          and pages_manage_posts permission with page token; If posting to a page, \\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\n          sufficient administrative permission"
@@ -142,7 +142,7 @@
         "complete": 217,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.8,
+        "averagePerDay": 0.7,
         "confirmed": 72,
         "verificationGaps": 145,
         "mainBlocker": ""
@@ -154,7 +154,7 @@
         "complete": 215,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.8,
+        "averagePerDay": 0.7,
         "confirmed": 0,
         "verificationGaps": 215,
         "mainBlocker": ""
