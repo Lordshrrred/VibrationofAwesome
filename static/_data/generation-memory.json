@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-24T17:27:47.443Z",
+  "lastUpdated": "2026-12-24T19:28:46.813Z",
   "recentHooks": [
     {
       "slug": "art-for-rooms-you-dont-own-making-a-temporary-space-feel-like-yours",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "drafts-decisions-and-cleanup-drawing-the-ai-line-inside-one-song",
+      "format": "philosophical-observation",
+      "cadenceProfile": "contemplative",
+      "density": "medium-dense",
+      "openerStyle": "conceptual-paradox",
+      "closerStyle": "open-question",
+      "timestamp": "2026-12-24T19:28:35.579Z"
+    },
+    {
       "slug": "reading-an-online-listing-telling-originals-from-reproductions-before-you-pay",
       "format": "tension-revelation",
       "cadenceProfile": "tension-then-release",
@@ -1147,18 +1156,19 @@
       "openerStyle": "strong-declarative",
       "closerStyle": "worldview-shift",
       "timestamp": "2026-11-20T21:00:04.689Z"
-    },
-    {
-      "slug": "name-it-to-tame-it-testing-the-labeling-habit-on-a-real-decision",
-      "format": "short-native-insight",
-      "cadenceProfile": "compact",
-      "density": "light",
-      "openerStyle": "direct",
-      "closerStyle": "resonant",
-      "timestamp": "2026-11-19T21:20:30.740Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "drafts-decisions-and-cleanup-drawing-the-ai-line-inside-one-song",
+      "archetype": "field-guide-aesthetic",
+      "archetypeLabel": "Field Guide Aesthetic",
+      "palette": "warm-archive",
+      "emotionalTone": "quiet-discovery",
+      "emotionalCluster": "grounded",
+      "family": "art",
+      "timestamp": "2026-12-24T19:28:46.813Z"
+    },
     {
       "slug": "reading-an-online-listing-telling-originals-from-reproductions-before-you-pay",
       "archetype": "sacred-tech",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "grounded",
       "family": "art",
       "timestamp": "2026-11-18T21:17:37.770Z"
-    },
-    {
-      "slug": "when-two-directions-both-fit-a-tiebreaker-method-that-does-not-rely-on-feeling-sure",
-      "archetype": "minimalist-philosophy",
-      "archetypeLabel": "Minimalist Philosophy",
-      "palette": "near-black-accent",
-      "emotionalTone": "stillness",
-      "emotionalCluster": "intellectual",
-      "family": "art",
-      "timestamp": "2026-11-17T21:39:31.258Z"
     }
   ]
 }
