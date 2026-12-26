@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:36:48.931Z",
+  "generatedAt": "2026-12-26T20:23:52.307Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -14,11 +14,11 @@
     "windowDays": 14
   },
   "summary": {
-    "totalTrackedPosts": 448,
-    "totalLivePosts": 492,
+    "totalTrackedPosts": 449,
+    "totalLivePosts": 493,
     "untrackedLivePosts": 44,
-    "backlogPosts": 42,
-    "backlinkCapableMissingUnits": 126,
+    "backlogPosts": 43,
+    "backlinkCapableMissingUnits": 129,
     "backlinkVerificationGaps": 33,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
@@ -31,17 +31,17 @@
     "netBacklogChangePerDay": 12,
     "estimatedCatchUpDays": null,
     "largestDelayPlatform": "Blogger",
-    "largestDelayMissingUnits": 42
+    "largestDelayMissingUnits": 43
   },
   "platformTable": {
     "backlinkCapable": [
       {
         "key": "blogger",
         "platform": "Blogger",
-        "eligiblePosts": 448,
+        "eligiblePosts": 449,
         "complete": 406,
-        "missing": 42,
-        "successRate": 90.6,
+        "missing": 43,
+        "successRate": 90.4,
         "averagePerDay": 0,
         "confirmed": 375,
         "verificationGaps": 31,
@@ -50,10 +50,10 @@
       {
         "key": "wordpress_earthstar",
         "platform": "WordPress",
-        "eligiblePosts": 448,
+        "eligiblePosts": 449,
         "complete": 406,
-        "missing": 42,
-        "successRate": 90.6,
+        "missing": 43,
+        "successRate": 90.4,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -62,10 +62,10 @@
       {
         "key": "tumblr_voa",
         "platform": "Tumblr",
-        "eligiblePosts": 448,
+        "eligiblePosts": 449,
         "complete": 406,
-        "missing": 42,
-        "successRate": 90.6,
+        "missing": 43,
+        "successRate": 90.4,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -76,12 +76,12 @@
       {
         "key": "feeder",
         "platform": "VOA Feeder",
-        "eligiblePosts": 313,
-        "complete": 313,
+        "eligiblePosts": 314,
+        "complete": 314,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.9,
-        "confirmed": 313,
+        "confirmed": 314,
         "verificationGaps": 0,
         "mainBlocker": ""
       }
@@ -90,37 +90,37 @@
       {
         "key": "bluesky_voa",
         "platform": "Bluesky VOA",
-        "eligiblePosts": 348,
-        "complete": 348,
+        "eligiblePosts": 349,
+        "complete": 349,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.8,
+        "averagePerDay": 0.9,
         "confirmed": 142,
-        "verificationGaps": 206,
+        "verificationGaps": 207,
         "mainBlocker": ""
       },
       {
         "key": "mastodon_voa",
         "platform": "Mastodon VOA",
-        "eligiblePosts": 348,
-        "complete": 344,
+        "eligiblePosts": 349,
+        "complete": 345,
         "missing": 4,
         "successRate": 98.9,
-        "averagePerDay": 0.8,
+        "averagePerDay": 0.9,
         "confirmed": 142,
-        "verificationGaps": 202,
+        "verificationGaps": 203,
         "mainBlocker": "Unexpected token '<', \"\n      <!DOCTYPE \"... is not valid JSON"
       },
       {
         "key": "facebook_voa",
         "platform": "Facebook VOA",
-        "eligiblePosts": 221,
-        "complete": 208,
+        "eligiblePosts": 222,
+        "complete": 209,
         "missing": 13,
         "successRate": 94.1,
-        "averagePerDay": 0.8,
+        "averagePerDay": 0.9,
         "confirmed": 30,
-        "verificationGaps": 178,
+        "verificationGaps": 179,
         "mainBlocker": "(#200) If posting to a group, requires app being installed in the group, and \\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\n          and pages_manage_posts permission with page token; If posting to a page, \\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\n          sufficient administrative permission"
       },
       {
@@ -138,25 +138,25 @@
       {
         "key": "threads",
         "platform": "Threads",
-        "eligiblePosts": 220,
-        "complete": 220,
+        "eligiblePosts": 221,
+        "complete": 221,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.8,
+        "averagePerDay": 0.9,
         "confirmed": 72,
-        "verificationGaps": 148,
+        "verificationGaps": 149,
         "mainBlocker": ""
       },
       {
         "key": "instagram",
         "platform": "Instagram",
-        "eligiblePosts": 218,
-        "complete": 218,
+        "eligiblePosts": 219,
+        "complete": 219,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.8,
+        "averagePerDay": 0.9,
         "confirmed": 0,
-        "verificationGaps": 218,
+        "verificationGaps": 219,
         "mainBlocker": ""
       }
     ]
@@ -483,10 +483,10 @@
   ],
   "prioritizedBacklog": [
     {
-      "slug": "the-one-adjustment-rule-choosing-a-single-change-worth-testing-this-month",
+      "slug": "a-publishing-rhythm-built-around-your-lowest-energy-week",
       "lane": "boom",
-      "title": "The One Adjustment Rule: Choosing a Single Change Worth Testing This Month",
-      "date": "2026-12-25",
+      "title": "A Publishing Rhythm Built Around Your Lowest Energy Week",
+      "date": "2026-12-26",
       "missing": [
         "tumblr_voa",
         "blogger",
@@ -938,6 +938,17 @@
       "lane": "boom",
       "title": "Drafts, Decisions, and Cleanup: Drawing the AI Line Inside One Song",
       "date": "2026-12-24",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "the-one-adjustment-rule-choosing-a-single-change-worth-testing-this-month",
+      "lane": "boom",
+      "title": "The One Adjustment Rule: Choosing a Single Change Worth Testing This Month",
+      "date": "2026-12-25",
       "missing": [
         "tumblr_voa",
         "blogger",
