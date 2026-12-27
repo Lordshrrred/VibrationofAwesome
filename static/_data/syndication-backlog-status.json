@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:52:10.186Z",
+  "generatedAt": "2026-12-27T19:03:03.192Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -14,12 +14,12 @@
     "windowDays": 14
   },
   "summary": {
-    "totalTrackedPosts": 449,
-    "totalLivePosts": 493,
+    "totalTrackedPosts": 450,
+    "totalLivePosts": 494,
     "untrackedLivePosts": 44,
-    "backlogPosts": 43,
-    "backlinkCapableMissingUnits": 129,
-    "backlinkVerificationGaps": 59,
+    "backlogPosts": 44,
+    "backlinkCapableMissingUnits": 132,
+    "backlinkVerificationGaps": 65,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
     "freshPostsAwaitingBacklinks": 1,
@@ -31,29 +31,29 @@
     "netBacklogChangePerDay": 12,
     "estimatedCatchUpDays": null,
     "largestDelayPlatform": "Blogger",
-    "largestDelayMissingUnits": 43
+    "largestDelayMissingUnits": 44
   },
   "platformTable": {
     "backlinkCapable": [
       {
         "key": "blogger",
         "platform": "Blogger",
-        "eligiblePosts": 449,
+        "eligiblePosts": 450,
         "complete": 406,
-        "missing": 43,
-        "successRate": 90.4,
+        "missing": 44,
+        "successRate": 90.2,
         "averagePerDay": 0,
-        "confirmed": 349,
-        "verificationGaps": 57,
+        "confirmed": 343,
+        "verificationGaps": 63,
         "mainBlocker": "backlink tier paused"
       },
       {
         "key": "wordpress_earthstar",
         "platform": "WordPress",
-        "eligiblePosts": 449,
+        "eligiblePosts": 450,
         "complete": 406,
-        "missing": 43,
-        "successRate": 90.4,
+        "missing": 44,
+        "successRate": 90.2,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -62,10 +62,10 @@
       {
         "key": "tumblr_voa",
         "platform": "Tumblr",
-        "eligiblePosts": 449,
+        "eligiblePosts": 450,
         "complete": 406,
-        "missing": 43,
-        "successRate": 90.4,
+        "missing": 44,
+        "successRate": 90.2,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -76,12 +76,12 @@
       {
         "key": "feeder",
         "platform": "VOA Feeder",
-        "eligiblePosts": 314,
-        "complete": 314,
+        "eligiblePosts": 315,
+        "complete": 315,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.9,
-        "confirmed": 314,
+        "averagePerDay": 1,
+        "confirmed": 315,
         "verificationGaps": 0,
         "mainBlocker": ""
       }
@@ -90,73 +90,73 @@
       {
         "key": "bluesky_voa",
         "platform": "Bluesky VOA",
-        "eligiblePosts": 349,
-        "complete": 349,
+        "eligiblePosts": 350,
+        "complete": 350,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.9,
         "confirmed": 142,
-        "verificationGaps": 207,
+        "verificationGaps": 208,
         "mainBlocker": ""
       },
       {
         "key": "mastodon_voa",
         "platform": "Mastodon VOA",
-        "eligiblePosts": 349,
-        "complete": 345,
+        "eligiblePosts": 350,
+        "complete": 346,
         "missing": 4,
         "successRate": 98.9,
         "averagePerDay": 0.9,
         "confirmed": 142,
-        "verificationGaps": 203,
+        "verificationGaps": 204,
         "mainBlocker": "Unexpected token '<', \"\n      <!DOCTYPE \"... is not valid JSON"
       },
       {
         "key": "facebook_voa",
         "platform": "Facebook VOA",
-        "eligiblePosts": 222,
-        "complete": 209,
+        "eligiblePosts": 223,
+        "complete": 210,
         "missing": 13,
-        "successRate": 94.1,
+        "successRate": 94.2,
         "averagePerDay": 0.9,
         "confirmed": 30,
-        "verificationGaps": 179,
+        "verificationGaps": 180,
         "mainBlocker": "(#200) If posting to a group, requires app being installed in the group, and \\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\n          and pages_manage_posts permission with page token; If posting to a page, \\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\n          sufficient administrative permission"
       },
       {
         "key": "pinterest",
         "platform": "Pinterest",
-        "eligiblePosts": 212,
-        "complete": 212,
+        "eligiblePosts": 213,
+        "complete": 213,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.5,
+        "averagePerDay": 0.6,
         "confirmed": 0,
-        "verificationGaps": 212,
+        "verificationGaps": 213,
         "mainBlocker": ""
       },
       {
         "key": "threads",
         "platform": "Threads",
-        "eligiblePosts": 221,
-        "complete": 221,
+        "eligiblePosts": 222,
+        "complete": 222,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.9,
         "confirmed": 72,
-        "verificationGaps": 149,
+        "verificationGaps": 150,
         "mainBlocker": ""
       },
       {
         "key": "instagram",
         "platform": "Instagram",
-        "eligiblePosts": 219,
-        "complete": 219,
+        "eligiblePosts": 220,
+        "complete": 220,
         "missing": 0,
         "successRate": 100,
         "averagePerDay": 0.9,
         "confirmed": 0,
-        "verificationGaps": 219,
+        "verificationGaps": 220,
         "mainBlocker": ""
       }
     ]
@@ -483,10 +483,10 @@
   ],
   "prioritizedBacklog": [
     {
-      "slug": "a-publishing-rhythm-built-around-your-lowest-energy-week",
+      "slug": "notice-before-you-tap-a-practice-for-choosing-how-you-respond-to-your-phone",
       "lane": "boom",
-      "title": "A Publishing Rhythm Built Around Your Lowest Energy Week",
-      "date": "2026-12-26",
+      "title": "Notice Before You Tap: A Practice for Choosing How You Respond to Your Phone",
+      "date": "2026-12-27",
       "missing": [
         "tumblr_voa",
         "blogger",
@@ -949,6 +949,17 @@
       "lane": "boom",
       "title": "The One Adjustment Rule: Choosing a Single Change Worth Testing This Month",
       "date": "2026-12-25",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "a-publishing-rhythm-built-around-your-lowest-energy-week",
+      "lane": "boom",
+      "title": "A Publishing Rhythm Built Around Your Lowest Energy Week",
+      "date": "2026-12-26",
       "missing": [
         "tumblr_voa",
         "blogger",
