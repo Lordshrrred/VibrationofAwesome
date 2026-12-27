@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-26T17:59:36.244Z",
+  "lastUpdated": "2026-12-27T18:26:41.013Z",
   "recentHooks": [
     {
       "slug": "art-for-rooms-you-dont-own-making-a-temporary-space-feel-like-yours",
@@ -888,6 +888,24 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "notice-before-you-tap-a-practice-for-choosing-how-you-respond-to-your-phone",
+      "format": "conversational-reflection",
+      "cadenceProfile": "casual-spoken",
+      "density": "light-medium",
+      "openerStyle": "mid-conversation",
+      "closerStyle": "natural-landing",
+      "timestamp": "2026-12-27T18:26:41.013Z"
+    },
+    {
+      "slug": "notice-before-you-tap-a-practice-for-choosing-how-you-respond-to-your-phone",
+      "format": "creative-identity-reflection",
+      "cadenceProfile": "lyrical",
+      "density": "medium",
+      "openerStyle": "identity-confession",
+      "closerStyle": "invitation",
+      "timestamp": "2026-12-27T18:25:41.983Z"
+    },
+    {
       "slug": "a-publishing-rhythm-built-around-your-lowest-energy-week",
       "format": "manifesto-conviction",
       "cadenceProfile": "charged-decisive",
@@ -1138,27 +1156,19 @@
       "openerStyle": "identity-confession",
       "closerStyle": "invitation",
       "timestamp": "2026-11-26T22:13:26.264Z"
-    },
-    {
-      "slug": "keeping-the-thought-that-belongs-to-you-a-working-rule-for-ai-assisted-thinking",
-      "format": "philosophical-observation",
-      "cadenceProfile": "contemplative",
-      "density": "medium-dense",
-      "openerStyle": "conceptual-paradox",
-      "closerStyle": "open-question",
-      "timestamp": "2026-11-24T00:41:37.301Z"
-    },
-    {
-      "slug": "the-first-three-things-to-automate-and-the-order-that-keeps-your-work-yours",
-      "format": "tension-revelation",
-      "cadenceProfile": "tension-then-release",
-      "density": "medium-dense",
-      "openerStyle": "contradiction",
-      "closerStyle": "earned-realization",
-      "timestamp": "2026-11-22T20:15:41.203Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "notice-before-you-tap-a-practice-for-choosing-how-you-respond-to-your-phone",
+      "archetype": "symbolic-consciousness",
+      "archetypeLabel": "Symbolic Consciousness",
+      "palette": "cosmic-teal",
+      "emotionalTone": "cosmic",
+      "emotionalCluster": "mystical",
+      "family": "art",
+      "timestamp": "2026-12-27T18:25:53.855Z"
+    },
     {
       "slug": "a-publishing-rhythm-built-around-your-lowest-energy-week",
       "archetype": "abstract-creator-life",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "somatic",
       "family": "art",
       "timestamp": "2026-11-21T20:01:30.471Z"
-    },
-    {
-      "slug": "telling-your-audience-how-you-use-ai",
-      "archetype": "abstract-creator-life",
-      "archetypeLabel": "Abstract Creator Life",
-      "palette": "studio-cyan",
-      "emotionalTone": "craft",
-      "emotionalCluster": "grounded",
-      "family": "art",
-      "timestamp": "2026-11-20T21:00:32.224Z"
     }
   ]
 }
