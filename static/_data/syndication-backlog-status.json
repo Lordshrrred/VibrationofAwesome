@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:17:16.213Z",
+  "generatedAt": "2026-12-28T19:23:09.495Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -19,11 +19,11 @@
     "untrackedLivePosts": 44,
     "backlogPosts": 44,
     "backlinkCapableMissingUnits": 132,
-    "backlinkVerificationGaps": 61,
+    "backlinkVerificationGaps": 31,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
-    "freshPostsAwaitingBacklinks": 1,
-    "freshMissingBacklinkUnits": 3,
+    "freshPostsAwaitingBacklinks": 0,
+    "freshMissingBacklinkUnits": 0,
     "completedBacklinkUnitsInWindow": 0,
     "completedBacklinkUnitsPerDay": 0,
     "newPostsPerDay": 4,
@@ -43,8 +43,8 @@
         "missing": 44,
         "successRate": 90.2,
         "averagePerDay": 0,
-        "confirmed": 347,
-        "verificationGaps": 59,
+        "confirmed": 377,
+        "verificationGaps": 29,
         "mainBlocker": "backlink tier paused"
       },
       {
@@ -482,17 +482,6 @@
     }
   ],
   "prioritizedBacklog": [
-    {
-      "slug": "notice-before-you-tap-a-practice-for-choosing-how-you-respond-to-your-phone",
-      "lane": "boom",
-      "title": "Notice Before You Tap: A Practice for Choosing How You Respond to Your Phone",
-      "date": "2026-12-27",
-      "missing": [
-        "tumblr_voa",
-        "blogger",
-        "wordpress_earthstar"
-      ]
-    },
     {
       "slug": "name-it-to-tame-it-testing-the-labeling-habit-on-a-real-decision",
       "lane": "boom",
@@ -960,6 +949,17 @@
       "lane": "boom",
       "title": "A Publishing Rhythm Built Around Your Lowest Energy Week",
       "date": "2026-12-26",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
+    {
+      "slug": "notice-before-you-tap-a-practice-for-choosing-how-you-respond-to-your-phone",
+      "lane": "boom",
+      "title": "Notice Before You Tap: A Practice for Choosing How You Respond to Your Phone",
+      "date": "2026-12-27",
       "missing": [
         "tumblr_voa",
         "blogger",
