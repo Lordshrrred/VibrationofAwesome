@@ -81,3 +81,7 @@ npm run check:emdash    # run after large link backfills
 - Every post gets the art store whisper widget (`data-art-store-whisper`) after the ebook CTA; `node scripts/backfill-art-store-whisper.js` adds it to older posts.
 - After any template change run `node scripts/patch-draft-posts.js` to backfill drafts.
 - No em dashes in generated copy (`npm run check:emdash`).
+
+## Claim check (2026-12-27)
+
+Boom drafts with an outside link nobody supplied, an unsourced statistic, or first-hand testing that never happened are held, not queued (`scripts/lib/claim-check.js`). Held drafts arrive encrypted as the replenishment run's `review-queue` artifact.

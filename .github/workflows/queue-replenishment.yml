@@ -52,6 +52,21 @@ jobs:
           set -e
           echo "exit_code=$STATUS" >> "$GITHUB_OUTPUT"
 
+      - name: Keep held drafts private (encrypted to the owner's key)
+        if: always()
+        run: |
+          if [ -d review_queue ]; then
+            tar -cz review_queue | openssl cms -encrypt -binary -aes256 -outform DER -out review.cms scripts/history_export_recipient.crt
+          fi
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: review-queue
+          path: review.cms
+          if-no-files-found: ignore
+          retention-days: 30
+
       - name: Commit replenished inventory
         if: always()
         run: |

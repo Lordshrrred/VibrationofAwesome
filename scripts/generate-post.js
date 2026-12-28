@@ -31,6 +31,7 @@ import { getDifferentiationContext, getClusterContext, recordGeneration } from "
 import { slugify, firstWords } from "./lib/utils.js";
 import { buildBoomCtaInstruction, getBoomConversionTarget, normalizeBoomHtml } from "./lib/boom-format.js";
 import { resolveFaqEligibility } from "./lib/faq-eligibility.js";
+import { claimProblems } from "./lib/claim-check.js";
 
 import { pathToFileURL as __voaPathToFileURL } from "node:url";
 dotenv.config({ override: true });
@@ -1003,6 +1004,18 @@ async function main() {
     .replace(/^#\s+.+$/m, "")
     .replace(/^\s*<h1>([^<]+)<\/h1>\s*$/m, "")
     .trim();
+
+  if (lane === "boom") {
+    const unsupported = claimProblems(bodyMarkdown, rantText);
+    if (unsupported.length > 0) {
+      // Private review queue: the workflow encrypts this folder. It is never committed.
+      const folder = path.join(ROOT, "review_queue");
+      fs.mkdirSync(folder, { recursive: true });
+      fs.writeFileSync(path.join(folder, `${new Date().toISOString().slice(0, 10)}-${slugify(postTitle)}.json`),
+        JSON.stringify({ keyword: argv.keyword, title: postTitle, reasons: unsupported, draft: cleanMarkdown }, null, 1));
+      throw new Error("Draft held for review: " + unsupported.join("; "));
+    }
+  }
 
   // Boom-only: generate FAQPage / HowTo schema from the FAQ section and any
   // "Step N:" headers BOOMBOT_SYSTEM instructs the model to produce. Matt is
