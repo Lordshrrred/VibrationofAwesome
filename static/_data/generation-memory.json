@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-28T23:17:36.966Z",
+  "lastUpdated": "2026-12-29T20:42:24.991Z",
   "recentHooks": [
     {
       "slug": "art-for-rooms-you-dont-own-making-a-temporary-space-feel-like-yours",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "designing-the-room-your-nervous-system-can-work-in",
+      "format": "single-native-post",
+      "cadenceProfile": "standalone",
+      "density": "medium",
+      "openerStyle": "any",
+      "closerStyle": "complete",
+      "timestamp": "2026-12-29T20:42:14.319Z"
+    },
+    {
       "slug": "limiting-news-intake-without-going-uninformed",
       "format": "reflective-essay",
       "cadenceProfile": "slow-layered",
@@ -1147,18 +1156,19 @@
       "openerStyle": "strong-declarative",
       "closerStyle": "worldview-shift",
       "timestamp": "2026-11-28T20:51:57.122Z"
-    },
-    {
-      "slug": "working-with-low-energy-matching-your-tasks-to-the-capacity-you-have-today",
-      "format": "single-native-post",
-      "cadenceProfile": "standalone",
-      "density": "medium",
-      "openerStyle": "any",
-      "closerStyle": "complete",
-      "timestamp": "2026-11-27T21:55:33.433Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "designing-the-room-your-nervous-system-can-work-in",
+      "archetype": "premium-quote-card",
+      "archetypeLabel": "Premium Quote Card",
+      "palette": "teal-on-dark",
+      "emotionalTone": "clarity",
+      "emotionalCluster": "intellectual",
+      "family": "art",
+      "timestamp": "2026-12-29T20:42:24.991Z"
+    },
     {
       "slug": "limiting-news-intake-without-going-uninformed",
       "archetype": "cinematic-ideogram",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "intellectual",
       "family": "art",
       "timestamp": "2026-11-24T00:41:48.080Z"
-    },
-    {
-      "slug": "the-first-three-things-to-automate-and-the-order-that-keeps-your-work-yours",
-      "archetype": "sacred-tech",
-      "archetypeLabel": "Sacred Tech / Consciousness-Tech",
-      "palette": "circuit-teal",
-      "emotionalTone": "emergence",
-      "emotionalCluster": "mystical",
-      "family": "art",
-      "timestamp": "2026-11-22T20:15:51.509Z"
     }
   ]
 }
