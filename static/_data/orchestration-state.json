@@ -1,16 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T23:18:27.733Z",
+  "generated_at": "2026-12-29T20:41:24.108Z",
   "source": "vibrationofawesome.com",
   "publishing": {
     "queue": {
       "lane": "boom",
-      "draft_count": 17,
+      "draft_count": 16,
       "draft_slugs": [
         "a-sameness-check-for-music-made-with-help-from-machines",
         "art-for-rooms-you-dont-own-making-a-temporary-space-feel-like-yours",
         "batching-without-blandness-keeping-variety-inside-a-production-block",
-        "designing-the-room-your-nervous-system-can-work-in",
         "feelings-that-return-why-processing-is-a-loop-not-a-finish-line",
         "habit-fatigue-or-avoidance-sorting-out-why-your-focus-keeps-slipping",
         "how-a-rushed-morning-shows-up-in-the-work-you-make-that-afternoon",
@@ -37,6 +36,18 @@
       ]
     },
     "recent_publishes": [
+      {
+        "slug": "designing-the-room-your-nervous-system-can-work-in",
+        "title": "Designing the Room Your Nervous System Can Work In",
+        "lane": "boom",
+        "date": "2026-12-29T20:41:24.087Z",
+        "url": "/blog/boom/posts/designing-the-room-your-nervous-system-can-work-in",
+        "tags": [
+          "nervous-system-dysregulation"
+        ],
+        "cluster": "nervous-system-creativity",
+        "content_type": null
+      },
       {
         "slug": "limiting-news-intake-without-going-uninformed",
         "title": "Limiting News Intake Without Going Uninformed",
@@ -264,21 +275,10 @@
         ],
         "cluster": "purpose-direction",
         "content_type": null
-      },
-      {
-        "slug": "busy-is-not-aligned-a-diagnostic-for-productivity-that-is-really-avoidance",
-        "title": "Busy Is Not Aligned: A Diagnostic for Productivity That Is Really Avoidance",
-        "lane": "boom",
-        "date": "2026-12-10T04:00:21.737Z",
-        "url": "/blog/boom/posts/busy-is-not-aligned-a-diagnostic-for-productivity-that-is-really-avoidance",
-        "tags": [
-          "direction-purpose-drift"
-        ],
-        "cluster": "spiritual-productivity",
-        "content_type": null
       }
     ],
     "occupied_dates": [
+      "2026-12-29",
       "2026-12-28",
       "2026-12-27",
       "2026-12-26",
@@ -491,11 +491,11 @@
       "2015-04-08",
       "2015-03-27"
     ],
-    "next_estimated_window": "2026-12-29",
+    "next_estimated_window": "2026-12-30",
     "published_counts": {
-      "boom": 477,
+      "boom": 478,
       "matt": 18,
-      "total": 495
+      "total": 496
     }
   },
   "syndication": {
@@ -520,57 +520,57 @@
         "publish_status": "complete",
         "platform_statuses": {
           "feeder": {
+            "status": "success",
+            "timestamp": "2026-12-28T23:18:00.518Z",
+            "url": "https://lordshrrred.github.io/VOA_Feeder/blog/limiting-news-intake-without-going-uninformed-signal.html"
+          },
+          "bluesky_voa": {
             "status": "not_attempted",
             "timestamp": null,
             "url": null
           },
-          "bluesky_voa": {
-            "status": "success",
-            "timestamp": "2026-12-28T23:18:27.711Z",
-            "url": "https://bsky.app/profile/vibrationofawesome.bsky.social/post/3n5rbkmz6uf2m"
-          },
           "mastodon_voa": {
-            "status": "success",
-            "timestamp": "2026-12-28T23:18:27.711Z",
-            "url": "https://mastodon.social/@Vibrationofawesome/117866486970159199"
+            "status": "not_attempted",
+            "timestamp": null,
+            "url": null
           },
           "facebook_voa": {
-            "status": "success",
-            "timestamp": "2026-12-28T23:18:27.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           },
           "pinterest": {
-            "status": "success",
-            "timestamp": "2026-12-28T23:18:27.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           },
           "threads": {
-            "status": "success",
-            "timestamp": "2026-12-28T23:18:27.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           },
           "instagram": {
-            "status": "success",
-            "timestamp": "2026-12-28T23:18:27.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           },
           "tumblr_voa": {
-            "status": "skipped",
-            "timestamp": "2026-12-28T23:18:27.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           },
           "blogger": {
-            "status": "skipped",
-            "timestamp": "2026-12-28T23:18:27.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           },
           "wordpress_earthstar": {
-            "status": "skipped",
-            "timestamp": "2026-12-28T23:18:27.711Z",
+            "status": "not_attempted",
+            "timestamp": null,
             "url": null
           }
         },
-        "success_count": 6,
+        "success_count": 1,
         "failed_count": 0
       },
       {
@@ -33364,37 +33364,37 @@
     ],
     "platform_coverage": {
       "feeder": {
-        "successes": 365,
+        "successes": 366,
         "failures": 0,
         "total": 537
       },
       "bluesky_voa": {
-        "successes": 397,
+        "successes": 396,
         "failures": 0,
         "total": 537
       },
       "mastodon_voa": {
-        "successes": 392,
+        "successes": 391,
         "failures": 5,
         "total": 537
       },
       "facebook_voa": {
-        "successes": 224,
+        "successes": 223,
         "failures": 13,
         "total": 537
       },
       "pinterest": {
-        "successes": 221,
+        "successes": 220,
         "failures": 0,
         "total": 537
       },
       "threads": {
-        "successes": 236,
+        "successes": 235,
         "failures": 0,
         "total": 537
       },
       "instagram": {
-        "successes": 234,
+        "successes": 233,
         "failures": 0,
         "total": 537
       },
@@ -40828,6 +40828,7 @@
       }
     },
     "post_to_cluster": {
+      "designing-the-room-your-nervous-system-can-work-in": "nervous-system-creativity",
       "limiting-news-intake-without-going-uninformed": "dopamine-attention",
       "notice-before-you-tap-a-practice-for-choosing-how-you-respond-to-your-phone": "consciousness-technology",
       "a-publishing-rhythm-built-around-your-lowest-energy-week": "creator-automation",
@@ -41314,7 +41315,7 @@
     },
     "saturation": {
       "ai-creator-tools": 195,
-      "nervous-system-creativity": 48,
+      "nervous-system-creativity": 49,
       "dopamine-attention": 33,
       "authentic-self-expression": 50,
       "creator-automation": 19,
@@ -42787,11 +42788,12 @@
     "window_size": 30
   },
   "timeline": {
-    "as_of": "2026-12-28T23:18:27.733Z",
-    "next_estimated_window": "2026-12-29",
+    "as_of": "2026-12-29T20:41:24.107Z",
+    "next_estimated_window": "2026-12-30",
     "queue_runway_days": 4,
     "queue_runway_status": "healthy",
     "occupied_dates": [
+      "2026-12-29",
       "2026-12-28",
       "2026-12-27",
       "2026-12-26",
@@ -43012,6 +43014,11 @@
     },
     "recent_publish_history": [
       {
+        "slug": "designing-the-room-your-nervous-system-can-work-in",
+        "lane": "boom",
+        "date": "2026-12-29T20:41:24.087Z"
+      },
+      {
         "slug": "limiting-news-intake-without-going-uninformed",
         "lane": "boom",
         "date": "2026-12-28T23:16:35.478Z"
@@ -43055,18 +43062,13 @@
         "slug": "work-you-need-but-cant-love-finding-small-pockets-of-meaning-without-pretending",
         "lane": "boom",
         "date": "2026-12-20T17:39:33.170Z"
-      },
-      {
-        "slug": "comparison-as-research-not-verdict",
-        "lane": "boom",
-        "date": "2026-12-19T17:30:34.312Z"
       }
     ]
   },
   "_freshness": {
-    "last_export_at": "2026-12-28T23:18:27.715Z",
-    "source_event": "syndication",
-    "export_duration_ms": 18,
+    "last_export_at": "2026-12-29T20:41:24.096Z",
+    "source_event": "drip_publish",
+    "export_duration_ms": 12,
     "schema_version": "1.0",
     "stale_after_minutes": 60
   }
