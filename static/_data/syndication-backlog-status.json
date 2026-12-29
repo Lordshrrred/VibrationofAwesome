@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:23:09.495Z",
+  "generatedAt": "2026-12-29T03:10:46.729Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -14,16 +14,16 @@
     "windowDays": 14
   },
   "summary": {
-    "totalTrackedPosts": 450,
-    "totalLivePosts": 494,
+    "totalTrackedPosts": 451,
+    "totalLivePosts": 495,
     "untrackedLivePosts": 44,
-    "backlogPosts": 44,
-    "backlinkCapableMissingUnits": 132,
-    "backlinkVerificationGaps": 31,
+    "backlogPosts": 45,
+    "backlinkCapableMissingUnits": 135,
+    "backlinkVerificationGaps": 12,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
-    "freshPostsAwaitingBacklinks": 0,
-    "freshMissingBacklinkUnits": 0,
+    "freshPostsAwaitingBacklinks": 1,
+    "freshMissingBacklinkUnits": 3,
     "completedBacklinkUnitsInWindow": 0,
     "completedBacklinkUnitsPerDay": 0,
     "newPostsPerDay": 4,
@@ -31,29 +31,29 @@
     "netBacklogChangePerDay": 12,
     "estimatedCatchUpDays": null,
     "largestDelayPlatform": "Blogger",
-    "largestDelayMissingUnits": 44
+    "largestDelayMissingUnits": 45
   },
   "platformTable": {
     "backlinkCapable": [
       {
         "key": "blogger",
         "platform": "Blogger",
-        "eligiblePosts": 450,
+        "eligiblePosts": 451,
         "complete": 406,
-        "missing": 44,
-        "successRate": 90.2,
+        "missing": 45,
+        "successRate": 90,
         "averagePerDay": 0,
-        "confirmed": 377,
-        "verificationGaps": 29,
+        "confirmed": 396,
+        "verificationGaps": 10,
         "mainBlocker": "backlink tier paused"
       },
       {
         "key": "wordpress_earthstar",
         "platform": "WordPress",
-        "eligiblePosts": 450,
+        "eligiblePosts": 451,
         "complete": 406,
-        "missing": 44,
-        "successRate": 90.2,
+        "missing": 45,
+        "successRate": 90,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -62,10 +62,10 @@
       {
         "key": "tumblr_voa",
         "platform": "Tumblr",
-        "eligiblePosts": 450,
+        "eligiblePosts": 451,
         "complete": 406,
-        "missing": 44,
-        "successRate": 90.2,
+        "missing": 45,
+        "successRate": 90,
         "averagePerDay": 0,
         "confirmed": 405,
         "verificationGaps": 1,
@@ -76,12 +76,12 @@
       {
         "key": "feeder",
         "platform": "VOA Feeder",
-        "eligiblePosts": 315,
-        "complete": 315,
+        "eligiblePosts": 316,
+        "complete": 316,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.9,
-        "confirmed": 315,
+        "averagePerDay": 1,
+        "confirmed": 316,
         "verificationGaps": 0,
         "mainBlocker": ""
       }
@@ -482,6 +482,17 @@
     }
   ],
   "prioritizedBacklog": [
+    {
+      "slug": "limiting-news-intake-without-going-uninformed",
+      "lane": "boom",
+      "title": "Limiting News Intake Without Going Uninformed",
+      "date": "2026-12-28",
+      "missing": [
+        "tumblr_voa",
+        "blogger",
+        "wordpress_earthstar"
+      ]
+    },
     {
       "slug": "name-it-to-tame-it-testing-the-labeling-habit-on-a-real-decision",
       "lane": "boom",
