@@ -246,6 +246,11 @@ jobs:
           IDEOGRAM_API_KEY:            ${{ secrets.IDEOGRAM_API_KEY }}
         run: node scripts/post-live-syndicate.js
 
+      - name: Tell Bing about the new article
+        if: steps.post_live.outcome == 'success'
+        continue-on-error: true
+        run: node scripts/indexnow.js 1
+
       - name: Reconcile syndication results with log
         if: |
           steps.queue_status.outputs.status == 'active' &&
