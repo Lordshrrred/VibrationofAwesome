@@ -93,6 +93,7 @@ jobs:
         run: |
           git config user.name  "voa-bot"
           git config user.email "bot@vibrationofawesome.com"
+          git add data/ops/api-costs.jsonl || true
           git add static/_data/syndication-results.json static/_data/syndication-log.json static/_data/syndication-backlog-status.json static/_data/seo-strategy.json data/ops/syndication-companion-cache.json || true
           if git diff --staged --quiet; then
             echo "No backlink result changes to commit."

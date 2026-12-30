@@ -141,6 +141,7 @@ jobs:
           git config user.email "auto-healer@voa.invalid"
           TIMESTAMP=$(date -u +%Y-%m-%dT%H:%M:%SZ)
           echo "Auto-heal check on ${TIMESTAMP}: ${{ steps.heal.outputs.status }}" >> scripts/syndication_log.txt
+          git add data/ops/api-costs.jsonl || true
           git add scripts/syndication_log.txt
           git diff --staged --quiet || git commit -m "Auto-heal status log [automated]"
           git fetch origin main

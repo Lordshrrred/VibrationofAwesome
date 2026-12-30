@@ -161,6 +161,7 @@ jobs:
           # A previous explicit-only list missed one generated file, leaving
           # the tree dirty and causing `git pull --rebase` to fail after the
           # post had already syndicated.
+          git add data/ops/api-costs.jsonl || true
           git add -A \
             static/blog/boom/posts/ \
             static/_data/ \
@@ -169,6 +170,7 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             echo "::warning::Unexpected generated changes remain outside standard drip paths; staging all runner changes before rebase."
             git status --short
+            git add data/ops/api-costs.jsonl || true
             git add -A
           fi
           if git diff --staged --quiet; then
@@ -302,10 +304,12 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ops/api-costs.jsonl || true
           git add -A static/_data/ static/sitemap.xml || true
           if [ -n "$(git status --porcelain)" ]; then
             echo "::warning::Retry left generated changes outside standard data paths; staging all runner changes before rebase."
             git status --short
+            git add data/ops/api-costs.jsonl || true
             git add -A
           fi
           if git diff --staged --quiet; then

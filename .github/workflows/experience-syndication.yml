@@ -74,6 +74,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ops/api-costs.jsonl || true
           git add static/_data/experience-syndication.json data/ops/experience-companion-cache.json || true
           if git diff --staged --quiet; then
             echo "No experience syndication state changes to commit."

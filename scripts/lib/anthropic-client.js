@@ -10,11 +10,17 @@
 
 import Anthropic from "@anthropic-ai/sdk";
 import { costControlledRequest } from "./claude-models.js";
+import { record, refusal } from "./api-budget.js";
 
 const MAX_RETRIES = 3;
 
 function loggingFetch(label, retries) {
   return async (url, init) => {
+    if (String(url).includes("/messages")) {
+      const stop = refusal();
+      // A 400 is final: the SDK does not retry it, so nothing is spent.
+      if (stop) return new Response(JSON.stringify({ type: "error", error: { type: "invalid_request_error", message: stop } }), { status: 400, headers: { "content-type": "application/json" } });
+    }
     if (typeof init?.body === "string" && String(url).includes("/messages")) {
       init = { ...init, body: JSON.stringify(costControlledRequest(JSON.parse(init.body))) };
     }
@@ -23,6 +29,7 @@ function loggingFetch(label, retries) {
       // Usage only: never log prompts, generated text, keys, or account IDs.
       try {
         const data = await res.clone().json();
+        if (data.usage) record(label, data.model, data.usage);
         if (data.usage) console.log(`CLAUDE_USAGE ${JSON.stringify({ label: label || "unlabelled", model: data.model, stop_reason: data.stop_reason, usage: data.usage })}`);
       } catch { /* Diagnostics must not fail a successful generation. */ }
     }
