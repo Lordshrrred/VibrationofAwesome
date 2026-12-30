@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-29T20:42:24.991Z",
+  "lastUpdated": "2026-12-30T20:09:26.083Z",
   "recentHooks": [
     {
       "slug": "art-for-rooms-you-dont-own-making-a-temporary-space-feel-like-yours",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "signs-your-work-is-yours-and-signs-its-borrowed",
+      "format": "philosophical-observation",
+      "cadenceProfile": "contemplative",
+      "density": "medium-dense",
+      "openerStyle": "conceptual-paradox",
+      "closerStyle": "open-question",
+      "timestamp": "2026-12-30T20:09:15.610Z"
+    },
+    {
       "slug": "designing-the-room-your-nervous-system-can-work-in",
       "format": "single-native-post",
       "cadenceProfile": "standalone",
@@ -1147,18 +1156,19 @@
       "openerStyle": "direct",
       "closerStyle": "resonant",
       "timestamp": "2026-11-29T21:15:47.687Z"
-    },
-    {
-      "slug": "losing-interest-in-a-thing-you-used-to-love-fatigue-outgrowing-or-avoidance",
-      "format": "manifesto-conviction",
-      "cadenceProfile": "charged-decisive",
-      "density": "medium-dense",
-      "openerStyle": "strong-declarative",
-      "closerStyle": "worldview-shift",
-      "timestamp": "2026-11-28T20:51:57.122Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "signs-your-work-is-yours-and-signs-its-borrowed",
+      "archetype": "nervous-system-atmospheric",
+      "archetypeLabel": "Nervous System Atmospheric",
+      "palette": "soft-teal-mist",
+      "emotionalTone": "regulation",
+      "emotionalCluster": "somatic",
+      "family": "art",
+      "timestamp": "2026-12-30T20:09:26.083Z"
+    },
     {
       "slug": "designing-the-room-your-nervous-system-can-work-in",
       "archetype": "premium-quote-card",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "useful",
       "family": "utility",
       "timestamp": "2026-11-26T22:13:29.689Z"
-    },
-    {
-      "slug": "keeping-the-thought-that-belongs-to-you-a-working-rule-for-ai-assisted-thinking",
-      "archetype": "premium-quote-card",
-      "archetypeLabel": "Premium Quote Card",
-      "palette": "teal-on-dark",
-      "emotionalTone": "clarity",
-      "emotionalCluster": "intellectual",
-      "family": "art",
-      "timestamp": "2026-11-24T00:41:48.080Z"
     }
   ]
 }
