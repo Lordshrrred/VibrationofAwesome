@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-23T16:19:14.614Z",
+  "generatedAt": "2026-12-30T16:50:12.004Z",
   "period": {
     "current": {
-      "startDate": "2026-11-23",
-      "endDate": "2026-12-20"
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-27"
     },
     "previous": {
-      "startDate": "2026-10-26",
-      "endDate": "2026-11-22"
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-29"
     }
   },
   "status": {
     "gsc": {
       "ok": true,
-      "message": "4 current query-page rows"
+      "message": "6 current query-page rows"
     },
     "ga": {
       "ok": true,
@@ -28,17 +28,17 @@
   "summary": {
     "searchConsole": {
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 37,
       "ctr": 0,
-      "averagePosition": 45.25925925925926,
-      "observedQueryPageRows": 4,
+      "averagePosition": 48.270270270270274,
+      "observedQueryPageRows": 6,
       "source": "property aggregate (includes anonymized queries)"
     },
     "ga4": {
-      "organicSessions": 69,
-      "activeUsers": 52,
+      "organicSessions": 68,
+      "activeUsers": 51,
       "engagedSessions": 37,
-      "engagementRate": 0.5362318840579711,
+      "engagementRate": 0.5441176470588235,
       "rowCount": 24,
       "source": "Organic Search property aggregate; not a sum of shortlisted pages"
     }
@@ -46,13 +46,18 @@
   "resourcePerformance": [
     {
       "pagePath": "/ai-engine/",
-      "screenPageViews": "18",
-      "totalUsers": "12"
+      "screenPageViews": "20",
+      "totalUsers": "13"
     },
     {
       "pagePath": "/field-guide/",
       "screenPageViews": "17",
-      "totalUsers": "12"
+      "totalUsers": "10"
+    },
+    {
+      "pagePath": "/ai-engine",
+      "screenPageViews": "4",
+      "totalUsers": "4"
     },
     {
       "pagePath": "/field-guide",
@@ -60,14 +65,19 @@
       "totalUsers": "3"
     },
     {
-      "pagePath": "/ai-engine",
+      "pagePath": "/tools",
+      "screenPageViews": "3",
+      "totalUsers": "3"
+    },
+    {
+      "pagePath": "/hubs/ai-advantage",
       "screenPageViews": "2",
       "totalUsers": "2"
     },
     {
-      "pagePath": "/tools",
-      "screenPageViews": "2",
-      "totalUsers": "2"
+      "pagePath": "/hubs",
+      "screenPageViews": "1",
+      "totalUsers": "1"
     },
     {
       "pagePath": "/hubs/",
@@ -86,6 +96,11 @@
     },
     {
       "pagePath": "/hubs/creativity/",
+      "screenPageViews": "1",
+      "totalUsers": "1"
+    },
+    {
+      "pagePath": "/hubs/dopamine-attention",
       "screenPageViews": "1",
       "totalUsers": "1"
     },
@@ -163,15 +178,15 @@
   "organicLandingPages": [
     {
       "path": "/blog/boom/posts/tony-robbins-ai-training-2026-is-this-one-actually-worth-it",
-      "sessions": 18,
+      "sessions": 17,
       "engagedSessions": 13,
-      "engagementRate": 0.7222222222222222
+      "engagementRate": 0.7647058823529411
     },
     {
       "path": "/blog/boom/posts/tony-robbins-scam-accusations-in-2026-whats-actually-being-said",
-      "sessions": 7,
-      "engagedSessions": 5,
-      "engagementRate": 0.7142857142857143
+      "sessions": 8,
+      "engagedSessions": 6,
+      "engagementRate": 0.75
     },
     {
       "path": "/(not%20set)",
@@ -199,9 +214,9 @@
     },
     {
       "path": "/blog/boom/posts/how-to-copy-ai-responses-without-losing-formatting",
-      "sessions": 4,
-      "engagedSessions": 3,
-      "engagementRate": 0.75
+      "sessions": 3,
+      "engagedSessions": 2,
+      "engagementRate": 0.6666666666666666
     },
     {
       "path": "/blog/boom/posts/how-to-set-up-chatgpt-projects-workspace-for-creators",
@@ -310,17 +325,12 @@
     {
       "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/tony-robbins-ai-training-2026-is-this-one-actually-worth-it",
-      "eventCount": "26"
+      "eventCount": "25"
     },
     {
       "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/tony-robbins-scam-accusations-in-2026-whats-actually-being-said",
-      "eventCount": "8"
-    },
-    {
-      "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/ai-advantage-bootcamp-review-what-nobody-is-actually-saying-about-it",
-      "eventCount": "7"
+      "eventCount": "10"
     },
     {
       "eventName": "ebook_cta_view",
@@ -329,12 +339,22 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/how-to-copy-ai-responses-without-losing-formatting",
+      "pagePath": "/blog/boom/posts/ai-advantage-bootcamp-review-what-nobody-is-actually-saying-about-it",
       "eventCount": "6"
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/the-editing-pass-that-sands-off-your-edges",
+      "pagePath": "/blog/boom/posts/where-your-attention-goes-when-nobody-is-watching-a-device-level-practice-for-presence",
+      "eventCount": "6"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/a-publishing-rhythm-built-around-your-lowest-energy-week",
+      "eventCount": "5"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/evening-options-that-feed-you-instead-of-draining-you",
       "eventCount": "5"
     },
     {
@@ -344,7 +364,17 @@
     },
     {
       "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/comparison-as-research-not-verdict",
+      "eventCount": "4"
+    },
+    {
+      "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/how-to-cancel-ai-advantage-current-refund-and-subscription-terms",
+      "eventCount": "4"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/how-to-train-chatgpt-or-claude-on-your-own-voice-and-style-for-free",
       "eventCount": "4"
     },
     {
@@ -354,17 +384,12 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/losing-interest-in-a-thing-you-used-to-love-fatigue-outgrowing-or-avoidance",
-      "eventCount": "4"
-    },
-    {
-      "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/the-itch-before-the-tap-mapping-the-urge-to-reach-for-your-phone",
       "eventCount": "4"
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/where-your-attention-goes-when-nobody-is-watching-a-device-level-practice-for-presence",
+      "pagePath": "/blog/boom/posts/work-you-need-but-cant-love-finding-small-pockets-of-meaning-without-pretending",
       "eventCount": "4"
     },
     {
@@ -389,17 +414,7 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/comparison-as-research-not-verdict",
-      "eventCount": "3"
-    },
-    {
-      "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/evening-options-that-feed-you-instead-of-draining-you",
-      "eventCount": "3"
-    },
-    {
-      "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/how-to-train-chatgpt-or-claude-on-your-own-voice-and-style-for-free",
+      "pagePath": "/blog/boom/posts/how-to-copy-ai-responses-without-losing-formatting",
       "eventCount": "3"
     },
     {
@@ -409,17 +424,22 @@
     },
     {
       "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/losing-interest-in-a-thing-you-used-to-love-fatigue-outgrowing-or-avoidance",
+      "eventCount": "3"
+    },
+    {
+      "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/renegotiating-roles-at-home-when-you-are-becoming-a-different-person",
       "eventCount": "3"
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/telling-your-audience-how-you-use-ai",
+      "pagePath": "/blog/boom/posts/rest-or-push-a-decision-rule-for-creative-days-when-energy-is-low",
       "eventCount": "3"
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/work-you-need-but-cant-love-finding-small-pockets-of-meaning-without-pretending",
+      "pagePath": "/blog/boom/posts/the-keep-by-hand-list-sorting-your-weekly-creator-tasks-into-voice-work-and-logistics",
       "eventCount": "3"
     },
     {
@@ -444,7 +464,7 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/ai-advantage-bootcamp-scam-reddit-what-the-no-filter-crowd-actually-thinks",
+      "pagePath": "/blog/boom/posts/anger-before-the-argument-a-two-minute-sequence-for-saying-whats-true-without-escalating",
       "eventCount": "2"
     },
     {
@@ -460,6 +480,11 @@
     {
       "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/buying-art-you-will-still-love-in-five-years-a-plain-test-for-keepers",
+      "eventCount": "2"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/changing-course-without-quitting-yourself-how-to-revise-a-direction-you-chose",
       "eventCount": "2"
     },
     {
@@ -484,11 +509,6 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/draining-or-boring-reading-the-difference-in-your-own-week",
-      "eventCount": "2"
-    },
-    {
-      "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/how-to-get-out-of-survival-mode-and-actually-start-living",
       "eventCount": "2"
     },
@@ -504,12 +524,7 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/rest-or-push-a-decision-rule-for-creative-days-when-energy-is-low",
-      "eventCount": "2"
-    },
-    {
-      "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/the-keep-by-hand-list-sorting-your-weekly-creator-tasks-into-voice-work-and-logistics",
+      "pagePath": "/blog/boom/posts/the-editing-pass-that-sands-off-your-edges",
       "eventCount": "2"
     },
     {
@@ -519,22 +534,7 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/when-two-directions-both-fit-a-tiebreaker-method-that-does-not-rely-on-feeling-sure",
-      "eventCount": "2"
-    },
-    {
-      "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/who-is-igor-pogany-the-ai-instructor-behind-the-ai-advantage-system",
-      "eventCount": "2"
-    },
-    {
-      "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/working-with-low-energy-matching-your-tasks-to-the-capacity-you-have-today",
-      "eventCount": "2"
-    },
-    {
-      "eventName": "ebook_cta_view",
-      "pagePath": "/blog/matt/posts/twenty-years-internet-marketing",
       "eventCount": "2"
     },
     {
@@ -579,6 +579,11 @@
     },
     {
       "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/ai-advantage-bootcamp-scam-reddit-what-the-no-filter-crowd-actually-thinks",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/ai-advantage-bootcamp-week-by-week-what-actually-happens-in-each-of-the-6-weeks",
       "eventCount": "1"
     },
@@ -619,17 +624,7 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/between-the-spike-and-the-sentence-speaking-from-anger-without-scorching-the-room",
-      "eventCount": "1"
-    },
-    {
-      "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/breaking-late-night-dopamine-loops",
-      "eventCount": "1"
-    },
-    {
-      "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/breaks-that-restore-rather-than-punish-planning-pauses-with-intention",
       "eventCount": "1"
     },
     {
@@ -654,7 +649,7 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/deciding-when-everyone-else-has-an-opinion-separating-your-signal-from-their-worry",
+      "pagePath": "/blog/boom/posts/drafts-decisions-and-cleanup-drawing-the-ai-line-inside-one-song",
       "eventCount": "1"
     },
     {
@@ -674,7 +669,7 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/how-to-automate-creator-tasks-without-sounding-fake",
+      "pagePath": "/blog/boom/posts/flow-you-can-recognize-describing-the-physical-signs-before-you-chase-them",
       "eventCount": "1"
     },
     {
@@ -684,7 +679,27 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/how-to-get-a-professional-headshot-for-free",
+      "pagePath": "/blog/boom/posts/how-to-build-an-authentic-personal-brand-as-a-creator",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/how-to-clone-your-voice-with-elevenlabs-and-heygen",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/how-to-create-instagram-stories-with-canva-ai",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/how-to-create-your-first-claude-skill-with-a-unique-voice",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/how-to-reinvent-yourself-the-radical-truth-about-identity-shifts-nobody-talks-about",
       "eventCount": "1"
     },
     {
@@ -699,7 +714,7 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/human-meaning-in-a-world-of-capable-machines-a-working-answer",
+      "pagePath": "/blog/boom/posts/i-feel-drained-after-cheap-dopamine-habits",
       "eventCount": "1"
     },
     {
@@ -719,7 +734,27 @@
     },
     {
       "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/markdown-formatting-for-ai-prompts",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/misalignment-vs-depression",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/nervous-system-regulation-for-anxiety-what-actually-helps",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/notice-before-you-tap-a-practice-for-choosing-how-you-respond-to-your-phone",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/passion-vs-direction",
       "eventCount": "1"
     },
     {
@@ -729,7 +764,17 @@
     },
     {
       "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/reading-an-online-listing-telling-originals-from-reproductions-before-you-pay",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/reading-your-own-output-for-drift-after-ai-use",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/seeing-the-gap-how-to-notice-when-your-life-doesnt-fit-anymore",
       "eventCount": "1"
     },
     {
@@ -749,17 +794,22 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/boom/posts/specificity-without-confession-vulnerable-work-done-well",
-      "eventCount": "1"
-    },
-    {
-      "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/starting-from-the-floor-a-low-stakes-entry-ritual-for-tense-bodies",
       "eventCount": "1"
     },
     {
       "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/technology-as-a-tool-for-consciousness-not-unconsciousness",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/the-decision-window-why-upset-brains-choose-badly-and-what-to-do-in-the-gap",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/the-decisions-ai-cannot-make-for-you-as-a-creator",
       "eventCount": "1"
     },
     {
@@ -774,12 +824,27 @@
     },
     {
       "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/the-lifeless-draft-problem-diagnosing-why-ai-output-feels-flat",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/the-one-adjustment-rule-choosing-a-single-change-worth-testing-this-month",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/the-re-entry-problem-returning-to-serious-work-after-a-distracted-stretch",
       "eventCount": "1"
     },
     {
       "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/the-repetitive-tasks-worth-automating-and-the-ones-that-cost-you-your-voice",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/the-rhythms-that-sustain-you-beyond-the-optimized-schedule",
       "eventCount": "1"
     },
     {
@@ -824,7 +889,22 @@
     },
     {
       "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/why-motivation-fails-when-your-nervous-system-is-fried",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
       "pagePath": "/blog/boom/posts/work-that-doesnt-cost-your-soul-checking-your-days-for-inner-erosion",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/working-with-low-energy-matching-your-tasks-to-the-capacity-you-have-today",
+      "eventCount": "1"
+    },
+    {
+      "eventName": "ebook_cta_view",
+      "pagePath": "/blog/boom/posts/worth-driven-work-vs-caring-work-a-test-you-can-run-this-week",
       "eventCount": "1"
     },
     {
@@ -834,12 +914,12 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/matt/posts/best-hair-stylist-in-st-pete",
+      "pagePath": "/blog/matt/posts/ayahuasca-experience/",
       "eventCount": "1"
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/matt/posts/how-to-find-happiness-without-a-partner",
+      "pagePath": "/blog/matt/posts/indigo-children-test",
       "eventCount": "1"
     },
     {
@@ -849,32 +929,12 @@
     },
     {
       "eventName": "ebook_cta_view",
-      "pagePath": "/blog/matt/posts/light-workers-communication-impacting-the-masses",
-      "eventCount": "1"
-    },
-    {
-      "eventName": "ebook_cta_view",
-      "pagePath": "/blog/matt/posts/qi-gong-understanding-chi-energy",
-      "eventCount": "1"
-    },
-    {
-      "eventName": "ebook_cta_view",
-      "pagePath": "/blog/matt/posts/self-love-acceptance",
-      "eventCount": "1"
-    },
-    {
-      "eventName": "ebook_cta_view",
-      "pagePath": "/blog/matt/posts/vibration-of-awesome",
+      "pagePath": "/blog/matt/posts/twenty-years-internet-marketing",
       "eventCount": "1"
     },
     {
       "eventName": "ebook_cta_view",
       "pagePath": "/blog/matt/posts/vibration-of-awesome/",
-      "eventCount": "1"
-    },
-    {
-      "eventName": "ebook_cta_view",
-      "pagePath": "/blog/matt/posts/why-i-built-forest-temple",
       "eventCount": "1"
     }
   ],
@@ -882,9 +942,9 @@
     {
       "query": "tony robbins dean graziosi",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 13,
       "ctr": 0,
-      "position": 63.4
+      "position": 64.53846153846155
     },
     {
       "query": "3eyezmug",
@@ -901,11 +961,25 @@
       "position": 64
     },
     {
+      "query": "dean graziosi and tony robbins",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 59
+    },
+    {
       "query": "earth star",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 100
+    },
+    {
+      "query": "the earth star",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 88
     }
   ],
   "topLandingPages": [
@@ -913,16 +987,23 @@
       "title": "Dean Graziosi and Tony Robbins Joint Programs: A Track Record Review",
       "path": "/blog/boom/posts/dean-graziosi-and-tony-robbins-joint-programs-a-track-record-review",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 14,
       "ctr": 0,
-      "position": 63.4,
+      "position": 64.14285714285715,
       "topQueries": [
         {
           "query": "tony robbins dean graziosi",
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 13,
           "ctr": 0,
-          "position": 63.4
+          "position": 64.53846153846155
+        },
+        {
+          "query": "dean graziosi and tony robbins",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 59
         }
       ]
     },
@@ -944,6 +1025,30 @@
       ]
     },
     {
+      "title": "/earthstar/",
+      "path": "/earthstar/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 94,
+      "topQueries": [
+        {
+          "query": "earth star",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 100
+        },
+        {
+          "query": "the earth star",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 88
+        }
+      ]
+    },
+    {
       "title": "Mastermind.com vs AI Advantage: Are Tony and Dean Selling the Same Promise Twice",
       "path": "/blog/boom/posts/mastermindcom-vs-ai-advantage-are-tony-and-dean-selling-the-same-promise-twice",
       "clicks": 0,
@@ -959,23 +1064,6 @@
           "position": 64
         }
       ]
-    },
-    {
-      "title": "/earthstar/",
-      "path": "/earthstar/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 100,
-      "topQueries": [
-        {
-          "query": "earth star",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 100
-        }
-      ]
     }
   ],
   "ctrOpportunities": [],
@@ -983,23 +1071,23 @@
     {
       "path": "/blog/boom/posts/tony-robbins-ai-training-2026-is-this-one-actually-worth-it",
       "title": "Tony Robbins AI Training 2026: Is This One Actually Worth It",
-      "sessions": 18,
-      "activeUsers": 18,
+      "sessions": 17,
+      "activeUsers": 17,
       "engagedSessions": 13,
-      "engagementRate": 0.7222222222222222,
-      "avgEngagementTime": 444.7976385555555,
-      "views": 44,
+      "engagementRate": 0.7647058823529411,
+      "avgEngagementTime": 470.66759088235295,
+      "views": 43,
       "action": "Strengthen internal linking toward this page and expand the surrounding topic cluster."
     },
     {
       "path": "/blog/boom/posts/tony-robbins-scam-accusations-in-2026-whats-actually-being-said",
       "title": "Tony Robbins Scam Accusations in 2026: What's Actually Being Said",
-      "sessions": 7,
-      "activeUsers": 7,
-      "engagedSessions": 5,
-      "engagementRate": 0.7142857142857143,
-      "avgEngagementTime": 196.14919614285714,
-      "views": 8,
+      "sessions": 8,
+      "activeUsers": 8,
+      "engagedSessions": 6,
+      "engagementRate": 0.75,
+      "avgEngagementTime": 275.78655375,
+      "views": 11,
       "action": "Strengthen internal linking toward this page and expand the surrounding topic cluster."
     },
     {
@@ -1016,12 +1104,12 @@
     {
       "path": "/blog/boom/posts/how-to-copy-ai-responses-without-losing-formatting",
       "title": "How To Copy Ai Responses Without Losing Formatting",
-      "sessions": 4,
-      "activeUsers": 4,
-      "engagedSessions": 3,
-      "engagementRate": 0.75,
-      "avgEngagementTime": 43.983698,
-      "views": 4,
+      "sessions": 3,
+      "activeUsers": 3,
+      "engagedSessions": 2,
+      "engagementRate": 0.6666666666666666,
+      "avgEngagementTime": 44.796350999999994,
+      "views": 3,
       "action": "Strengthen internal linking toward this page and expand the surrounding topic cluster."
     }
   ],
@@ -1043,7 +1131,7 @@
       "type": "engagement_winner",
       "label": "Tony Robbins AI Training 2026: Is This One Actually Worth It",
       "page": "/blog/boom/posts/tony-robbins-ai-training-2026-is-this-one-actually-worth-it",
-      "metric": "18 organic sessions"
+      "metric": "17 organic sessions"
     }
   ],
   "counts": {
@@ -1051,7 +1139,7 @@
     "ctr": 0,
     "engagementWinners": 4,
     "weakEngagement": 1,
-    "hiddenQueries": 0,
+    "hiddenQueries": 1,
     "cannibalization": 0
   }
 }
