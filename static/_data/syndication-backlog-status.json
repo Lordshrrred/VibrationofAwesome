@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:57:05.385Z",
+  "generatedAt": "2026-12-30T12:10:50.348Z",
   "definitions": {
     "backlogPosts": "Published VOA posts missing at least one expected backlink-capable platform success.",
     "platformLinkUnits": "One expected backlink-capable platform task for one post: Tumblr, Blogger, or WordPress.",
@@ -19,7 +19,7 @@
     "untrackedLivePosts": 44,
     "backlogPosts": 46,
     "backlinkCapableMissingUnits": 138,
-    "backlinkVerificationGaps": 13,
+    "backlinkVerificationGaps": 20,
     "feederMissingUnits": 0,
     "distributionIncompleteUnits": 17,
     "freshPostsAwaitingBacklinks": 1,
@@ -43,8 +43,8 @@
         "missing": 46,
         "successRate": 89.8,
         "averagePerDay": 0,
-        "confirmed": 395,
-        "verificationGaps": 11,
+        "confirmed": 388,
+        "verificationGaps": 18,
         "mainBlocker": "backlink tier paused"
       },
       {
@@ -80,7 +80,7 @@
         "complete": 317,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 1,
+        "averagePerDay": 0.9,
         "confirmed": 317,
         "verificationGaps": 0,
         "mainBlocker": ""
@@ -94,7 +94,7 @@
         "complete": 351,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.9,
+        "averagePerDay": 0.8,
         "confirmed": 142,
         "verificationGaps": 209,
         "mainBlocker": ""
@@ -106,7 +106,7 @@
         "complete": 347,
         "missing": 4,
         "successRate": 98.9,
-        "averagePerDay": 0.9,
+        "averagePerDay": 0.8,
         "confirmed": 142,
         "verificationGaps": 205,
         "mainBlocker": "Unexpected token '<', \"\n      <!DOCTYPE \"... is not valid JSON"
@@ -118,7 +118,7 @@
         "complete": 211,
         "missing": 13,
         "successRate": 94.2,
-        "averagePerDay": 0.9,
+        "averagePerDay": 0.8,
         "confirmed": 30,
         "verificationGaps": 181,
         "mainBlocker": "(#200) If posting to a group, requires app being installed in the group, and \\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\n          and pages_manage_posts permission with page token; If posting to a page, \\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\n          sufficient administrative permission"
@@ -130,7 +130,7 @@
         "complete": 214,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.6,
+        "averagePerDay": 0.5,
         "confirmed": 0,
         "verificationGaps": 214,
         "mainBlocker": ""
@@ -142,7 +142,7 @@
         "complete": 223,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.9,
+        "averagePerDay": 0.8,
         "confirmed": 72,
         "verificationGaps": 151,
         "mainBlocker": ""
@@ -154,7 +154,7 @@
         "complete": 221,
         "missing": 0,
         "successRate": 100,
-        "averagePerDay": 0.9,
+        "averagePerDay": 0.8,
         "confirmed": 0,
         "verificationGaps": 221,
         "mainBlocker": ""
