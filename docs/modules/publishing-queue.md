@@ -37,6 +37,10 @@ Only slugs in `drip-queue.json` ever publish. A draft HTML file without a queue 
 
 Manual triggers (from a machine with `gh`): `gh workflow run drip-posts.yml --ref main` for a drip test run, `gh workflow run hugo.yml --ref main` to force a deploy. Other maintenance: `npm run sitemap`, `npm run pinterest-token`.
 
+## Keeping unpublished drafts private (`scripts/drafts-vault.js`)
+
+Built, **not active** until the owner runs `node scripts/drafts-vault.js activate` once (makes a key, stores it as the `VOA_DRAFT_KEY` secret, encrypts drafts into `static/blog/boom/sealed/`, untracks the plaintext). Workflows run `open` before reading drafts and `seal` before committing; both do nothing without a key. Still public after activation: draft titles in `drip-queue.json`, and every earlier draft in git history (not rewritten without the owner's say).
+
 ## Replenishment (`scripts/replenish-drip-queue.js`, `queue-replenishment.yml`)
 
 The daily workflow checks before publishing. At **14 drafts or fewer**, it replenishes toward **22**, with **at most eight article-generation attempts per UTC day**, checkpointed before each attempt. Partial batches are allowed. A paused queue incurs no automatic spend. Two generation failures stop the batch; successful drafts and budget checkpoints are committed even if a later step fails, then a failure issue opens.

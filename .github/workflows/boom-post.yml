@@ -51,6 +51,11 @@ jobs:
       - name: Enforce no em dashes
         run: npm run check:emdash
 
+      - name: Open sealed drafts
+        env:
+          VOA_DRAFT_KEY: ${{ secrets.VOA_DRAFT_KEY }}
+        run: node scripts/drafts-vault.js open
+
       # ── 4. Generate post (auto-syndicates + fires feeder trigger) ──────────
       - name: Generate Boom post
         env:

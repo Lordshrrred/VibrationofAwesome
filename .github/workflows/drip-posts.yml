@@ -90,6 +90,11 @@ jobs:
           fi
           exit 0
 
+      - name: Open sealed drafts
+        env:
+          VOA_DRAFT_KEY: ${{ secrets.VOA_DRAFT_KEY }}
+        run: node scripts/drafts-vault.js open
+
       # ── 6. Publish next post(s) from drip queue ──────────────────────────
       - name: Publish next drip post(s)
         id: publish
@@ -150,6 +155,12 @@ jobs:
             node scripts/drip-publish.js --limit 1
           fi
 
+      - name: Seal unpublished drafts
+        if: steps.queue_status.outputs.status == 'active' && steps.queue_status.outputs.remaining != '0'
+        env:
+          VOA_DRAFT_KEY: ${{ secrets.VOA_DRAFT_KEY }}
+        run: node scripts/drafts-vault.js seal
+
       # ── 7. Commit published posts back to repo ────────────────────────────
       - name: Commit published posts
         id: commit
@@ -162,6 +173,7 @@ jobs:
           # the tree dirty and causing `git pull --rebase` to fail after the
           # post had already syndicated.
           git add data/ops/api-costs.jsonl || true
+          git add -A static/blog/boom/sealed/ 2>/dev/null || true
           git add -A \
             static/blog/boom/posts/ \
             static/_data/ \
