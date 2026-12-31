@@ -24,6 +24,9 @@ export default async function handler(req, res) {
   if (req.method === "OPTIONS") return res.status(200).end();
   if (req.method !== "POST") return res.status(405).json({ error: "Method Not Allowed" });
 
+  // AURA is paused (see chat.js): never sell a subscription to something that is switched off.
+  if ((req.body?.product ?? "aura_premium") !== "user_manual") return res.status(503).json({ error: "AURA Premium is not on sale while AURA is paused.", paused: true });
+
   const secretKey = process.env.STRIPE_SECRET_KEY;
   if (!secretKey) return res.status(500).json({ error: "Stripe not configured" });
 

@@ -797,6 +797,7 @@
 </style>
 </head>
 <body>
+<div role="status" style="position:relative;z-index:1000;padding:14px 20px;text-align:center;background:#3a2a10;color:#ffe3a3;font-family:system-ui,sans-serif;font-size:15px">AURA is paused. Chat and new subscriptions are switched off for now.</div>
 
 <div class="ambient"></div>
 
@@ -1284,5 +1285,11 @@ So, what's alive for you right now? What brought you here today?`;
   checkPremiumStatus();
 </script>
 <script src="/js/voa-nav.js" defer></script>
+<script>
+  // Paused: the buttons say so instead of opening a chat that cannot answer.
+  document.querySelectorAll('[onclick^="openChat"], [onclick^="unlockPremium"]').forEach(function (b) {
+    b.textContent = 'Paused'; b.disabled = true; b.removeAttribute('onclick'); b.style.opacity = '0.5'; b.style.cursor = 'default';
+  });
+</script>
 </body>
 </html>

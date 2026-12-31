@@ -45,6 +45,10 @@ function setCors(res) {
   res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
 }
 
+// Paused 2026-12-31: anyone could make this spend API money (no sign-in, rate limit or spend cap).
+// Reactivation needs those first; see EarthStarCommand knowledge/ventures/aura-reactivation.md.
+export const PAUSED = true;
+
 const MAX_RETRIES = 3;
 
 /** POST to the Anthropic Messages API, retrying 429/5xx with capped exponential backoff. */
@@ -90,6 +94,8 @@ export default async function handler(req, res) {
   setCors(res);
   if (req.method === "OPTIONS") return res.status(200).end();
   if (req.method !== "POST") return res.status(405).json({ error: "Method Not Allowed" });
+
+  if (PAUSED) return res.status(503).json({ error: "AURA is paused. No message was sent or charged.", paused: true });
 
   const apiKey = process.env.ANTHROPIC_API_KEY;
   if (!apiKey) {
