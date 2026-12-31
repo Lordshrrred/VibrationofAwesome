@@ -1,0 +1,19 @@
+name: Sealed drafts can be opened
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  open:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Open every sealed draft with the repository secret (publishes nothing)
+        env:
+          VOA_DRAFT_KEY: ${{ secrets.VOA_DRAFT_KEY }}
+        run: |
+          node scripts/drafts-vault.js open
+          test "$(ls static/blog/boom/drafts/*.html | wc -l)" -eq "$(ls static/blog/boom/sealed/*.enc | wc -l)"
