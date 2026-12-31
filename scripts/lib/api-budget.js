@@ -34,10 +34,17 @@ export function cap(file = LIMITS) {
   }
 }
 
-export function record(label, model, usage, file = LEDGER) {
+/** This month's spend recorded here but not in the shared reservation ledger. */
+export function unguardedSpend(month = new Date().toISOString().slice(0, 7), file = LEDGER) {
+  if (!fs.existsSync(file)) return 0;
+  return fs.readFileSync(file, "utf8").split("\n").filter(Boolean).map((line) => JSON.parse(line))
+    .filter((row) => row.date.startsWith(month) && !row.guarded).reduce((sum, row) => sum + row.estimated_usd, 0);
+}
+
+export function record(label, model, usage, file = LEDGER, guarded = false) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.appendFileSync(file, JSON.stringify({ date: new Date().toISOString().slice(0, 10), purpose: label || "unlabelled", model,
-    input: usage.input_tokens || 0, output: usage.output_tokens || 0, estimated_usd: Math.round(estimate(model, usage) * 1e5) / 1e5 }) + "\n");
+    input: usage.input_tokens || 0, output: usage.output_tokens || 0, estimated_usd: Math.round(estimate(model, usage) * 1e5) / 1e5, ...(guarded ? { guarded: true } : {}) }) + "\n");
 }
 
 /** Null when a call may go ahead, else the reason it may not. Checked on every request, so retries count too. */

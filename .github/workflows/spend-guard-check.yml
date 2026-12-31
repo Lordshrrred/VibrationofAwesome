@@ -1,0 +1,19 @@
+name: Spend guard check
+
+# Proves a runner can reserve and settle against the shared spend record. Calls no paid service.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Reserve nothing and settle it
+        run: node --input-type=module -e 'import { guard } from "./scripts/lib/spend-guard.js"; const g = guard(); g.settle(g.reserve(0, 1, 0, "check"), 0); console.log("spend guard works");'
