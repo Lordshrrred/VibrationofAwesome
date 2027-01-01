@@ -426,6 +426,7 @@ export function buildHtml(lane, title, dateStr, bodyHtml, slug, metaDescription,
     H.push("  </script>");
   }
   H.push("  " + googleFont);
+  H.push('  <script src="/js/consent.js" data-ga-id="G-G5HF0WKZT9"></script>');
   H.push("  <style>");
   H.push("    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }");
   H.push("    :root {");

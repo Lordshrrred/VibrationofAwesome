@@ -315,6 +315,7 @@ function buildPostHTML({ post, title, content, imageUrl, imageAttribution, readM
 <meta name="twitter:title" content="${title.replace(/"/g, "&quot;")} ~ From the Forest Temple">
 <meta name="twitter:description" content="${description.replace(/"/g, "&quot;")}">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":${JSON.stringify(title)},"description":${JSON.stringify(description)},"url":"${post.canonicalUrl}","datePublished":"${post.approxDate}T00:00:00.000Z","author":{"@type":"Person","name":"Matt EarthStar","url":"https://vibrationofawesome.com"},"publisher":{"@type":"Organization","name":"Vibration of Awesome","url":"https://vibrationofawesome.com"}}</script>
+<script src="/js/consent.js" data-ga-id="G-G5HF0WKZT9"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Rajdhani:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
