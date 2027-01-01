@@ -31,7 +31,7 @@ import { getDifferentiationContext, getClusterContext, recordGeneration } from "
 import { slugify, firstWords } from "./lib/utils.js";
 import { buildBoomCtaInstruction, getBoomConversionTarget, normalizeBoomHtml } from "./lib/boom-format.js";
 import { resolveFaqEligibility } from "./lib/faq-eligibility.js";
-import { claimProblems } from "./lib/claim-check.js";
+import { claimProblems, withoutInventedExperience } from "./lib/claim-check.js";
 
 import { pathToFileURL as __voaPathToFileURL } from "node:url";
 dotenv.config({ override: true });
@@ -993,10 +993,11 @@ async function main() {
   if (lane === "boom" && duplicateHistory.some(row => contentIdentity(row.title) === contentIdentity(postTitle))) {
     throw new Error("Generated title repeats an existing article; rejected before saving or syndication.");
   }
-  const bodyMarkdown = cleanMarkdown
+  const written = cleanMarkdown
     .replace(/^#\s+.+$/m, "")
     .replace(/^\s*<h1>([^<]+)<\/h1>\s*$/m, "")
     .trim();
+  const bodyMarkdown = lane === "boom" ? withoutInventedExperience(written, rantText) : written;
 
   if (lane === "boom") {
     const unsupported = claimProblems(bodyMarkdown, rantText);
