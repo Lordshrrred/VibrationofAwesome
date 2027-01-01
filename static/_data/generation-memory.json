@@ -4,7 +4,7 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2027-01-01T18:25:33.289Z",
+  "lastUpdated": "2027-01-01T20:46:52.954Z",
   "recentHooks": [
     {
       "slug": "replace-dont-remove-a-seven-night-test-for-your-evening-scroll",
@@ -888,6 +888,15 @@
   "recentCTAPatterns": [],
   "recentThreadsFormats": [
     {
+      "slug": "narrowing-many-interests-into-one-working-thread",
+      "format": "short-native-insight",
+      "cadenceProfile": "compact",
+      "density": "light",
+      "openerStyle": "direct",
+      "closerStyle": "resonant",
+      "timestamp": "2027-01-01T20:46:33.609Z"
+    },
+    {
       "slug": "testing-your-schedule-against-what-you-said-you-value",
       "format": "manifesto-conviction",
       "cadenceProfile": "charged-decisive",
@@ -1147,18 +1156,19 @@
       "openerStyle": "mid-conversation",
       "closerStyle": "natural-landing",
       "timestamp": "2026-12-03T15:45:43.813Z"
-    },
-    {
-      "slug": "a-trial-protocol-before-adding-any-new-ai-tool",
-      "format": "reflective-essay",
-      "cadenceProfile": "slow-layered",
-      "density": "dense",
-      "openerStyle": "grounded-observation",
-      "closerStyle": "quiet-wisdom",
-      "timestamp": "2026-12-02T11:42:06.929Z"
     }
   ],
   "recentInstagramArchetypes": [
+    {
+      "slug": "narrowing-many-interests-into-one-working-thread",
+      "archetype": "minimalist-philosophy",
+      "archetypeLabel": "Minimalist Philosophy",
+      "palette": "near-black-accent",
+      "emotionalTone": "stillness",
+      "emotionalCluster": "intellectual",
+      "family": "art",
+      "timestamp": "2027-01-01T20:46:52.954Z"
+    },
     {
       "slug": "testing-your-schedule-against-what-you-said-you-value",
       "archetype": "field-guide-aesthetic",
@@ -1448,16 +1458,6 @@
       "emotionalCluster": "atmospheric",
       "family": "art",
       "timestamp": "2026-11-28T20:52:08.033Z"
-    },
-    {
-      "slug": "working-with-low-energy-matching-your-tasks-to-the-capacity-you-have-today",
-      "archetype": "minimalist-philosophy",
-      "archetypeLabel": "Minimalist Philosophy",
-      "palette": "near-black-accent",
-      "emotionalTone": "stillness",
-      "emotionalCluster": "intellectual",
-      "family": "art",
-      "timestamp": "2026-11-27T21:55:44.738Z"
     }
   ]
 }
