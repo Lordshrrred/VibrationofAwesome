@@ -4,8 +4,36 @@
     "description": "Rolling registry of recent post generation characteristics. Used to inject differentiation context into future generation prompts, preventing hook repetition, title cadence cloning, and emotional arc duplication. Capped at 30 recent entries per category.",
     "usage": "Read by scripts/lib/generation-memory.js before generation. Written after each successful post creation. Pass result to generate-post.js as differentiation context."
   },
-  "lastUpdated": "2026-12-31T20:29:26.501Z",
+  "lastUpdated": "2027-01-01T18:25:33.289Z",
   "recentHooks": [
+    {
+      "slug": "replace-dont-remove-a-seven-night-test-for-your-evening-scroll",
+      "niche": "dopamine-addiction-numbing",
+      "cluster": "dopamine-attention",
+      "hook": "Can you put the phone down at 9 p.m.? Sure. For about four nights. Then it's a Thursday, you're wiped, the couch is right there, and your thumb is already moving.",
+      "timestamp": "2027-01-01T18:25:33.289Z"
+    },
+    {
+      "slug": "where-human-creativity-lives-when-machines-can-produce-plausible-work",
+      "niche": "ai-creator-tools",
+      "cluster": "consciousness-technology",
+      "hook": "A stranger plays your track and says, \"Wait, did you make that, or did the computer?\" And for half a second, you don't know how to answer.",
+      "timestamp": "2027-01-01T18:25:03.599Z"
+    },
+    {
+      "slug": "the-quiet-losses-of-an-over-automated-creative-practice",
+      "niche": "ai-creator-tools",
+      "cluster": "creator-automation",
+      "hook": "What does a solo creator actually lose when a process gets too automated? Not the work itself. The work keeps shipping. What goes missing is the stuff that used to happen around the work, the small ac",
+      "timestamp": "2027-01-01T18:24:23.697Z"
+    },
+    {
+      "slug": "saying-what-you-used-disclosure-without-apology-or-spin",
+      "niche": "ai-creator-tools",
+      "cluster": "ai-creator-tools",
+      "hook": "You either say nothing and hope nobody asks, or you write a four-paragraph confession that makes a simple song sound like a crime scene. Both read as nervous. Both cost you trust.",
+      "timestamp": "2027-01-01T18:23:21.505Z"
+    },
     {
       "slug": "art-for-rooms-you-dont-own-making-a-temporary-space-feel-like-yours",
       "niche": "art-buyer-intent",
@@ -187,37 +215,37 @@
       "cluster": "spiritual-productivity",
       "hook": "Counter-intuitive claim first: you do not need to love your job to stop feeling like it is eating you. You need to stop lying about it, and you need to stop asking it to be everything.",
       "timestamp": "2026-11-29T18:50:19.465Z"
-    },
-    {
-      "slug": "comparison-as-research-not-verdict",
-      "niche": "self-betrayal-avoidance",
-      "cluster": "authentic-self-expression",
-      "hook": "It's 10pm. You open your phone \"for a second\" and see another artist in your niche dropped the exact kind of work you've been circling for months, and it's good, and it has 4,000 likes. Now your own d",
-      "timestamp": "2026-11-29T18:49:47.553Z"
-    },
-    {
-      "slug": "rest-or-push-a-decision-rule-for-creative-days-when-energy-is-low",
-      "niche": "nervous-system-dysregulation",
-      "cluster": "nervous-system-creativity",
-      "hook": "Here is a claim that might annoy you: most of the time, \"rest or push\" is the wrong question.",
-      "timestamp": "2026-11-29T18:49:17.681Z"
-    },
-    {
-      "slug": "evening-options-that-feed-you-instead-of-draining-you",
-      "niche": "dopamine-addiction-numbing",
-      "cluster": "dopamine-attention",
-      "hook": "You put the phone down at 8:30, felt proud for about four minutes, then stood in the middle of the room with nothing to do. The silence got loud. The couch looked like a trap. By 9:05 the phone was ba",
-      "timestamp": "2026-11-29T18:48:50.491Z"
-    },
-    {
-      "slug": "where-your-attention-goes-when-nobody-is-watching-a-device-level-practice-for-presence",
-      "niche": "ai-creator-tools",
-      "cluster": "consciousness-technology",
-      "hook": "Picture 11:40 on a Tuesday night. You opened your laptop to finish a verse. Forty minutes later you've asked an AI tool three questions, watched two reels about gear you don't need, and checked a numb",
-      "timestamp": "2026-11-29T18:48:20.996Z"
     }
   ],
   "recentTitles": [
+    {
+      "slug": "replace-dont-remove-a-seven-night-test-for-your-evening-scroll",
+      "niche": "dopamine-addiction-numbing",
+      "cluster": "dopamine-attention",
+      "title": "Replace, Don't Remove: A Seven-Night Test for Your Evening Scroll",
+      "timestamp": "2027-01-01T18:25:33.289Z"
+    },
+    {
+      "slug": "where-human-creativity-lives-when-machines-can-produce-plausible-work",
+      "niche": "ai-creator-tools",
+      "cluster": "consciousness-technology",
+      "title": "Where Human Creativity Lives When Machines Can Produce Plausible Work",
+      "timestamp": "2027-01-01T18:25:03.599Z"
+    },
+    {
+      "slug": "the-quiet-losses-of-an-over-automated-creative-practice",
+      "niche": "ai-creator-tools",
+      "cluster": "creator-automation",
+      "title": "The Quiet Losses of an Over-Automated Creative Practice",
+      "timestamp": "2027-01-01T18:24:23.697Z"
+    },
+    {
+      "slug": "saying-what-you-used-disclosure-without-apology-or-spin",
+      "niche": "ai-creator-tools",
+      "cluster": "ai-creator-tools",
+      "title": "Saying What You Used: Disclosure Without Apology or Spin",
+      "timestamp": "2027-01-01T18:23:21.505Z"
+    },
     {
       "slug": "art-for-rooms-you-dont-own-making-a-temporary-space-feel-like-yours",
       "niche": "art-buyer-intent",
@@ -399,38 +427,30 @@
       "cluster": "spiritual-productivity",
       "title": "Work You Need but Can't Love: Finding Small Pockets of Meaning Without Pretending",
       "timestamp": "2026-11-29T18:50:19.465Z"
-    },
-    {
-      "slug": "comparison-as-research-not-verdict",
-      "niche": "self-betrayal-avoidance",
-      "cluster": "authentic-self-expression",
-      "title": "Comparison as Research, Not Verdict",
-      "timestamp": "2026-11-29T18:49:47.553Z"
-    },
-    {
-      "slug": "rest-or-push-a-decision-rule-for-creative-days-when-energy-is-low",
-      "niche": "nervous-system-dysregulation",
-      "cluster": "nervous-system-creativity",
-      "title": "Rest or Push? A Decision Rule for Creative Days When Energy Is Low",
-      "timestamp": "2026-11-29T18:49:17.681Z"
-    },
-    {
-      "slug": "evening-options-that-feed-you-instead-of-draining-you",
-      "niche": "dopamine-addiction-numbing",
-      "cluster": "dopamine-attention",
-      "title": "Evening Options That Feed You Instead of Draining You",
-      "timestamp": "2026-11-29T18:48:50.491Z"
-    },
-    {
-      "slug": "where-your-attention-goes-when-nobody-is-watching-a-device-level-practice-for-presence",
-      "niche": "ai-creator-tools",
-      "cluster": "consciousness-technology",
-      "title": "Where Your Attention Goes When Nobody Is Watching: A Device-Level Practice for Presence",
-      "timestamp": "2026-11-29T18:48:20.996Z"
     }
   ],
   "recentNarrativeStructures": [
     {
+      "slug": "replace-dont-remove-a-seven-night-test-for-your-evening-scroll",
+      "structure": "bullet-list driven with multiple sections",
+      "timestamp": "2027-01-01T18:25:33.289Z"
+    },
+    {
+      "slug": "where-human-creativity-lives-when-machines-can-produce-plausible-work",
+      "structure": "numbered-list with subheadings",
+      "timestamp": "2027-01-01T18:25:03.599Z"
+    },
+    {
+      "slug": "the-quiet-losses-of-an-over-automated-creative-practice",
+      "structure": "bullet-list driven with multiple sections",
+      "timestamp": "2027-01-01T18:24:23.697Z"
+    },
+    {
+      "slug": "saying-what-you-used-disclosure-without-apology-or-spin",
+      "structure": "bullet-list driven with multiple sections",
+      "timestamp": "2027-01-01T18:23:21.505Z"
+    },
+    {
       "slug": "art-for-rooms-you-dont-own-making-a-temporary-space-feel-like-yours",
       "structure": "numbered-list with subheadings",
       "timestamp": "2026-12-24T17:27:47.443Z"
@@ -559,30 +579,30 @@
       "slug": "work-you-need-but-cant-love-finding-small-pockets-of-meaning-without-pretending",
       "structure": "numbered-list with subheadings",
       "timestamp": "2026-11-29T18:50:19.465Z"
-    },
-    {
-      "slug": "comparison-as-research-not-verdict",
-      "structure": "bullet-list driven with multiple sections",
-      "timestamp": "2026-11-29T18:49:47.553Z"
-    },
-    {
-      "slug": "rest-or-push-a-decision-rule-for-creative-days-when-energy-is-low",
-      "structure": "numbered-list with subheadings",
-      "timestamp": "2026-11-29T18:49:17.681Z"
-    },
-    {
-      "slug": "evening-options-that-feed-you-instead-of-draining-you",
-      "structure": "bullet-list driven with multiple sections",
-      "timestamp": "2026-11-29T18:48:50.491Z"
-    },
-    {
-      "slug": "where-your-attention-goes-when-nobody-is-watching-a-device-level-practice-for-presence",
-      "structure": "numbered-list with subheadings",
-      "timestamp": "2026-11-29T18:48:20.996Z"
     }
   ],
   "recentEmotionalArcs": [
     {
+      "slug": "replace-dont-remove-a-seven-night-test-for-your-evening-scroll",
+      "arc": "pain-open → insight → hope + action close",
+      "timestamp": "2027-01-01T18:25:33.289Z"
+    },
+    {
+      "slug": "where-human-creativity-lives-when-machines-can-produce-plausible-work",
+      "arc": "neutral-open → action close",
+      "timestamp": "2027-01-01T18:25:03.599Z"
+    },
+    {
+      "slug": "the-quiet-losses-of-an-over-automated-creative-practice",
+      "arc": "neutral-open → action close",
+      "timestamp": "2027-01-01T18:24:23.697Z"
+    },
+    {
+      "slug": "saying-what-you-used-disclosure-without-apology-or-spin",
+      "arc": "pain-open → insight → hope + action close",
+      "timestamp": "2027-01-01T18:23:21.505Z"
+    },
+    {
       "slug": "art-for-rooms-you-dont-own-making-a-temporary-space-feel-like-yours",
       "arc": "neutral-open → action close",
       "timestamp": "2026-12-24T17:27:47.443Z"
@@ -711,30 +731,30 @@
       "slug": "work-you-need-but-cant-love-finding-small-pockets-of-meaning-without-pretending",
       "arc": "neutral-open → action close",
       "timestamp": "2026-11-29T18:50:19.465Z"
-    },
-    {
-      "slug": "comparison-as-research-not-verdict",
-      "arc": "neutral-open → action close",
-      "timestamp": "2026-11-29T18:49:47.553Z"
-    },
-    {
-      "slug": "rest-or-push-a-decision-rule-for-creative-days-when-energy-is-low",
-      "arc": "pain-open → insight → hope + action close",
-      "timestamp": "2026-11-29T18:49:17.681Z"
-    },
-    {
-      "slug": "evening-options-that-feed-you-instead-of-draining-you",
-      "arc": "pain-open → insight → hope + action close",
-      "timestamp": "2026-11-29T18:48:50.491Z"
-    },
-    {
-      "slug": "where-your-attention-goes-when-nobody-is-watching-a-device-level-practice-for-presence",
-      "arc": "neutral-open → action close",
-      "timestamp": "2026-11-29T18:48:20.996Z"
     }
   ],
   "recentOpeningStyles": [
     {
+      "slug": "replace-dont-remove-a-seven-night-test-for-your-evening-scroll",
+      "style": "statement opening",
+      "timestamp": "2027-01-01T18:25:33.289Z"
+    },
+    {
+      "slug": "where-human-creativity-lives-when-machines-can-produce-plausible-work",
+      "style": "statement opening",
+      "timestamp": "2027-01-01T18:25:03.599Z"
+    },
+    {
+      "slug": "the-quiet-losses-of-an-over-automated-creative-practice",
+      "style": "statement opening",
+      "timestamp": "2027-01-01T18:24:23.697Z"
+    },
+    {
+      "slug": "saying-what-you-used-disclosure-without-apology-or-spin",
+      "style": "social proof / counter-claim opening",
+      "timestamp": "2027-01-01T18:23:21.505Z"
+    },
+    {
       "slug": "art-for-rooms-you-dont-own-making-a-temporary-space-feel-like-yours",
       "style": "statement opening",
       "timestamp": "2026-12-24T17:27:47.443Z"
@@ -863,26 +883,6 @@
       "slug": "work-you-need-but-cant-love-finding-small-pockets-of-meaning-without-pretending",
       "style": "statement opening",
       "timestamp": "2026-11-29T18:50:19.465Z"
-    },
-    {
-      "slug": "comparison-as-research-not-verdict",
-      "style": "statement opening",
-      "timestamp": "2026-11-29T18:49:47.553Z"
-    },
-    {
-      "slug": "rest-or-push-a-decision-rule-for-creative-days-when-energy-is-low",
-      "style": "statement opening",
-      "timestamp": "2026-11-29T18:49:17.681Z"
-    },
-    {
-      "slug": "evening-options-that-feed-you-instead-of-draining-you",
-      "style": "statement opening",
-      "timestamp": "2026-11-29T18:48:50.491Z"
-    },
-    {
-      "slug": "where-your-attention-goes-when-nobody-is-watching-a-device-level-practice-for-presence",
-      "style": "statement opening",
-      "timestamp": "2026-11-29T18:48:20.996Z"
     }
   ],
   "recentCTAPatterns": [],
