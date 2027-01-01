@@ -70,6 +70,10 @@ const LAST_PUBLISHED_FILE = path.join(ROOT, "static", "_data", "drip-last-publis
 const LOCK_TTL_MS = 10 * 60 * 1000; // 10 minutes
 const QUEUE_WARN_THRESHOLD = 14;     // warn when fewer than this many drafts remain
 
+export function stripAnalytics(html) {
+  return html.replace(/[ \t]*(?:<!-- Google[^>]*-->\s*)?<script async src="https:\/\/www\.googletagmanager\.com[^>]*><\/script>\s*<script>[\s\S]*?<\/script>[ \t]*\n?/g, "");
+}
+
 // marked.parse() correctly HTML-escapes the rendered <p> text (so &, <, >, ",
 // ' are valid entities in that HTML) ~ but this function's job is to produce
 // a *plain-text* excerpt for the JSON data index, not a snippet of HTML. Any
@@ -263,6 +267,8 @@ async function main() {
 
     // Copy draft → posts
     let html = fs.readFileSync(draftFile, "utf8");
+    // Drafts sealed before 2027-01-01 still carry the Google tag, which would run before any consent.
+    html = stripAnalytics(html);
     const itemCluster = item.cluster || inferCluster(item, clusterData) || undefined;
     const sourcePost = {
       ...item,

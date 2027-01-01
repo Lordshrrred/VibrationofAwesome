@@ -229,13 +229,6 @@ ${breadcrumbTrail.map((item, i) => i === breadcrumbTrail.length - 1
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-G5HF0WKZT9"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-G5HF0WKZT9');
-  </script>
   <title>${escapeHtml(title)} | Vibration of Awesome</title>
   <meta name="description" content="${escapeHtml(description)}">
   <link rel="canonical" href="${absoluteUrl(canonical)}">

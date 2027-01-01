@@ -426,14 +426,6 @@ export function buildHtml(lane, title, dateStr, bodyHtml, slug, metaDescription,
     H.push("  </script>");
   }
   H.push("  " + googleFont);
-  H.push("  <!-- Google Analytics GA4 -->");
-  H.push('  <script async src="https://www.googletagmanager.com/gtag/js?id=G-G5HF0WKZT9"></script>');
-  H.push("  <script>");
-  H.push("    window.dataLayer = window.dataLayer || [];");
-  H.push("    function gtag(){dataLayer.push(arguments);}");
-  H.push('    gtag("js", new Date());');
-  H.push('    gtag("config", "G-G5HF0WKZT9");');
-  H.push("  </script>");
   H.push("  <style>");
   H.push("    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }");
   H.push("    :root {");
